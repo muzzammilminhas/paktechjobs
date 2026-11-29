@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:00:37+05:00",
+  "generated_at": "2026-11-29T06:46:06+05:00",
   "publish_status": "published",
   "publish_message": "Fresh and cache-backed source results passed validation.",
   "guard_streak": 0,
@@ -41,11 +41,11 @@
     {
       "source": "Jobicy APAC",
       "status": "degraded",
-      "live_count": 42,
-      "cached_count": 110,
+      "live_count": 40,
+      "cached_count": 112,
       "effective_count": 152,
-      "last_success_at": "2026-11-28T08:00:37+05:00",
-      "message": "Live scrape was unusually small; 110 cached listings were retained."
+      "last_success_at": "2026-11-29T06:46:06+05:00",
+      "message": "Live scrape was unusually small; 112 cached listings were retained."
     },
     {
       "source": "Remote OK",
