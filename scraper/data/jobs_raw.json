@@ -1,255 +1,123 @@
 [
   {
-    "job_title": "Filters",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "Min. Salary 5,000 - 1,000,000+",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/business-development-5-sales-intern-rawalpindi-jobs-1992210?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1992210&utm_campaign=ROZEE.PK_job_search"
+    "job_title": "Forward Deployed Engineer, APJ",
+    "company_name": "Arize AI",
+    "location": "Remote",
+    "description": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We are seeking an experienced Forward Deployed AI Engineer to work directly with client engineering teams, manage multiple concurrent projects, and drive technical solutions that extend beyond our core platform offering. This is a client-facing, hands-on technical role that combines deep AI expertise with business acumen to deliver results on tight timelines while building lasting client relationships. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Partner directly with enterprise AI teams to design, implement, and scale production-grade GenAI observability and evaluation programs. Lead technical discussions with customer stakeholders ranging from engineers to senior executives, translating business priorities into scalable technical solutions. Build custom integrations, tooling, and workflows that extend the Arize platform to meet customer-specific requirements. Manage multiple concurrent customer engagements, driving projects from scoping through delivery while maintaining a high bar for technical execution and customer experience. Collaborate cross-functionally with Sales, CS, Product, and Engineering teams to shape implementation strategy, influence product direction, and expand customer impact. Help define and scale best practices, technical playbooks, and delivery methodologies for the growing Forward Deployed Engineering team. What We’re Looking For Software Development: 2-5 years of hands-on software development experience with strong technical foundations. We work extensively in Python, Java, and TypeScript, and expect candidates to be comfortable working in at least two of those languages. ML/AI Engineering: Experience building MLOps pipelines and/or developing, deploying, and iterating on Generative AI applications in production environments.. Cloud Technologies : Experience working with public cloud platforms (e.g., AWS, GCP, Azure) as well as containerization and orchestration technologies (e.g., Docker and Kubernetes). Communication: Excellent communication skills with the ability to work effectively across both technical and business audiences. You should be comfortable engaging with senior executives on business outcomes and metrics, collaborating with engineers on technical implementation details, and translating seamlessly between the two. Project Management: Proven ability to manage multiple client engineering engagements simultaneously and deliver high-quality technical outcomes under demanding timelines. Adaptability: Comfortable operating in fast-paced startup or consulting environments, with the ability to navigate diverse client organizations, technical stacks, and evolving priorities. Passion for AI: We live and breathe AI at Arize. The strongest candidates are genuinely excited about the space and energized by staying at the forefront of rapidly evolving AI technologies. Actual compensation is determined based upon a variety of job related factors that may include: transferable work experience, skill sets, and qualifications. Total compensation also includes unlimited paid time off, generous parental leave plan, and others for mental and wellness support. More About Arize Arize’s mission is to make the world’s AI work—and work for people. Our founders came together through a shared frustration: while investments in AI are growing rapidly across every industry, organizations face a critical challenge—understanding whether AI is performing and how to improve it at scale. Learn more about what we're doing here: https://techcrunch.com/2025/02/20/arize-ai-hopes-it-has-first-mover-advantage-in-ai-observability/ https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/ Diversity & Inclusion @ Arize Our company's mission is to make AI work and make AI work for the people, we hope to make an impact in bias industry-wide and that's a big motivator for people who work here. We actively hope that individuals contribute to a good culture Regularly have chats with industry experts, researchers, and ethicists across the ecosystem to advance the use of responsible AI Culturally conscious events such as LGBTQ trivia during pride month We have an active Lady Arizers subgroup",
+    "experience": "Senior",
+    "job_type": "Remote",
+    "salary": "",
+    "posted_date": "2026-12-01",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/165112-forward-deployed-engineer-apj",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Jobs",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Senior HubSpot Implementation Specialist",
+    "company_name": "LevelUp",
+    "location": "Remote",
+    "description": "Company Overview LevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled and passionate professionals who are committed to delivering high-quality work for our clients. Position Overview Join LevelUp and partner with a premier UK-based HubSpot Diamond Partner dedicated to accelerating the growth of technology companies. They are pioneering AI-first HubSpot architectures—intelligent CRMs that autonomously update from sales calls, propel deals forward, and prescribe the next best actions for sales teams. In this critical role, you will lead client discovery sessions, architect tailored HubSpot solutions, and independently build the most complex system components. You will champion each project from its initial workshop through testing, training, and final launch. This is neither a basic configuration job nor a people management role. We seek a technical expert with a comprehensive understanding of HubSpot's current capabilities, who excels at translating complex technical strategies to non-technical stakeholders and thrives on end-to-end project ownership. This is a permanent, fully remote position operating on a UK night shift schedule from the Philippines. Schedule & Work Setup • Shift: Permanent night shift aligned with UK business hours: 5:00 PM to 1:00 AM (Manila time) from late October to late March, and 4:00 PM to 12:00 AM from late March to late October. • Location: Fully remote. • Equipment: LevelUp provides the necessary hardware, including a laptop, monitor, and headset. • Requirements: You must have a dedicated, quiet workspace and a reliable backup internet connection. Reference: 2644-327166 Responsibilities Lead comprehensive discovery workshops with clients, translating business requirements into actionable HubSpot solution designs for the build team. Independently engineer technically complex components, including custom-coded actions, programmable automation, custom objects, sophisticated integrations, and HubSpot's AI features. Spearhead data migrations from legacy platforms and conduct rigorous code and build reviews for junior colleagues. Take full ownership of system testing, client sign-off, and successful go-live phases, followed by delivering effective training and driving high user adoption rates. Serve as the primary technical liaison for clients, adeptly managing expectations and navigating challenging conversations regarding scope and timeline adjustments. Collaborate on pre-sales activities by scoping and estimating work, and maintain strict change control protocols on active builds. Leverage advanced AI tools to accelerate and optimize the creation of specifications, code, testing protocols, and documentation. Requirements HubSpot Experience: 4 to 6 years of hands-on HubSpot implementation experience, preferably within a HubSpot Solutions Partner agency or technical consultancy. Up-to-Date HubSpot Knowledge: Advanced expertise in the HubSpot ecosystem, specifically in deploying modern AI features (e.g., Breeze agents, AI workflow actions) within client builds. Solution Design: Proven end-to-end solution design experience—leading discovery, architecting the solution, and managing testing and launch, rather than just executing predefined configurations. Hub Coverage: Extensive mastery of at least three HubSpot Hubs, with deep technical proficiency in Marketing Hub, Sales Hub, and Data Hub (formerly Operations Hub). Complex Builds: Demonstrated ability to execute complex builds involving custom-coded actions, programmable automation, custom objects, calculated properties, and multi-pipeline architectures. Connecting Systems: Strong integration skills using APIs, webhooks, and middleware (e.g., Zapier, Make, Workato) to connect HubSpot with external platforms like email, Slack, and Clay. Client-Facing Work: Exceptional client-facing communication skills, with a track record of leading technical workshops and articulating complex decisions to non-technical audiences. Documentation: Excellence in technical documentation, consistently producing precise solution designs, specifications, and handover notes. Nice-to-haves Possession of (or currently working towards) the HubSpot Solutions Architecture Design accreditation. Experience with CMS development, including HubDB, custom modules, and dynamic content integration. Track record of successfully managing complex data migrations from enterprise CRM or marketing platforms. Prior experience in scoping technical requirements and writing commercial proposals. A background in mentoring and upskilling junior HubSpot practitioners. More Information This is a fully remote position with a standard 40-hour fixed-schedule work week. We have a company culture that focuses on the well-being of its team members, with a good work life balance and respectful work environment. Benefits: Basic Philippines government-mandated benefits (13th-month pay, SSS, PhilHealth, Pag-IBIG), remote setup support, and holiday observance of Philippine holidays. Equipment provided Compensation Additional Information",
+    "experience": "Senior",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/business-development-5-sales-intern-rawalpindi-jobs-1992210?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1992210&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-01",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/158200-senior-hubspot-implementation-specialist",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Business Development 5 Sales Intern",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Ads Quality Rater - Vietnamese (Vietnam)",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs, and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end users. In other words, you’ll tell the AI program how good or bad its advertisement suggestions are based on the user’s keywords. You will review ads in both English and Vietnamese This role is great for people who: - Surf the internet daily - Use major search engines frequently - Know what people want based on a few keywords - Enjoy researching topics online - Want a flexible and fun side job Project Details Job Title: Ads Quality Rater Pay Rate: Based on tasks (approximately $5 per hour) Location: Remote/work from home - must be based in Vietnam Hours: Set your schedule based on the following – Minimum commitment is 5 hours per week. You can choose to work up to 20 hours per week. Start Date: ASAP Employment Type: Independent Contractor/Freelance/Self-Employed Project Duration: Long-term Note: - Even though the position is WFH, you must reside in the country that is noted in this description. This will be automatically checked during the hiring process. Recruitment Process - There is no formal interview for this job! No phone calls, no waiting, and no wasting time wondering whether you got the job or not. - Instead, you will be guided through a self-paced and automated recruitment process. IMPORTANT NOTE: Welo Data uses numerous identity checks to ensure that everyone who makes the team is real, qualified, and ready to work. To avoid any misunderstandings, do not use IP masking programs (such as VPNs). Experience & Requirements Fluency in Vietnamese Strong understanding of English (written and spoken) Comfortable knowledge of modern popular culture Reliable computer system and internet connection Familiar with using online search engines Sign a standard Non-Disclosure Agreement and Service Level Agreement Compensation Additional Information Please note that this work is based on project needs. Due to this, weekly hours may vary and flexibility with change is expected. You must legally be able to work on freelance projects in Vietnam . To know more details (Click here)",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/business-development-5-sales-intern-rawalpindi-jobs-1992210?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1992210&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-01",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/158199-ads-quality-rater-vietnamese-vietnam",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "ASO Expert",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Multigres Engineer",
+    "company_name": "Supabase",
+    "location": "Remote",
+    "description": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We're looking for an engineer to help build the future of distributed Postgres. You'll work on Multigres, our open-source distributed database system that brings horizontal scaling to Postgres. In this role, you'll architect and implement critical distributed database infrastructure including sharding, consensus protocols, and materialization systems. You'll collaborate closely with our Postgres, networking, and infrastructure teams to push the boundaries of what's possible with distributed databases. What You’ll Be Responsible for: Design and implement query routing logic for sharded databases Build consensus and replication systems to support distribute durability Develop materialization pipelines for migrations and change data capture Contribute to connection pooling infrastructure and intelligent workload isolation Collaborate with the open-source community on Multigres development You Might Be a Good Fit If You have: This role requires deep technical expertise in distributed databases and systems. For detailed qualifications, see our contributor qualifications document . Key areas of expertise: Database sharding, relational algebra, and Postgres internals Consensus protocols (Raft, Paxos, FlexPaxos) and distributed transactions Stream processing, materialization, and change data capture Building robust, performant distributed systems with strong observability Low-latency infrastructure and network protocol optimization. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/funprime-technology-aso-expert-jobs-1964547?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1964547&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-01",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/152057-multigres-engineer",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "IT Person (Laptop Technician)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "AI Application Engineer, APJ",
+    "company_name": "Arize AI",
+    "location": "Remote",
+    "description": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We’re looking for an AI Application Engineer who thrives on solving hard problems with code. In this role, you'll have the opportunity to work at the cutting edge of generative AI in a high-impact role with autonomy and ownership. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Debug and fix issues in our platform (and ship PRs with your fixes). Build internal tools and copilots powered by generative AI to supercharge our team. Rapidly prototype proof-of-concepts for customer use cases. Work across Engineering, Product, and Solutions to unblock customers and push the boundaries of AI adoption. What We’re Looking For You have 2-5 years of experience in software. Strong in Python and Golang ; comfortable shipping fixes in production systems. Hands-on with generative AI (LLM APIs, frameworks, building copilots or automations) Hands-on with OpenTelemetry and deep familiarity with distributed tracing concepts. Familiarity with AI frameworks (CrewAI, Langchain, Langgraph, DiFy, LiteLLM, etc). Familiarity or eagerness to learn JavaScript/TypeScript . Great debugger, creative problem solver, and fast learner. Independent and resourceful. You create solutions, not dependencies. Bonus Points (but not required!) Experience in a customer-facing role Built copilots, plugins, or custom GenAI-powered applications. Open-sourced or contributed PRs to real codebases. Startup or fast-moving environment experience. Actual compensation for this role is determined based upon a variety of job related factors that may include: transferable work experience, skill sets, and qualifications. Specific benefits, eligibility, and entitlements vary by country, local regulations, and employment arrangement. Additional details will be shared during the hiring process. More About Arize Arize’s mission is to make the world’s AI work—and work for people. Our founders came together through a shared frustration: while investments in AI are growing rapidly across every industry, organizations face a critical challenge—understanding whether AI is performing and how to improve it at scale. Learn more about what we're doing here: https://techcrunch.com/2025/02/20/arize-ai-hopes-it-has-first-mover-advantage-in-ai-observability/ https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/ Diversity & Inclusion @ Arize Our company's mission is to make AI work and make AI work for the people, we hope to make an impact in bias industry-wide and that's a big motivator for people who work here. We actively hope that individuals contribute to a good culture Regularly have chats with industry experts, researchers, and ethicists across the ecosystem to advance the use of responsible AI Culturally conscious events such as LGBTQ trivia during pride month We have an active Lady Arizers subgroup",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/it-person-laptop-technician-lahore-jobs-1996472?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996472&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/165089-ai-application-engineer-apj",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Experienced Lift Cabin Fabricator Required – 5 to 10 Years Experience",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Ads Quality Rater - Malay (Malaysia)",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end users. In other words, you’ll tell the AI program how good or bad its advertisement suggestions are based on the user’s keywords. You will review ads in both English and Malay This role is great for people who: - Surf the internet daily - Use major search engines frequently - Know what people want based on a few keywords - Enjoy researching topics online - Want a flexible and fun side job Project Details Job Title: Ads Quality Rater Pay Rate: Based on tasks (approximately $7 per hour) Location: Remote/work from home - must be based in Malaysia Hours: Set your schedule based on the following – Minimum commitment is 5 hours per week. You can choose to work up to 20 hours per week. Start Date: ASAP Employment Type: Independent Contractor/Freelance/Self-Employed Project Duration: Long-term Note: - Even though the position is WFH, you must reside in the country that is noted in this description. This will be automatically checked during the hiring process. Recruitment Process - There is no formal interview for this job! No phone calls, no waiting, and no wasting time wondering whether you got the job or not. - Instead, you will be guided through a self-paced and automated recruitment process. IMPORTANT NOTE: Welo Data uses numerous identity checks to ensure that everyone who makes the team is real, qualified, and ready to work. To avoid any misunderstandings, do not use IP masking programs (such as VPNs). Experience & Requirements Fluency in Malay Strong understanding of English (written and spoken) Comfortable knowledge of modern popular culture Reliable computer system and internet connection Familiar with using online search engines Sign a standard Non-Disclosure Agreement and Service Level Agreement Compensation Additional Information Please note that this work is based on project needs. Due to this, weekly hours may vary and flexibility with change is expected. You must legally be able to work on freelance projects in Malaysia . To know more details (Click here)",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/fabrication-industry-experienced-lift-cabin-fabricator-required-%e2%80%93-5-to-10-years-experience-jobs-1973887?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1973887&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/157984-ads-quality-rater-malay-malaysia",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "Science Computer & Quran Female Teacher",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Ads Quality Rater - Korean",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Internet Advertising Data Labeler – Ads Quality Rater Are you a search engine expert? Can you find what you want with just a few keywords? Apply now and help shape the future of the Internet! Welo Data is looking for Korean language advertising data labelers based in Korea. This project will be an Internet advertising data labeler that will review Internet advertisements (English/Korean), evaluate the advertisements to be delivered to end users, and help improve AI programs. Project Details Position: Ads Quality Rater Job Description : Pre-review and evaluation of Internet advertisements to be posted on the platform through web-based tools. Position: Remote ( Resident in Korea ) Hours: Flexible work hours from 5 hours to 20 hours per week ( except for occasional spikes and decreases in workload ) Salary: Paid per job – approximately $11.5 per hour Start Date: You can join the project immediately after onboarding Job Type: Freelance This position does not have a separate interview process and will be recruited through an automated recruitment process. Welo Data also conducts multiple identity verification procedures to ensure that all team members meet the qualifications. Please do not use IP masking programs (VPN, etc.) to ensure a smooth recruitment process. This job requires you to work on freelance projects in Korea without any legal issues. Requirements Korean native speaker and level or equivalent Those who have no problem working and communicating in English Korean Residents A person with extensive knowledge of modern web culture and media. Web-savvy, online research skills, and ability to work in a fast-paced environment. A stable computer system and internet connection. Reliable antivirus software (needed for business web surfing) Ability to comply with English language instructions and client required project specifications and rules To protect the confidentiality of our clients, it is mandatory to sign a confidentiality agreement. Must pass the client-provided training program and quality test prior to starting work Compensation Additional Information",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/science-computer-quran-female-teacher-karachi-jobs-1998776?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998776&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/157980-ads-quality-rater-korean",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "Manager / Assistant Manager – Consulting (3–5 Years' Experience)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Ads Quality Rater - Thai (Thailand)",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end users. In other words, you’ll tell the AI program how good or bad its advertisement suggestions are based on the user’s keywords. You will review ads in both English and Thai This role is great for people who: - Surf the internet daily - Use major search engines frequently - Know what people want based on a few keywords - Enjoy researching topics online - Want a flexible and fun side job Project Details Job Title: Ads Quality Rater Pay Rate: Based on tasks (approximately $6 per hour) Location: Remote/work from home - must be based in Thailand Hours: Set your schedule based on the following – Minimum commitment is 5 hours per week. You can choose to work up to 20 hours per week. Start Date: ASAP Employment Type: Independent Contractor/Freelance/Self-Employed Project Duration: Long-term Note: - Even though the position is WFH, you must reside in the country that is noted in this description. This will be automatically checked during the hiring process. Recruitment Process - There is no formal interview for this job! No phone calls, no waiting, and no wasting time wondering whether you got the job or not. - Instead, you will be guided through a self-paced and automated recruitment process. IMPORTANT NOTE: Welo Data uses numerous identity checks to ensure that everyone who makes the team is real, qualified, and ready to work. To avoid any misunderstandings, do not use IP masking programs (such as VPNs). Experience & Requirements Fluency in Thai Strong understanding of English (written and spoken) Comfortable knowledge of modern popular culture Reliable computer system and internet connection Familiar with using online search engines Sign a standard Non-Disclosure Agreement and Service Level Agreement Compensation Additional Information Please note that this work is based on project needs. Due to this, weekly hours may vary and flexibility with change is expected. You must legally be able to work on freelance projects in Thailand . To know more details (Click here)",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/manager-assistant-manager-%e2%80%93-consulting-3%e2%80%935-years-experience-peshawar-jobs-1996084?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996084&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Chief Technology Officer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/chief-technology-officer-islamabad-jobs-2000774?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2000774&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "CRM Executive",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/crm-executive-karachi-jobs-1994520?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1994520&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Technology Research Participant (Remote)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technology-research-participant-remote-jobs-1989456?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1989456&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "T24 Senior Technical Developer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/t24-senior-technical-developer-karachi-jobs-1990258?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1990258&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Human Resources Executive",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/human-resources-executive-karachi-jobs-1988818?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1988818&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "customer success internship",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/customer-success-internship-karachi-jobs-1988822?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1988822&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Community Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/optima-technology-zone-pvt-ltd-community-manager-female-jobs-1999042?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1999042&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Lead Product Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/lead-product-engineer-lahore-jobs-1992968?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1992968&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Administrator",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-administrator-islamabad-jobs-1998038?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998038&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Director Ecommerce",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/director-ecommerce-islamabad-jobs-1991778?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1991778&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Technical Director – Laser Shows & Entertainment Technology",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technical-director-%e2%80%93-laser-shows-entertainment-technology-karachi-jobs-1995612?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1995612&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Senior SQA Automation Analyst",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/senior-sqa-automation-analyst-lahore-jobs-1989694?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1989694&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Recruiter",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-11-30",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-recruiter-jobs-1998320?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998320&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/157987-ads-quality-rater-thai-thailand",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
     "job_title": "MSR Project - Chinese Culture Expert",
@@ -802,66 +670,6 @@
     "posted_date": "2026-11-24",
     "source": "Jobicy APAC",
     "job_url": "https://jobicy.com/jobs/164107-software-engineer-agentic-ai-integrations",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "AI Agent Engineer",
-    "company_name": "Binance",
-    "location": "Remote",
-    "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by over 250 million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, Web3 features, and more. We leverage the power of digital assets and blockchain to build an inclusive financial ecosystem to advance the freedom of money and improve financial access for people around the world. We are building AI Agent systems for core use cases such as AI conversations and AI-powered trading. We are looking for an AI Agent R&D Engineer to develop a conversational agent platform and its underlying capabilities, including tool calling, memory, orchestration, and more. The goal is to transform large language model capabilities into stable, reliable, and continuously evolving product features that can be applied to real business scenarios.. Why Binance • Shape the future with the world’s leading blockchain ecosystem • Collaborate with world-class talent in a user-centric global organization with a flat structure • Tackle unique, fast-paced projects with autonomy in an innovative environment • Thrive in a results-driven workplace with opportunities for career growth and continuous learning • Competitive salary and company benefits • Work-from-home arrangement (the arrangement may vary depending on the work nature of the business team) Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success. By submitting a job application, you confirm that you have read and agree to our Candidate Privacy Notice. Responsibilities Develop an enterprise-grade conversational agent platform to support core business scenarios such as AI search, token insight conversations, trading assistant Q&A, and trading strategy generation. Design and implement multi-turn conversation capabilities, including contextual memory, tool calling and orchestration, clarification and follow-up questioning, and fallback handling, to create a natural and coherent conversational experience. Build and optimize the large-model application pipeline, including prompt engineering, retrieval-augmented generation (RAG), tool calling / function calling, and workflow orchestration. Work closely with product, algorithm, data, and trading teams to deploy conversational AI capabilities into real business scenarios and continuously drive iterative improvements. Establish quality monitoring and evaluation systems for production environments, continuously improving key metrics such as first-resolution rate, conversation completion rate, response latency, and user satisfaction. Ensure system stability, security, and compliance, while continuously improving performance, availability, and observability under high-concurrency scenarios. Qualifications Master’s degree or above in Computer Science or a related field is preferred. More than 2 years of backend development experience, with solid engineering skills in Java or Python and familiarity with common microservices architectures. Hands-on experience in deploying large-model / AI applications, with a deep understanding of key technologies such as prompt engineering, RAG, vector retrieval, and function calling. Strong complex system design capabilities, with familiarity in caching, message queues, databases, and service governance. Strong interest in digital asset trading, market structure, on-chain data, and token-related information, with a willingness to deeply understand trader needs and behaviors. Strong data analysis and troubleshooting skills, with the ability to drive continuous system improvement based on logs and metrics. Strong cross-functional communication and project execution skills, with a results-oriented mindset. Preferred Qualifications Experience in AI search, financial information retrieval, or token / project research products. Experience with trading products, market analysis, quantitative tools, or strategy platforms. Experience building agent platforms, A/B testing frameworks, or evaluation datasets. Familiarity with technologies such as Redis, Kafka, Elasticsearch, and vector databases. Why Binance Shape the future of finance Collaborate with world-class talent in a user-centric global organization with a flat structure Tackle challenging projects in a fast-paced and innovative enviornment with autonomy Thrive in a results-driven workplace with opportunities for career growth and continuous learning Competitive salary and company benefits Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team) Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success. By submitting a job application, you acknowledge that you have read our Candidate Privacy Notice . We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-11-24",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/156835-ai-agent-engineer",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Performance Engineer - Benchmarking",
-    "company_name": "Supabase",
-    "location": "Remote",
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About this role We’re hiring experienced performance engineers to make performance measurement at Supabase rigorous, repeatable, and actionable by product teams. This role owns the benchmarking and profiling systems we use to detect regressions, explain performance changes, and publish credible numbers for customers and the market. You’ll build the tooling and the methodology and make it easy for product teams to use it correctly. You’d join a new performance team as one of its first members, working alongside a deeply seasoned performance engineer, with the team growing to roughly six this year. There’s no legacy process to inherit — you’ll help define how we measure and communicate performance metrics at Supabase. What you’ll do Build and evolve benchmarking, profiling, and load-testing tooling (cloud, database, and end-to-end). Define benchmark suites and reference workloads that reflect real customer behavior (and evolve them as the products change). Establish performance baselines and regression gates across products (variance tracking, environment control, and detection of changes). Build mechanisms that turn benchmark results into action: triage workflows, owner routing, and clear, reproducible reports. Partner closely with database teams (e.g. Multigres, OrioleDB) to identify bottlenecks and land concrete performance improvements. Enable the company to publish credible, repeatable performance numbers for customers and the market. Help teams self-serve performance testing and make performance a first-class engineering concern. Problems you might work on Build our continuous benchmarking infrastructure so product teams can spot performance regressions early. Ideally, teams can run benchmarks directly on PRs or locally while developing a feature. Analyze and eliminate issues with load generators, workloads or benchmark environments to ensure that benchmarks are reliable indicators for actual product performance. Build regression triage tooling that pinpoints what changed (diffing, profiles/traces, query-level attribution). Help product teams so they can analyze the root cause of performance regressions in benchmark environments themselves. What we’re looking for Deep experience in performance engineering, benchmarking, and profiling of complex distributed systems. Specifically, you have owned benchmarking systems where reproducibility and controlling variance mattered. Strong systems intuition (databases, storage, networking, cloud infrastructure). Comfortable working across product, infra, and database teams. Pragmatic, tooling-oriented mindset with strong communication skills. Depth on at least one end of that stack: Linux kernel internals (virtual memory, scheduling, networking, IO) or database internals (query planning, storage engines, buffer and WAL management) What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-11-23",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/156582-performance-engineer-benchmarking",
-    "skills": [
-      "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "Performance Engineer - Performance Analysis & Tuning",
-    "company_name": "Supabase",
-    "location": "Remote",
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're hiring experienced performance engineers to find and land performance wins across the Supabase stack — from the query optimiser to block device level, and across the network paths and cloud infrastructure that connect our distributed platform. This is a performance delivery role: real, measured improvements to our database, platform, and APIs as we scale toward enterprise and platform-grade workloads. The methodologies you develop and tooling you build exist to multiply that delivery. You'd join a new performance team as one of its first members, working alongside a deeply seasoned performance engineer, with the team growing to roughly six this year. There's no legacy process to inherit — you'll help define how performance engineering works at Supabase. What you'll do Find bottlenecks in live production systems and characterize them precisely enough that the owning team can act on them without you in the room. Partner closely with database teams (e.g. Multigres, OrioleDB) and infra teams to land concrete performance improvements. Build, communicate, and evolve performance methodologies and tooling that turn live production data into actionable insight. Partner with the observability team to capture the right signals and establish a unified view of platform performance (latency, throughput, tail behavior) across products. Help teams self-serve performance analysis and make performance a first-class engineering concern. Problems you might work on Tune the kernel's paging behavior to production workloads Reduce memory overhead in OrioleDB and Multigres Identify and eliminate sources of latency spikes from application to kernel level Identify scalability bottlenecks across the entire stack and work the appropriate teams in Supabase and the wider community to resolve them What we're looking for Deep experience in performance engineering, specifically performance analysis of complex distributed systems. You can walk the whole stack: follow a tail-latency problem from the query optimizer through the syscall boundary to the IO scheduler — or across pooler hops, network paths, and availability zones — reading profiles and traces at every layer. Depth on at least one end of that stack: Linux kernel internals (virtual memory, scheduling, networking, IO) or database internals (query planning, storage engines, buffer and WAL management) Strong working knowledge of networking and cloud infrastructure performance: TCP behavior under load, network virtualization overhead, and the performance characteristics of AWS primitives (EBS throughput and IOPS, instance network limits, placement groups, cross-AZ latency). Proven ability to turn performance insights into real product and architecture improvements — including getting teams you don't belong to to prioritize and ship the fix. Strong written communication: your problem characterisations are precise, reproducible, and compelling on their own. Pragmatic, tooling-oriented mindset; comfort working across product, infra, and database teams. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-11-23",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/156581-performance-engineer-performance-analysis-tuning",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-    "company_name": "Canonical",
-    "location": "Remote",
-    "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a C++/Rust Graphics and Windowing System Software Engineer. We build Mir – a high-performance, high-efficiency technology stack for window managers, display subsystems and solutions built on top of it, like Ubuntu Frame. Leading with vision, we shape the technology stack that empowers communities to realize a world where apps work seamlessly in every graphical environment. Our goal is to enable the whole spectrum of graphics from single-purpose screens through edge devices to full desktop environments. We also set the pace for graphics enablement across the Ubuntu certified hardware ecosystem. Our daily drill includes design, development and testing of features as well as working with the community and responding to issues and user inquiries. Most of the software is written in C++, with support tooling in scripting languages. We will use Rust as an evolutionary step forward. Thus candidates are required to have strong skills in both Rust and C++. We're growing the team and looking for new colleagues who share our passion for precision, performance and user experience. We are hiring on various career levels with a minimum of 2 years industry experience. We are looking for people who ideally have experience in building window compositing systems or graphics device experience. We're committed to creating an outstanding developer experience, secure foundations, and easy access to today's most used graphics toolkits and libraries. This is an excellent opportunity for someone who wants to have a meaningful impact on modern display technologies that will impact millions of developers and users. Canonical offers a fast-paced team environment and a career full of learning and development opportunities across the open source spectrum. Location: This role will be based remotely in the EMEA or APAC region. The role entails Design and implementation of features across the Mir stack Assisting in debugging, tracking down and fixing issues Participating in our engineering process through code and architectural review Creating and improving tests and performance benchmarks to catch issues early Creating and maintaining documentation to enhance the developer experience Engaging with the open source community and commercial partners Collaborating proactively with a distributed team What we are looking for in you Excellent Bachelor’s or equivalent degree in Computer Science, STEM or similar and 2+ years of working experience Excellent modern C++ and excellent Rust programming skills Familiarity with Linux as a development and deployment platform Ability to collaborate remotely with a diverse set of team members and remain highly motivated, productive, and organized Ability to travel internationally twice a year for company events up to two weeks long Nice-to-have skills You have experience with the Wayland protocol ecosystem and compositors You are familiar with OpenGL, Vulkan, Flutter and other graphics, toolkits and animation frameworks You have a solid understanding of asynchronous programming and concurrency patterns You have proven ability to consistently deliver robust code to production You have strong written and verbal communication skills to document and present software developed What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Team Member Assistance Program & Wellness Platform Opportunity to travel to new locations to meet colleagues Priority Pass and travel upgrades for long-haul company events About Canonical Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration. #LI-Remote #Linux #Graphics #OpenSource #Canonical #Mir #Rust #C++",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-11-23",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/151197-c-rust-graphics-and-windowing-system-software-engineer-mir",
     "skills": [
       "Software Engineering"
     ]

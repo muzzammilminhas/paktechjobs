@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-11-30T07:20:12+05:00",
+  "last_success_at": "2026-12-01T14:40:00+05:00",
   "jobs": [
     {
       "job_title": "Customer Solutions Architect",
@@ -670,7 +670,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-30",
+      "posted_date": "2026-12-01",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/152057-multigres-engineer",
       "skills": [
@@ -750,51 +750,6 @@
       "job_url": "https://jobicy.com/jobs/152331-sr-supplier-quality-engineer-i",
       "skills": [
         "QA & Testing"
-      ]
-    },
-    {
-      "job_title": "SDET II",
-      "company_name": "Tala",
-      "location": "Remote",
-      "description": "About Tala Tala is AI-native credit infrastructure for the global majority, combining proprietary risk intelligence with an expanding network of capital and distribution partners to power credit access at scale. Backed by more than $500 million in funding, Tala has distributed more than $7 billion in capital to more than 13 million customers across Africa, Latin America, and Asia—building one of the most robust datasets on thin-file borrowers anywhere in the world. Our mission is simple yet bold: to unleash the economic power of the global majority. We are looking for daring, data-driven leaders passionate about building the trust and credit infrastructure for the global majority. Our pioneering work and proven impact have earned us consistent recognition, including being named to: CNBC’s Disruptor 50 for five years. CNBC’s World's Top Fintech Companies for two consecutive years. Forbes’ Fintech 50 list for nine consecutive years. Visionary investors, persuaded by the economic power of the global majority, have committed half a billion dollars in equity and debt to Tala's success. Given the global nature of our team, we operate on a remote-first approach with office hubs in Santa Monica, CA (HQ); Nairobi, Kenya; Mexico City, Mexico; Manila, the Philippines; and Bangalore, India. Most Talazens join us because they connect with our mission. If you are energized by the impact you can make at Tala, we’d love to hear from you! The Role We are looking for a Software Development Engineer in Test (Sr. SDET) who is passionate about using cutting-edge test automation tools and technologies to create robust test frameworks and test suites in order to speed up the product delivery process without compromising quality and performance. This hands-on, roll-up-your-sleeves role will ensure quality control across Tala’s backend services and mobile applications in multiple markets. What You'll Do Develop test automation suites to expand test coverage to all our microservices and integrate it into regression and release process Support the team for all releases and communicate issues to product in a timely manner Deliver tools to help test integration with third-party services (Payment Rails, SMS/Email, KYC (know your customer), Analytics, etc.) Integrate automated tests execution into the software development process Collaborate with Squad Lead and other key stakeholders to strategize rollout Support and collaborate with cross-functional teams (Product, Data, Credit, and Business Development) in identifying automation areas to further increase the quality of our product Maintain, review, propose and implement improvements to existing frameworks, tools and processes Continuous Learning of new tools and helping the team in optimizing the test framework consistently. What You'll Need Minimum 4+ years of experience in building test tools and frameworks using Groovy/Kotlin/ Java/ Scala, Jenkins or similar CI-CD tools, Linux/ Mac OSX for either backend or frontend services Hands-on experience developing with AI coding assistants and agents (e.g., Claude Code, GitHub Copilot, OpenAI Codex). Proven track record of designing, building, and refining custom AI skills, workflows, and autonomous agents. Experience with BDD testing paradigm and one of the Behavior Driven Testing frameworks such as Spock or JBehave or cucumber Knowledge in microservices and automation Experience working in an Agile development process (Scrum/ Kanban) Experience with one or more version control systems such as Github, Gitlab Compensation Additional Information Our vision is to build a new financial ecosystem where everyone can participate on equal footing and access the tools they need to be financially healthy. We strongly believe that inclusion fosters innovation and we’re proud to have a diverse global team that represents a multitude of backgrounds, cultures, and experience. We hire talented people regardless of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, or disability status.",
-      "experience": "Senior",
-      "job_type": "Remote",
-      "salary": "",
-      "posted_date": "2026-09-01",
-      "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/152328-sdet-ii",
-      "skills": [
-        "QA & Testing"
-      ]
-    },
-    {
-      "job_title": "Full Stack Product Engineer Intern, Agent Native",
-      "company_name": "Mactores",
-      "location": "Remote",
-      "description": "About Mactores Mactores is the agent-native AWS modernization firm. Most enterprise modernization stalls at pilots and handoffs; ours ships, production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, the agent platform built by Mactores' founders' sister company, Aedeon Inc. Aedeon absorbs the repetitive 60–70% of engagement work, discovery, mapping, validation, test generation, while forward-deployed engineers own architecture, judgment, and cutover. Mactores is Aedeon's flagship deployment partner: field delivery informs the platform roadmap, and the platform shapes how we deliver. About Aedeon Aedeon is the agent platform for enterprise modernization, built by Aedeon Inc., a separate product company founded by the same team that founded Mactores. Aedeon turns the systems already running a business applications, databases, data platforms, business rules, workflows into governed AI agents, grounded in a persistent Code Intelligence Graph of the customer's own code and verified through behavior-equivalence proof. Aedeon is delivered as a product, not a services engagement, and runs without mandatory forward-deployed engineers. This internship puts you inside the platform side of Aedeon: you'll help build product features on the Aedeon frontend, working alongside senior full-stack engineers who will mentor you through the full delivery lifecycle, building features, writing test cases, and validating releases. You'll get hands-on exposure to a real product with real enterprise customers, not a sandbox project. What you'll do? Product development Assist in designing, building, and maintaining features across the Aedeon frontend (React + Next.js) under the guidance of senior engineers. Work with product managers, designers, and backend engineers to understand requirements and help take features from spec to shipped, tested release. Participate in sprint planning, backlog grooming, and retrospectives, and start building a product-first perspective. Learning release discipline Learn how features are owned end to end — from development through deployment and post-release validation. Practice breaking down tasks against sprint timelines and flagging blockers early. Shadow how the team coordinates with DevOps and QA to keep releases clean and repeatable. Testing and quality Learn test-driven development: write test cases before code, under mentor review. Help write test cases for features you work on — functional flows, edge cases, and regression scenarios. Get exposure to AI-assisted tools for generating test coverage, and to automated test suites (E2E, integration, unit) wired into CI/CD. Collaboration and documentation Write clear, well-documented code and submit pull requests for review. Document your work features, test plans, decisions in Confluence or equivalent, in a way others can follow without you in the room. What we're looking for? Frontend fundamentals Currently pursuing, or recently completed, a degree in Computer Science, Engineering, or a related field (final-year students welcome). Working knowledge of React.js fundamentals components, state, hooks. Familiarity with HTML5, CSS3, and JavaScript/TypeScript basics. Some exposure to Next.js, Git, and modern frontend tooling is a plus, but not required, we'll teach you. No prior professional experience required; personal projects, coursework, or hackathon work count. Mindset Curiosity about how production software actually ships — not just how it's coded. Comfortable asking for feedback and iterating quickly on it. Genuine interest in testing discipline and quality, not just feature output. You'll be preferred if you've Any exposure to AWS services (S3, DynamoDB, Cognito) through coursework or personal projects. Familiarity with Playwright, Cypress, or any automated testing framework. A GitHub profile or portfolio showing projects you've built. Compensation Additional Information Life at Mactores We care about creating a culture that makes a real difference in the lives of every Mactorian. Our 10 Core Leadership Principles that honor Decision-making, Leadership, Collaboration, and Curiosity drive how we work. 1. Be one step ahead 2. Deliver the best 3. Be bold 4. Pay attention to the detail 5. Enjoy the challenge 6. Be curious and take action 7. Take leadership 8. Own it 9. Deliver value 10. Be collaborative We would like you to read more details about the work culture on https://mactores.com/careers The Path to Joining the Mactores Team At Mactores, our recruitment process is built around distinct structured stages. Here's an overview of what to expect at each stage: Take-home Assessment: A technical task relevant to the role, so you can demonstrate your thinking and approach at your own pace. Technical Interview: A hands-on session with one of our panel members covering your technical skills, hands-on experience, and how you deliver quality under pressure. HR Discussion: During this 30-minute session, you'll have the opportunity to discuss the offer and next steps with a member of the HR team. At Mactores, we are committed to providing equal opportunities in all of our employment practices, and we do not discriminate based on race, religion, gender, national origin, age, disability, marital status, military status, genetic information, or any other category protected by federal, state, and local laws. This policy extends to all aspects of the employment relationship, including recruitment, compensation, promotions, transfers, disciplinary action, layoff, training, and social and recreational programs. All employment decisions will be made in compliance with these principles. Note: Please answer as many questions as possible with this application to accelerate the hiring process.",
-      "experience": "Senior",
-      "job_type": "Remote",
-      "salary": "",
-      "posted_date": "2026-09-01",
-      "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/152300-full-stack-product-engineer-intern-agent-native",
-      "skills": [
-        "Software Engineering"
-      ]
-    },
-    {
-      "job_title": "Database Migration Engineer",
-      "company_name": "Mactores",
-      "location": "Remote",
-      "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, the agent platform built by Mactores' founders' sister company, which absorbs the repetitive 60–70% of engagement work, discovery, dependency mapping, validation, test generation, that traditional consulting bills human hours against. Forward-deployed engineers own the rest: architecture, judgment, and cutover, on dates we commit to in the contract. Every database migration has a layer the tools can't finish. AWS SCT converts what it can and flags the rest, the SQL that ran fine on the source engine and behaves differently on the target, the logic no one documented. Senior engineers own the hardest of those calls; this role is where you build toward that, working through the conversion, validation, and reconciliation work with support from senior team members on the calls that need more judgment. As our Database Migration Engineer, you'll work inside our Application & Database Modernization pillar, supporting hands-on migration work across engagements (Oracle-to-PostgreSQL/Aurora and SQL Server-to-PostgreSQL, depending on project). Aedeon and AWS tooling absorb the repeatable conversion and regression work; you'll handle the conversion, testing, and reconciliation tasks directly, and work closely with senior engineers on the more complex SCT findings and performance edge cases. You'll work with application teams, cloud engineers, and customer stakeholders under the guidance of a lead engineer to land migrations that perform, reconcile, and hold up after go-live. What you'll do? Convert SQL, stored procedures, and database objects to PostgreSQL-compatible SQL/PLpgSQL, escalating complex or ambiguous cases to a senior engineer. Work through AWS SCT (Schema Conversion Tool) findings, flagging limitations that need senior review. Maintain the Flyway migration codebase: versioned scripts, repeatable migrations, rollbacks. Identify and troubleshoot database-related application bugs, with support on the harder cases. Support query optimization for PostgreSQL: execution plans, indexing, query rewrites. Monitor AWS DMS during full load and CDC phases and flag issues to the lead engineer. Assist in diagnosing DMS data and performance issues. Validate and reconcile data between source and target databases, proof, not confidence. Work with application teams to align SQL behavior and performance expectations before cutover. What you'll bring? A Bachelor's degree in Computer Science or a related field. 3–5 years of experience as a database developer/engineer, with exposure to migration work. Working experience with at least one of: Oracle, Microsoft SQL Server, and PostgreSQL / Aurora PostgreSQL. Some hands-on exposure to database migration projects (Oracle-to-PostgreSQL or SQL Server-to-PostgreSQL). Solid SQL skills and a working understanding of query performance tuning. Familiarity with AWS SCT and AWS DMS (hands-on exposure preferred, not required). Awareness of schema migration tools such as Flyway or Liquibase. Working knowledge of PostgreSQL fundamentals: indexing, execution plans. You'll be preferred if you've: Familiarity with AWS services: RDS/Aurora, CloudWatch, IAM. Familiarity with automation/config tools such as Ansible, Chef, or Puppet. Familiarity with IaC tools such as Terraform or CloudFormation. AWS Certified Database – Specialty or AWS Certified Solutions Architect (nice to have, not required). How we work? Aedeon absorbs the discovery, mapping, and validation grind — the 60–70% of hours a traditional consulting engagement of equivalent scope staffs for. Your hours go where the tools stop: conversion judgment, cutover strategy, and the procedural-code gaps only an engineer can close. We commit to fixed delivery dates and absorb the overage cost for delays inside our control, so the runbook you write and the cutover you run carry real weight. You embed with the customer's team and own the outcome — not a workstream, the outcome. Compensation Additional Information Life at Mactores We care about creating a culture that makes a real difference in the lives of every Mactorian. Our 10 Core Leadership Principles that honor Decision-making, Leadership, Collaboration, and Curiosity drive how we work. 1. Be one step ahead 2. Deliver the best 3. Be bold 4. Pay attention to the detail 5. Enjoy the challenge 6. Be curious and take action 7. Take leadership 8. Own it 9. Deliver value 10. Be collaborative We would like you to read more details about the work culture on https://mactores.com/careers The Path to Joining the Mactores Team At Mactores, our recruitment process is structured around three distinct stages: Pre-Employment Assessment: A series of evaluations of your technical proficiency and suitability for the role. Managerial Interview: The hiring manager engages with you in multiple discussions, 30 minutes to an hour each, covering technical skills, hands-on experience, leadership potential, and communication. HR Discussion: During this 30-minute session, you'll have the opportunity to discuss the offer and next steps with a member of the HR team. Mactores provides equal opportunities in all employment practices. We don't discriminate based on race, religion, gender, national origin, age, disability, marital status, military status, genetic information, or any other category protected by federal, state, and local laws. This applies to every part of the employment relationship, recruitment, compensation, promotions, transfers, disciplinary action, layoff, training, and social and recreational programs. Note: Please answer as many questions as possible with this application to accelerate the hiring process.",
-      "experience": "Senior",
-      "job_type": "Remote",
-      "salary": "",
-      "posted_date": "2026-09-01",
-      "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/152296-database-migration-engineer",
-      "skills": [
-        "Software Engineering"
       ]
     },
     {
@@ -1615,7 +1570,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-30",
+      "posted_date": "2026-11-30",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/157987-ads-quality-rater-thai-thailand",
       "skills": [
@@ -1630,7 +1585,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-30",
+      "posted_date": "2026-11-30",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/157984-ads-quality-rater-malay-malaysia",
       "skills": [
@@ -1645,7 +1600,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-30",
+      "posted_date": "2026-11-30",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/157980-ads-quality-rater-korean",
       "skills": [
@@ -1675,7 +1630,7 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-31",
+      "posted_date": "2026-12-01",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/158200-senior-hubspot-implementation-specialist",
       "skills": [
@@ -1690,7 +1645,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-10-31",
+      "posted_date": "2026-12-01",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/158199-ads-quality-rater-vietnamese-vietnam",
       "skills": [
@@ -2295,6 +2250,36 @@
       "job_url": "https://jobicy.com/jobs/164872-msr-project-chinese-culture-expert",
       "skills": [
         "QA & Testing"
+      ]
+    },
+    {
+      "job_title": "Forward Deployed Engineer, APJ",
+      "company_name": "Arize AI",
+      "location": "Remote",
+      "description": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We are seeking an experienced Forward Deployed AI Engineer to work directly with client engineering teams, manage multiple concurrent projects, and drive technical solutions that extend beyond our core platform offering. This is a client-facing, hands-on technical role that combines deep AI expertise with business acumen to deliver results on tight timelines while building lasting client relationships. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Partner directly with enterprise AI teams to design, implement, and scale production-grade GenAI observability and evaluation programs. Lead technical discussions with customer stakeholders ranging from engineers to senior executives, translating business priorities into scalable technical solutions. Build custom integrations, tooling, and workflows that extend the Arize platform to meet customer-specific requirements. Manage multiple concurrent customer engagements, driving projects from scoping through delivery while maintaining a high bar for technical execution and customer experience. Collaborate cross-functionally with Sales, CS, Product, and Engineering teams to shape implementation strategy, influence product direction, and expand customer impact. Help define and scale best practices, technical playbooks, and delivery methodologies for the growing Forward Deployed Engineering team. What We’re Looking For Software Development: 2-5 years of hands-on software development experience with strong technical foundations. We work extensively in Python, Java, and TypeScript, and expect candidates to be comfortable working in at least two of those languages. ML/AI Engineering: Experience building MLOps pipelines and/or developing, deploying, and iterating on Generative AI applications in production environments.. Cloud Technologies : Experience working with public cloud platforms (e.g., AWS, GCP, Azure) as well as containerization and orchestration technologies (e.g., Docker and Kubernetes). Communication: Excellent communication skills with the ability to work effectively across both technical and business audiences. You should be comfortable engaging with senior executives on business outcomes and metrics, collaborating with engineers on technical implementation details, and translating seamlessly between the two. Project Management: Proven ability to manage multiple client engineering engagements simultaneously and deliver high-quality technical outcomes under demanding timelines. Adaptability: Comfortable operating in fast-paced startup or consulting environments, with the ability to navigate diverse client organizations, technical stacks, and evolving priorities. Passion for AI: We live and breathe AI at Arize. The strongest candidates are genuinely excited about the space and energized by staying at the forefront of rapidly evolving AI technologies. Actual compensation is determined based upon a variety of job related factors that may include: transferable work experience, skill sets, and qualifications. Total compensation also includes unlimited paid time off, generous parental leave plan, and others for mental and wellness support. More About Arize Arize’s mission is to make the world’s AI work—and work for people. Our founders came together through a shared frustration: while investments in AI are growing rapidly across every industry, organizations face a critical challenge—understanding whether AI is performing and how to improve it at scale. Learn more about what we're doing here: https://techcrunch.com/2025/02/20/arize-ai-hopes-it-has-first-mover-advantage-in-ai-observability/ https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/ Diversity & Inclusion @ Arize Our company's mission is to make AI work and make AI work for the people, we hope to make an impact in bias industry-wide and that's a big motivator for people who work here. We actively hope that individuals contribute to a good culture Regularly have chats with industry experts, researchers, and ethicists across the ecosystem to advance the use of responsible AI Culturally conscious events such as LGBTQ trivia during pride month We have an active Lady Arizers subgroup",
+      "experience": "Senior",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-01",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/165112-forward-deployed-engineer-apj",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "AI Application Engineer, APJ",
+      "company_name": "Arize AI",
+      "location": "Remote",
+      "description": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first prototype to production scale, Arize unifies build, test, and run in a single workspace, so teams can ship faster with confidence. Arize serves a rapidly growing customer base of 150+ leading enterprises and Fortune 500 companies. Customers like Booking.com , Uber, Siemens, and PepsiCo leverage Arize to deliver AI that works. The Opportunity We’re looking for an AI Application Engineer who thrives on solving hard problems with code. In this role, you'll have the opportunity to work at the cutting edge of generative AI in a high-impact role with autonomy and ownership. While we are a remote-first company, the nature of this role requires candidates to be based in the Singapore area. What You’ll Do Debug and fix issues in our platform (and ship PRs with your fixes). Build internal tools and copilots powered by generative AI to supercharge our team. Rapidly prototype proof-of-concepts for customer use cases. Work across Engineering, Product, and Solutions to unblock customers and push the boundaries of AI adoption. What We’re Looking For You have 2-5 years of experience in software. Strong in Python and Golang ; comfortable shipping fixes in production systems. Hands-on with generative AI (LLM APIs, frameworks, building copilots or automations) Hands-on with OpenTelemetry and deep familiarity with distributed tracing concepts. Familiarity with AI frameworks (CrewAI, Langchain, Langgraph, DiFy, LiteLLM, etc). Familiarity or eagerness to learn JavaScript/TypeScript . Great debugger, creative problem solver, and fast learner. Independent and resourceful. You create solutions, not dependencies. Bonus Points (but not required!) Experience in a customer-facing role Built copilots, plugins, or custom GenAI-powered applications. Open-sourced or contributed PRs to real codebases. Startup or fast-moving environment experience. Actual compensation for this role is determined based upon a variety of job related factors that may include: transferable work experience, skill sets, and qualifications. Specific benefits, eligibility, and entitlements vary by country, local regulations, and employment arrangement. Additional details will be shared during the hiring process. More About Arize Arize’s mission is to make the world’s AI work—and work for people. Our founders came together through a shared frustration: while investments in AI are growing rapidly across every industry, organizations face a critical challenge—understanding whether AI is performing and how to improve it at scale. Learn more about what we're doing here: https://techcrunch.com/2025/02/20/arize-ai-hopes-it-has-first-mover-advantage-in-ai-observability/ https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/ Diversity & Inclusion @ Arize Our company's mission is to make AI work and make AI work for the people, we hope to make an impact in bias industry-wide and that's a big motivator for people who work here. We actively hope that individuals contribute to a good culture Regularly have chats with industry experts, researchers, and ethicists across the ecosystem to advance the use of responsible AI Culturally conscious events such as LGBTQ trivia during pride month We have an active Lady Arizers subgroup",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-11-30",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/165089-ai-application-engineer-apj",
+      "skills": [
+        "Software Engineering"
       ]
     }
   ]
