@@ -1,51 +1,5 @@
 [
   {
-    "date": "2026-08-28",
-    "total": 120,
-    "skills": {
-      "AI/ML": 12,
-      "AWS": 13,
-      "Android": 10,
-      "C++": 33,
-      "Cypress": 1,
-      "Dart": 2,
-      "Docker": 24,
-      "FastAPI": 1,
-      "Flutter": 16,
-      "Java": 7,
-      "JavaScript": 8,
-      "Kotlin": 1,
-      "Kubernetes": 36,
-      "MongoDB": 2,
-      "Next.js": 2,
-      "Node.js": 3,
-      "PHP": 2,
-      "PostgreSQL": 11,
-      "Python": 60,
-      "QA": 1,
-      "React": 17,
-      "SQL": 6,
-      "Swift": 2,
-      "TypeScript": 9,
-      "Vue": 2,
-      "iOS": 10
-    },
-    "cities": {
-      "Other": 23,
-      "Remote": 97
-    },
-    "experience": {
-      "Entry Level": 9,
-      "Lead/Manager": 42,
-      "Mid Level": 31,
-      "Senior": 38
-    },
-    "job_types": {
-      "Onsite": 23,
-      "Remote": 97
-    }
-  },
-  {
     "date": "2026-08-29",
     "total": 132,
     "skills": {
@@ -4763,6 +4717,62 @@
       "Hybrid": 6,
       "Onsite": 383,
       "Remote": 156
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "total": 573,
+    "skills": {
+      "AI/ML": 21,
+      "AWS": 29,
+      "Android": 7,
+      "Angular": 1,
+      "C#": 3,
+      "C++": 23,
+      "Cypress": 2,
+      "Dart": 1,
+      "Django": 1,
+      "Docker": 25,
+      "FastAPI": 1,
+      "Flutter": 10,
+      "Java": 19,
+      "JavaScript": 14,
+      "Kotlin": 4,
+      "Kubernetes": 39,
+      "Laravel": 3,
+      "MongoDB": 1,
+      "Next.js": 8,
+      "Node.js": 7,
+      "PHP": 5,
+      "PostgreSQL": 27,
+      "PyTorch": 1,
+      "Python": 57,
+      "QA": 30,
+      "React": 26,
+      "SQL": 15,
+      "Selenium": 1,
+      "Spring": 5,
+      "Supabase": 15,
+      "Swift": 1,
+      "TensorFlow": 1,
+      "TypeScript": 23,
+      "Vue": 3,
+      "iOS": 6
+    },
+    "cities": {
+      "Other": 397,
+      "Remote": 176
+    },
+    "experience": {
+      "Entry Level": 40,
+      "Lead/Manager": 168,
+      "Mid Level": 291,
+      "Senior": 74
+    },
+    "job_types": {
+      "Hybrid": 6,
+      "Onsite": 386,
+      "Remote": 181
     }
   }
 ]
