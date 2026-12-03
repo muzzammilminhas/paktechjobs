@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T21:31:42+05:00",
+  "generated_at": "2026-12-04T01:48:23+05:00",
   "publish_status": "published",
   "publish_message": "Fresh and cache-backed source results passed validation.",
   "guard_streak": 0,
-  "previous_count": 545,
-  "published_count": 573,
+  "previous_count": 573,
+  "published_count": 578,
   "fresh_sources": 2,
   "cached_sources": 0,
   "failed_sources": 3,
@@ -14,11 +14,11 @@
     {
       "source": "Rozee.pk",
       "status": "degraded",
-      "live_count": 20,
-      "cached_count": 377,
-      "effective_count": 397,
-      "last_success_at": "2026-12-02T21:31:42+05:00",
-      "message": "Live scrape was unusually small; 377 cached listings were retained."
+      "live_count": 21,
+      "cached_count": 381,
+      "effective_count": 402,
+      "last_success_at": "2026-12-04T01:48:23+05:00",
+      "message": "Live scrape was unusually small; 381 cached listings were retained."
     },
     {
       "source": "Mustakbil.com",
@@ -41,11 +41,11 @@
     {
       "source": "Jobicy APAC",
       "status": "degraded",
-      "live_count": 40,
-      "cached_count": 136,
+      "live_count": 37,
+      "cached_count": 139,
       "effective_count": 176,
-      "last_success_at": "2026-12-02T21:31:42+05:00",
-      "message": "Live scrape was unusually small; 136 cached listings were retained."
+      "last_success_at": "2026-12-04T01:48:23+05:00",
+      "message": "Live scrape was unusually small; 139 cached listings were retained."
     },
     {
       "source": "Remote OK",
