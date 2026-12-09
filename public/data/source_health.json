@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-08T11:56:56+05:00",
+  "generated_at": "2026-12-09T10:13:30+05:00",
   "publish_status": "published",
   "publish_message": "Fresh and cache-backed source results passed validation.",
   "guard_streak": 0,
-  "previous_count": 579,
-  "published_count": 565,
-  "fresh_sources": 1,
-  "cached_sources": 1,
+  "previous_count": 565,
+  "published_count": 568,
+  "fresh_sources": 2,
+  "cached_sources": 0,
   "failed_sources": 3,
   "total_sources": 5,
   "cache_ttl_days": 14,
   "sources": [
     {
       "source": "Rozee.pk",
-      "status": "cached",
-      "live_count": 0,
-      "cached_count": 383,
+      "status": "degraded",
+      "live_count": 20,
+      "cached_count": 363,
       "effective_count": 383,
-      "last_success_at": "2026-12-06T06:59:04+05:00",
-      "message": "Live scrape returned no jobs; serving the last good cache (up to 14 days)."
+      "last_success_at": "2026-12-09T10:13:30+05:00",
+      "message": "Live scrape was unusually small; 363 cached listings were retained."
     },
     {
       "source": "Mustakbil.com",
@@ -41,11 +41,11 @@
     {
       "source": "Jobicy APAC",
       "status": "degraded",
-      "live_count": 50,
-      "cached_count": 132,
-      "effective_count": 182,
-      "last_success_at": "2026-12-08T11:56:56+05:00",
-      "message": "Live scrape was unusually small; 132 cached listings were retained."
+      "live_count": 34,
+      "cached_count": 151,
+      "effective_count": 185,
+      "last_success_at": "2026-12-09T10:13:30+05:00",
+      "message": "Live scrape was unusually small; 151 cached listings were retained."
     },
     {
       "source": "Remote OK",
