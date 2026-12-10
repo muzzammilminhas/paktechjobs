@@ -1,243 +1,78 @@
 [
   {
-    "job_title": "Filters",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "Min. Salary 5,000 - 1,000,000+",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "job_title": "Software Engineer",
+    "company_name": "Cloudbeds",
+    "location": "Remote",
+    "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: Thailand is one of Cloudbeds’ largest and most important markets, and Thai hoteliers run on an integration stack most of the world never sees. Hundreds of our largest Thai properties depend on these connections every day, and when one breaks, a front desk agent stops being a host and servicing guests. As our Software Engineer - Integrations in Thailand, you’ll be the engineer who makes that stack reliable. You’ll work hand in hand with our long-standing local integration partner, MecX Tech, and with Cloudbeds’ Integrations Product and Engineering teams, to diagnose and fix integration issues at the code level, harden the integrations our customers rely on most, and design and build new integrations for the Thai market. This is a hands-on build role with a customer-facing edge. You’ll own the hardest technical escalations, ship the fixes, and then build the tooling, monitoring and documentation that stop the same problem from coming back. You’ll champion our AI Smarts + Hospitality Hearts mission by using AI-assisted development and automation to move fast, so more of your time goes to the problems that genuinely need an engineer. Our Integrations Team Cloudbeds connects to hundreds of partners across payments, accounting, distribution, access control, guest experience and government reporting. Our Integrations Product and Engineering teams design those connections, our partners build on our Open API, and our Customer Success team makes sure hoteliers get the outcome they were promised. You’ll sit at the center of all three for the Thai market, with a direct line into how integrations are prioritized, built and supported across APAC. What You Bring to the Team Become the engineering subject matter expert on our Thailand integrations, starting with the MecX Tech portfolio: accounting (Carmen, FlowAccount), government guest reporting (TM30 / RR4), local payment gateways, door locks, ID and passport readers, and POS. Investigate integration failures end to end, across Cloudbeds APIs and webhooks, partner services, logs and data, and ship code-level fixes rather than workarounds. Serve as the primary technical escalation point for Support and Onboarding on these integrations. Work day-to-day with MecX Tech and other Thai development partners as a technical peer: joint debugging, code and design reviews, shared issue logs, release coordination, and clear technical specs for partner-built work. Help bring the most business-critical integrations onto Cloudbeds-managed infrastructure and source control, with proper deployment, logging, monitoring, and alerting, so issues are caught before a hotelier has to report them. Use your knowledge of C# to debug and diagnose issues within existing integrations, validate fixes with real customers, and build monitoring and tooling to keep things working smoothly. Create the diagnostic tools, runbooks, and dashboards that let Support and Onboarding resolve common integration issues without escalating to you. Turn recurring field issues into well-evidenced bug reports, API improvement requests and product feedback. Advocate for the Thai market inside Cloudbeds. Keep technical documentation, architecture notes, and knowledge base content current in both English and Thai. What Sets You Up for Success 4+ years building and supporting production integrations between third-party systems: REST APIs, webhooks, OAuth, JSON/XML payloads, data mapping, retries and error handling. Professional experience with C# and MySQL is a must. Python, JAVA, PHP, JS are a big plus. You must be comfortable reading and debugging code you didn’t write. Experience with cloud hosting (AWS preferred), Git-based workflows, CI/CD, logging and monitoring. You’ve been on the hook for something that had to keep running. You use AI coding and debugging tools as part of how you work, pick up unfamiliar systems quickly, and look for ways to automate the repetitive. Experience with hotel technology, such as PMS, channel managers, payment gateways, POS, door locks or hotel accounting systems. Understanding night audit, revenue posting and how a hotel closes its day is a major plus. Native or business-fluent Thai plus strong professional English. You can debug with a Thai partner’s developers in the morning and write a clear technical design for a global engineering team in the afternoon. You are comfortable as the senior technical person in your time zone, set your own priorities, and know when and how to escalate. Able to explain technical root causes and trade-offs to engineers, product managers, support agents, and non-technical hotel staff alike. Comfortable working alongside people from diverse cultures and backgrounds across many time zones. Bonus Skills to Stand Out Direct experience with Carmen Software, FlowAccount, or another hotel back-office or accounting platform. Hands-on experience with TM30 / RR4 or other government guest reporting integrations. Experience integrating Thai or APAC payment gateways (for example, 2C2P, KBank, SCB, KTB, PromptPay). Experience with Windows-hosted services, desktop agents, or on-premises hardware integrations (door locks, ID readers, POS). Prior experience at or with a Thai hospitality technology partner, reseller, or system integrator. Experience with the Cloudbeds Open API or another PMS API. Work Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorship for work visas. What to Expect - Your Journey with Us Behind Cloudbeds' revolutionary technology is a team redefining what's possible in hospitality. We're 650+ team members across 40+ countries, bringing together elite engineers, AI architects, world-class designers, hoteliers, and hospitality veterans to solve challenges others haven't dared to tackle. Our diverse team speaks 30+ languages, but we all share one language: a passion for innovation and travel. From pioneering breakthroughs in machine learning to revolutionizing how hotels operate, we're not just watching the future of hospitality unfold – we're coding it, designing it, writing it, and shipping it. If you're ready to work alongside some of the brightest minds in tech who are obsessed with using AI to transform a trillion-dollar industry, this is your chance to be part of something extraordinary. Learn more online at cloudbeds.com Cloudbeds Awards : Winner – Hotel Management Software | HotelTechAwards (2026) Overall 10 Best Places to Work | HotelTechAwards (2026) Overall Top 10 Hotelier's Choice | HotelTechAwards (2026) Finalist – Property Management Systems (PMS) & Channel Managers | HotelTechAwards (2026) Most Loved Workplace® Certified (2024) Deloitte Technology Fast 500 (2024) Discover our Benefits: Remote First, Remote Always PTO in accordance with local labor requirements Fully Paid Parental Leave Home office stipend based on country of residency Professional development courses in Cloudbeds University Access to professional development, including manager training, upskilling, and knowledge transfer Everyone is Welcome - A Culture of Inclusion Cloudbeds is proud to be an Equal Opportunity Employer that celebrates the diversity in our global team! We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Cloudbeds is committed to the full inclusion of all qualified individuals. As part of this commitment, Cloudbeds will ensure that persons with disabilities are provided reasonable accommodations in the hiring process. We encourage deaf, hard-of-hearing, deaf-blind, and deaf-disabled individuals to apply. If reasonable accommodation is needed to participate in the job application or interview process or to perform essential job functions, please contact our HR team by phone at (858) 201-7832 or via email at accommodations@cloudbeds.com. Cloudbeds will provide an American Sign Language (ASL) interpreter where needed as a reasonable accommodation for the hiring process. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Cloudbeds. Staffing, recruiting agencies, and individuals being represented by an agency are not authorized to use this site or to submit applications, and any such submissions will be considered unsolicited. Cloudbeds does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Cloudbeds employees, or any other company location. Cloudbeds is not responsible for any fees related to unsolicited resumes/applications.",
+    "experience": "Senior",
+    "job_type": "Remote",
+    "salary": "",
+    "posted_date": "2026-12-10",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/168276-software-engineer-18",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Jobs",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Korean Metadata Specialist in Japan",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Welocalize is currently seeking a Korean Metadata Specialist for a full-time position in Japan. You will be working remotely as a vendor for a leading consumer technology company, contributing to the finished products released in target markets across the globe. You will evaluate the quality of both written and spoken text for services as it relates to your area of linguistic and geographic expertise. In addition, you may also work on content review and creation for Music and TV applications. You will work cooperatively with international teams to monitor and improve the quality of client products and partner data integrations. Do you love movies and TV shows? Are you the type of person who just can't resist looking up your favorite movie stars to see what else they've starred in? Then help us make one of the most used TV streaming services accessible to everyone! JOB INFORMATION: · Location: Remote in Japan · Full-time employment · Start date: Immediately · Duration: 12 months (potential for further contract extension) · Work Hours and Shifts: 8 hours a day, a standard 40 hours. We have a set shift schedule will be assigned to: Mon-Fri, Tues-Sat, or Sun-Thu. TEAM & CULTURE: · You will work as part of an international team. · Your colleagues are industry experts with significant experience in their fields, which means that you will have a strong support network around you. · You will work in a transparent and collaborative environment providing you with plenty of opportunities to share and discuss ideas with your colleagues and shape how we work. · We are fun, friendly, and most importantly, love what we do. Responsibilities: QA various products in by accurately following testing instructions and test cases Adhere to project-specific quality standards, trademarks, style guides and client-preferred checklists and glossaries Complete assigned tasks in a quality and timely manner Ability to stay motivated and deliver results while working on repetitive tasks Ability to under and prioritize task and issues quickly and efficiently Native level language skills and cultural awareness Drive to deliver results in a fast-paced environment with constantly changing requirements Highly organized with attention to detail and a commitment to quality Ability to navigate ambiguity and make informed judgment calls with information at hand Effective verbal and written communication skills Passion for and knowledge of the film and TV industry About you: Proficient in Korean Proven ability to maintain motivation and solid focus through repetitive tasks Highly detail-oriented with ability to multitask and meet deadlines in a high-pressure environment Sharp problem solving and analytical skills, along with ability to learn from history and prevent errors from recurring Comfortable with navigating ambiguity to make sound judgment call A wide-ranging and up-to-date knowledge of the local movies, TV shows, music, literature, social media platforms, cultural sensitivities and nuance Knowledge of advanced spreadsheet and XML a plus This position may require work outside of normal business hours, on weekends and holidays. Compensation Additional Information Your next step: Apply today for immediate consideration, click the link and send your CV. We look forward to hearing from you!",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-10",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "Java Backend Developer - WFH/ Remote-Work (5 Years Exp Needed At least)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Engineering Manager - Linux Hardware Enablement",
+    "company_name": "Canonical",
+    "location": "Remote",
+    "description": "Lead an engineering team that partners with the Linux engineers of a major silicon company, and works across the full Linux stack from kernel to GUI, to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware. As a Partner Engineering Manager at Canonical your role is to manage relationships with our key technology partners by ensuring timely delivery on agreed project milestones. Technical leadership experience and a background in software engineering are necessary prerequisites for this role. You will be expected to lead, challenge, and develop strong engineers, positively influence the culture, facilitate technical delivery, and work with your team on strategy and execution. What you’ll do Lead a team of distributed engineers to design and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks Engage with commercial partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms Develop your team through coaching, mentoring, leading by example, and feedback Oversee commercial engagements and support timely delivery on agreed project milestones Ensure an ongoing commitment to strict quality and reliability standards Engage with other teams at Canonical to ensure alignment on product architecture and roadmaps Work from home with global travel up to twice a year for up to two weeks Who you are You have worked with Linux distributions, debian packaging and high performance, server-class hardware You have experience working directly with customers, resolving their technical issues, interpreting their business challenges and effectively communicating how your solution will meet their needs You have demonstrated experience managing or leading a team of software engineers You have understanding of agile software development methodologies You collaborate effectively across multiple internal teams, building trust and delivering results You have effective communications skills in English, both written and oral You have a bachelor’s (or equivalent university level) degree, preferably in a technology field What Canonical offers Learning and Development opportunities Annual Compensation Review Recognition Rewards Annual Leave Priority Pass for travel We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity we will give your application fair consideration #LI-remote",
+    "experience": "Midweight",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-10",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Experienced Lift Cabin Fabricator Required – 5 to 10 Years Experience",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "MSR Project - Japanese Culture Expert",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Overview Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Japanese-speaking experts to join our team. What you will do: Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers. Common issues: local relevance, source quality, outdated information, language mismatches, incomplete answers, and region-specific inapplicability. Testing multiple queries before finding failures is expected. This is a practical, execution-focused role. We value hands-on performance and consistency over advanced academic training. Candidates who prefer theoretical/research work may not find this role a good fit. Project Details: - Start Date: ASAP - Duration: Ongoing Project. - Commitment: 20/hours week. - Job Type: Freelance contract. - Location: Japan, Remote - Rate: $35-57.75 per hour. Requirements: - Research skills — ability to find and verify information from multiple sources; comfort navigating different websites, databases, and documentation - Critical thinking — Can spot contradictions between sources, identify outdated information, and recognize when something doesn't apply to a specific locale/context - Attention to detail — Can catch nuances in language, local variations (prices, regulations, requirements), and edge cases - Problem-solving mindset — Comfortable iterating and testing when things don't work; doesn't get frustrated by trial-and-error - Domain knowledge — Ideally someone with background in research, quality assurance, compliance, or similar work that requires precision and source verification - Writing clarity — Can articulate instructions and rubrics clearly so others understand the logic behind their reasoning - Locale knowledge — Deep familiarity with their specific locale (local regulations, business practices, cultural nuances) is valuable for spotting region-specific failures Compensation Additional Information",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/fabrication-industry-experienced-lift-cabin-fabricator-required-%e2%80%93-5-to-10-years-experience-jobs-1973887?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1973887&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/159811-msr-project-japanese-culture-expert",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "Senior Product Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Maps Personalization Relevance Rater - Japanese (Japan)",
+    "company_name": "Welo Global",
+    "location": "Remote",
+    "description": "Contract type: Freelance Language: Japanese (Japan) Estimated volume: 8 - 10 hours Start date: The project runs on a weekly basis. We are looking for qualified raters to support a project focused on evaluating personalized search and location recommendations. This role involves rating the relevance and usefulness of suggested places based on personalized results and defined project guidelines. 𝗜𝗳 𝘆𝗼𝘂’𝗿𝗲 𝘀𝗼𝗺𝗲𝗼𝗻𝗲 𝘄𝗵𝗼: ✅Notices when recommendations actually make sense 🧠Thinks critically about usefulness, intent, and context 🖥️Cares about accuracy in digital experiences This project is built for you. What you will do: Review search queries with results personalized based on your activity history Evaluate suggested places (e.g., restaurants or locations) related to places you’ve previously visited Rate whether the suggested places are relevant and useful Follow project guidelines and complete tasks accurately Requirements: To be located and have the right to work in Japan. An existing, actively used Gmail account with prior usage history on Google Maps. Participation is limited to maximum three project rounds. Please note that the task request will be dynamic and we will be providing you with a heads-up as soon as possible once there is a project round available for you. Please note: This project requires opt-in, consent-based access to limited elements of your activity history. A consent form will be provided for you to review and sign before participation. Please note that the consent form and its terms may be subject to change as project requirements evolve. A desktop or laptop computer is required to complete the application and onboarding process. Mobile devices are not supported. Compensation Additional Information",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/senior-product-manager-islamabad-jobs-2009542?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2009542&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "ASO Expert",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/funprime-technology-aso-expert-jobs-1964547?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1964547&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "IT Person (Laptop Technician)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/it-person-laptop-technician-lahore-jobs-1996472?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996472&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Science Computer & Quran Female Teacher",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/science-computer-quran-female-teacher-karachi-jobs-1998776?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998776&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Manager / Assistant Manager – Consulting (3–5 Years' Experience)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/manager-assistant-manager-%e2%80%93-consulting-3%e2%80%935-years-experience-peshawar-jobs-1996084?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996084&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Senior Commercial Product Designer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/senior-commercial-product-designer-islamabad-jobs-2009322?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2009322&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Chief Technology Officer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/chief-technology-officer-islamabad-jobs-2000774?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2000774&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Sales & Service Engineer for Peshawar Office (Minimum 5 Year's Experience in Sales & Service of Medi",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/sales-service-engineer-for-peshawar-office-minimum-5-years-experience-in-sales-service-of-medi-peshawar-jobs-2005792?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2005792&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Outlet Executive – OFERO (EV Bikes)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/outlet-executive-%e2%80%93-ofero-ev-bikes-karachi-jobs-2009634?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2009634&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Administrator",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/almashhuri-recruitment-office-information-technology-administrator-jobs-2006190?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006190&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Whatsapp Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/barcosoft-computer-technology-trading-whatsapp-manager-jobs-2006386?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006386&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "System Analyst",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/system-analyst-karachi-jobs-2007314?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2007314&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Specialist",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-specialist-lahore-jobs-2005724?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2005724&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Community Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/optima-technology-zone-pvt-ltd-community-manager-female-jobs-1999042?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1999042&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "DevOps Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/devops-engineer-lahore-jobs-2010238?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2010238&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Electrician",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-09",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/electrician-lahore-jobs-2009434?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2009434&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/159810-maps-personalization-relevance-rater-japanese-japan",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
     "job_title": "Principal QA Engineer/ QA Manager",
@@ -732,21 +567,6 @@
     "job_url": "https://jobicy.com/jobs/149993-developer-relations-engineer",
     "skills": [
       "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Junior Quality Specialist",
-    "company_name": "Luxury Presence",
-    "location": "Remote",
-    "description": "ABOUT THE ROLE The Junior Quality Specialist supports the quality assurance process to ensure websites are accurate, functional, visually consistent, and aligned with Luxury Presence standards. You review websites using established QA guidelines and checklists, identifying and documenting issues before they reach the client. This is an entry-level role focused on developing strong attention to detail, design judgment, and technical QA skills while learning from experienced team members. WHAT YOU’LL BE RESPONSIBLE FOR Quality Assurance Website QA: Review websites for content accuracy, functionality, design consistency, responsiveness, and completeness using established QA checklists. Quality Standards: Follow QA processes to identify, document, and report issues clearly for efficient resolution. Issue Identification: Flag missing content, formatting inconsistencies, broken links, visual issues, and potential compliance concerns, escalating complex findings when needed. Client Vision & Brand Representation Brand Alignment: Verify that websites follow the client's provided branding, design framework, and requirements. Visual Consistency: Identify inconsistencies in imagery, spacing, typography, colors, and overall website presentation. Team Collaboration & Feedback Quality Feedback: Provide clear, specific, and actionable feedback to Website Builders and Data Specialists. Collaboration: Work with senior Quality Specialists and production teams to clarify issues and support timely corrections. Product & Process Improvement Continuous Improvement: Identify recurring issues and share observations that could help improve quality and workflows. Problem Solving: Research basic QA and design issues using available resources, SOPs, and internal tools, escalating complex challenges when appropriate. WHAT WE’RE LOOKING FOR Experience 0–1 years of experience in website QA, quality control, web design, or a related field. Basic understanding of website functionality, responsive design, and UX/UI principles is a plus. Familiarity with website editors, QA tools, or design platforms is a plus, but not required. Willingness to learn Luxury Presence quality standards, design best practices, and compliance guidelines. Skills & Mindset Attention to Detail: Strong ability to identify errors, inconsistencies, and missing information. Visual Awareness: Good eye for design with an interest in developing stronger judgment around layout, spacing, typography, imagery, and overall website quality. Clear Communication: Ability to provide organized, respectful, and actionable written feedback. Critical Thinking: Willingness to investigate issues, ask questions, and understand the reasoning behind quality standards. Process-Oriented: Comfortable following established QA guidelines, checklists, and SOPs. AI Fluency: Comfortable learning and using AI tools to support QA reviews, research, and efficiency. Growth Mindset: Receptive to feedback, eager to learn, and motivated to continuously improve. Reliability: Organized, dependable, and able to manage assigned reviews within established timelines. Core Values Professionalism – Show up prepared, respectful, and dependable. Ownership – Take responsibility for assigned work and follow through. Communication – Ask questions, communicate blockers, and provide timely updates. Collaboration – Work well with others, seek guidance, and contribute to team success. Excellence – Strive to deliver accurate, consistent, and high-quality work. Adaptability – Be open to feedback, new tools, and evolving processes. Integrity – Do the right thing, even when no one is watching. OTHER REQUIREMENTS Must be a current resident of the Philippines Willing to work graveyard hours, 5 days a week, 9 hours a day (with a one-hour meal break) Own a laptop or desktop Have a valid government ID Have an existing bank account or willing to open one if hired Have a stable internet connection that is at least 100 mbps and have a back-up connection too Live in area where there is stable power supply that is not interrupted by constant power outages Compensation Additional Information",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-03",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/158530-junior-quality-specialist",
-    "skills": [
-      "QA & Testing"
     ]
   }
 ]

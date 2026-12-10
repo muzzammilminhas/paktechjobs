@@ -1,7 +1,59 @@
 {
-  "last_updated": "2026-12-09T08:00:00+05:00",
-  "count": 568,
+  "last_updated": "2026-12-10T08:00:00+05:00",
+  "count": 562,
   "jobs": [
+    {
+      "id": "4865af160cd3057e",
+      "job_title": "Software Engineer",
+      "company_name": "Cloudbeds",
+      "city": "Remote",
+      "skills": [
+        "Python",
+        "Java",
+        "PHP",
+        "AWS",
+        "AI/ML",
+        "C#"
+      ],
+      "experience_level": "Lead/Manager",
+      "job_type": "Remote",
+      "salary_min": null,
+      "salary_max": null,
+      "posted_date": "2026-12-10",
+      "source": "Jobicy APAC",
+      "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: Thailand is one of Cloudbeds’ largest and most important markets, and Thai hoteliers run on an integration stack most of the world never sees. Hundreds of our largest Thai properties depend on these connections every day, and when one breaks, a front desk agent stops being a host and servicing guests. As our Software Engineer - Integrations in Thailand, you’ll be the engineer who makes that stack reliable. You’ll work hand in hand with our long-standing local integration partner, MecX Tech, and with Cloudbeds’ Integrations Product and Engineering teams, to diagnose and fix integration issues at the code level, harden the integrations our customers rely on most, and design and build new integrations for the Thai market. This is a hands-on build role with a customer-facing edge. You’ll own the hardest technical escalations, ship the fixes, and then build the tooling, monitoring and documentation that stop the same problem from coming back. You’ll champion our AI Smarts + Hospitality Hearts mission by using AI-assisted development and automation to move fast, so more of your time goes to the problems that genuinely need an engineer. Our Integrations Team Cloudbeds connects to hundreds of partners across payments, accounting, distribution, access control, guest experience and government reporting. Our Integrations Product and Engineering teams design those connections, our partners build on our Open API, and our Customer Success team makes sure hoteliers get the outcome they were promised. You’ll sit at the center of all three for the Thai market, with a direct line into how integrations are prioritized, built and supported across APAC. What You Bring to the Team Become the engineering subject matter expert on our Thailand integrations, starting with the MecX Tech portfolio: accounting (Carmen, FlowAccount), government guest reporting (TM30 / RR4), local payment gateways, door locks, ID and passport readers, and POS. Investigate integration failures end to end, across Cloudbeds APIs and webhooks, partner services, logs and data, and ship code-level fixes rather than workarounds. Serve as the primary technical escalation point for Support and Onboarding on these integrations. Work day-to-day with MecX Tech and other Thai development partners as a technical peer: joint debugging, code and design reviews, shared issue logs, release coordination, and clear technical specs for partner-built work. Help bring the most business-critical integrations onto Cloudbeds-managed infrastructure and source control, with proper deployment, logging, monitoring, and alerting, so issues are caught before a hotelier has to report them. Use your knowledge of C# to debug and diagnose issues within existing integrations, validate fixes with real customers, and build monitoring and tooling to keep things working smoothly. Create the diagnostic tools, runbooks, and dashboards that let Support and Onboarding resolve common integration issues without escalating to you. Turn recurring field issues into well-evidenced bug reports, API improvement requests and product feedback. Advocate for the Thai market inside Cloudbeds. Keep technical documentation, architecture notes, and knowledge base content current in both English and Thai. What Sets You Up for Success 4+ years building and supporting production integrations between third-party systems: REST APIs, webhooks, OAuth, JSON/XML payloads, data mapping, retries and error handling. Professional experience with C# and MySQL is a must. Python, JAVA, PHP, JS are a big plus. You must be comfortable reading and debugging code you didn’t write. Experience with cloud hosting (AWS preferred), Git-based workflows, CI/CD, logging and monitoring. You’ve been on the hook for something that had to keep running. You use AI coding and debugging tools as part of how you work, pick up unfamiliar systems quickly, and look for ways to automate the repetitive. Experience with hotel technology, such as PMS, channel managers, payment gateways, POS, door locks or hotel accounting systems. Understanding night audit, revenue posting and how a hotel closes its day is a major plus. Native or business-fluent Thai plus strong professional English. You can debug with a Thai partner’s developers in the morning and write a clear technical design for a global engineering team in the afternoon. You are comfortable as the senior technical person in your time zone, set your own priorities, and know when and how to escalate. Able to explain technical root causes and trade-offs to engineers, product managers, support agents, and non-technical hotel staff alike. Comfortable working alongside people from diverse cultures and backgrounds across many time zones. Bonus Skills to Stand Out Direct experience with Carmen Software, FlowAccount, or another hotel back-office or accounting platform. Hands-on experience with TM30 / RR4 or other government guest reporting integrations. Experience integrating Thai or APAC payment gateways (for example, 2C2P, KBank, SCB, KTB, PromptPay). Experience with Windows-hosted services, desktop agents, or on-premises hardware integrations (door locks, ID readers, POS). Prior experience at or with a Thai hospitality technology partner, reseller, or system integrator. Experience with the Cloudbeds Open API or another PMS API. Work Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorship for work visas. What to Expect - Your Journey with Us Behind Cloudbeds' revolutionary technology is a team redefining what's possible in hospitality. We're 650+ team members across 40+ countries, bringing together elite engineers, AI architects, world-class designers, hoteliers, and hospitality veterans to solve challenges others haven't dared to tackle. Our diverse team speaks 30+ languages, but we all share one language: a passion for innovation and travel. From pioneering breakthroughs in machine learning to revolutionizing how hotels operate, we're not just watching the future of hospitality unfold – we're coding it, designing it, writing it, and shipping it. If you're ready to work alongside some of the brightest minds in tech who are obsessed with using AI to transform a trillion-dollar industry, this is your chance to be part of something extraordinary. Learn more online at cloudbeds.com Cloudbeds Awards : Winner – Hotel Management Software | HotelTechAwards (2026) Overall 10 Best Places to Work | HotelTechAwards (2026) Overall Top 10 Hotelier's Choice | HotelTechAwards (2026) Finalist – Property Management Systems (PMS) & Channel Managers | HotelTechAwards (2026) Most Loved Workplace® Certified (2024) Deloitte Technology Fast 500 (2024) Discover our Benefits: Remote First, Remote Always PTO in accordance with local labor requirements Fully Paid Parental Leave Home office stipend based on country of residency Professional development courses in Cloudbeds University Access to professional development, including manager training, upskilling, and knowledge transfer Everyone is Welcome - A Culture of Inclusion Cloudbeds is proud to be an Equal Opportunity Employer that celebrates the diversity in our global team! We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Cloudbeds is committed to the full inclusion of all qualified individuals. As part of this commitment, Cloudbeds will ensure that persons with disabilities are provided reasonable accommodations in the hiring process. We encourage deaf, hard-of-hearing, deaf-blind, and deaf-disabled individuals to apply. If reasonable accommodation is needed to participate in the job application or interview process or to perform essential job functions, please contact our HR team by phone at (858) 201-7832 or via email at accommodations@cloudbeds.com. Cloudbeds will provide an American Sign Language (ASL) interpreter where needed as a reasonable accommodation for the hiring process. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Cloudbeds. Staffing, recruiting agencies, and individuals being represented by an agency are not authorized to use this site or to submit applications, and any such submissions will be considered unsolicited. Cloudbeds does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Cloudbeds employees, or any other company location. Cloudbeds is not responsible for any fees related to unsolicited resumes/applications.",
+      "job_url": "https://jobicy.com/jobs/168276-software-engineer-18"
+    },
+    {
+      "id": "1f6acfa5ad2fa692",
+      "job_title": "Korean Metadata Specialist in Japan",
+      "company_name": "Welo Global",
+      "city": "Remote",
+      "skills": [],
+      "experience_level": "Mid Level",
+      "job_type": "Remote",
+      "salary_min": null,
+      "salary_max": null,
+      "posted_date": "2026-12-10",
+      "source": "Jobicy APAC",
+      "description": "Welocalize is currently seeking a Korean Metadata Specialist for a full-time position in Japan. You will be working remotely as a vendor for a leading consumer technology company, contributing to the finished products released in target markets across the globe. You will evaluate the quality of both written and spoken text for services as it relates to your area of linguistic and geographic expertise. In addition, you may also work on content review and creation for Music and TV applications. You will work cooperatively with international teams to monitor and improve the quality of client products and partner data integrations. Do you love movies and TV shows? Are you the type of person who just can't resist looking up your favorite movie stars to see what else they've starred in? Then help us make one of the most used TV streaming services accessible to everyone! JOB INFORMATION: · Location: Remote in Japan · Full-time employment · Start date: Immediately · Duration: 12 months (potential for further contract extension) · Work Hours and Shifts: 8 hours a day, a standard 40 hours. We have a set shift schedule will be assigned to: Mon-Fri, Tues-Sat, or Sun-Thu. TEAM & CULTURE: · You will work as part of an international team. · Your colleagues are industry experts with significant experience in their fields, which means that you will have a strong support network around you. · You will work in a transparent and collaborative environment providing you with plenty of opportunities to share and discuss ideas with your colleagues and shape how we work. · We are fun, friendly, and most importantly, love what we do. Responsibilities: QA various products in by accurately following testing instructions and test cases Adhere to project-specific quality standards, trademarks, style guides and client-preferred checklists and glossaries Complete assigned tasks in a quality and timely manner Ability to stay motivated and deliver results while working on repetitive tasks Ability to under and prioritize task and issues quickly and efficiently Native level language skills and cultural awareness Drive to deliver results in a fast-paced environment with constantly changing requirements Highly organized with attention to detail and a commitment to quality Ability to navigate ambiguity and make informed judgment calls with information at hand Effective verbal and written communication skills Passion for and knowledge of the film and TV industry About you: Proficient in Korean Proven ability to maintain motivation and solid focus through repetitive tasks Highly detail-oriented with ability to multitask and meet deadlines in a high-pressure environment Sharp problem solving and analytical skills, along with ability to learn from history and prevent errors from recurring Comfortable with navigating ambiguity to make sound judgment call A wide-ranging and up-to-date knowledge of the local movies, TV shows, music, literature, social media platforms, cultural sensitivities and nuance Knowledge of advanced spreadsheet and XML a plus This position may require work outside of normal business hours, on weekends and holidays. Compensation Additional Information Your next step: Apply today for immediate consideration, click the link and send your CV. We look forward to hearing from you!",
+      "job_url": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan"
+    },
+    {
+      "id": "4e56ec4e5b69c6d6",
+      "job_title": "Engineering Manager - Linux Hardware Enablement",
+      "company_name": "Canonical",
+      "city": "Remote",
+      "skills": [],
+      "experience_level": "Lead/Manager",
+      "job_type": "Remote",
+      "salary_min": null,
+      "salary_max": null,
+      "posted_date": "2026-12-10",
+      "source": "Jobicy APAC",
+      "description": "Lead an engineering team that partners with the Linux engineers of a major silicon company, and works across the full Linux stack from kernel to GUI, to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware. As a Partner Engineering Manager at Canonical your role is to manage relationships with our key technology partners by ensuring timely delivery on agreed project milestones. Technical leadership experience and a background in software engineering are necessary prerequisites for this role. You will be expected to lead, challenge, and develop strong engineers, positively influence the culture, facilitate technical delivery, and work with your team on strategy and execution. What you’ll do Lead a team of distributed engineers to design and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks Engage with commercial partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms Develop your team through coaching, mentoring, leading by example, and feedback Oversee commercial engagements and support timely delivery on agreed project milestones Ensure an ongoing commitment to strict quality and reliability standards Engage with other teams at Canonical to ensure alignment on product architecture and roadmaps Work from home with global travel up to twice a year for up to two weeks Who you are You have worked with Linux distributions, debian packaging and high performance, server-class hardware You have experience working directly with customers, resolving their technical issues, interpreting their business challenges and effectively communicating how your solution will meet their needs You have demonstrated experience managing or leading a team of software engineers You have understanding of agile software development methodologies You collaborate effectively across multiple internal teams, building trust and delivering results You have effective communications skills in English, both written and oral You have a bachelor’s (or equivalent university level) degree, preferably in a technology field What Canonical offers Learning and Development opportunities Annual Compensation Review Recognition Rewards Annual Leave Priority Pass for travel We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity we will give your application fair consideration #LI-remote",
+      "job_url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement"
+    },
     {
       "id": "f2c8b64ac6f9b458",
       "job_title": "Whatsapp Manager",
@@ -108,6 +160,21 @@
       "job_url": "https://www.rozee.pk/outlet-executive-%e2%80%93-ofero-ev-bikes-karachi-jobs-2009634?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2009634&utm_campaign=ROZEE.PK_job_search"
     },
     {
+      "id": "5b810fdea2ac1b3c",
+      "job_title": "Maps Personalization Relevance Rater - Japanese (Japan)",
+      "company_name": "Welo Global",
+      "city": "Remote",
+      "skills": [],
+      "experience_level": "Mid Level",
+      "job_type": "Remote",
+      "salary_min": null,
+      "salary_max": null,
+      "posted_date": "2026-12-09",
+      "source": "Jobicy APAC",
+      "description": "Contract type: Freelance Language: Japanese (Japan) Estimated volume: 8 - 10 hours Start date: The project runs on a weekly basis. We are looking for qualified raters to support a project focused on evaluating personalized search and location recommendations. This role involves rating the relevance and usefulness of suggested places based on personalized results and defined project guidelines. 𝗜𝗳 𝘆𝗼𝘂’𝗿𝗲 𝘀𝗼𝗺𝗲𝗼𝗻𝗲 𝘄𝗵𝗼: ✅Notices when recommendations actually make sense 🧠Thinks critically about usefulness, intent, and context 🖥️Cares about accuracy in digital experiences This project is built for you. What you will do: Review search queries with results personalized based on your activity history Evaluate suggested places (e.g., restaurants or locations) related to places you’ve previously visited Rate whether the suggested places are relevant and useful Follow project guidelines and complete tasks accurately Requirements: To be located and have the right to work in Japan. An existing, actively used Gmail account with prior usage history on Google Maps. Participation is limited to maximum three project rounds. Please note that the task request will be dynamic and we will be providing you with a heads-up as soon as possible once there is a project round available for you. Please note: This project requires opt-in, consent-based access to limited elements of your activity history. A consent form will be provided for you to review and sign before participation. Please note that the consent form and its terms may be subject to change as project requirements evolve. A desktop or laptop computer is required to complete the application and onboarding process. Mobile devices are not supported. Compensation Additional Information",
+      "job_url": "https://jobicy.com/jobs/159810-maps-personalization-relevance-rater-japanese-japan"
+    },
+    {
       "id": "a46cf07433c24717",
       "job_title": "Manager / Assistant Manager – Consulting (3–5 Years' Experience)",
       "company_name": "Unknown employer",
@@ -121,6 +188,23 @@
       "source": "Rozee.pk",
       "description": "",
       "job_url": "https://www.rozee.pk/manager-assistant-manager-%e2%80%93-consulting-3%e2%80%935-years-experience-peshawar-jobs-1996084?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996084&utm_campaign=ROZEE.PK_job_search"
+    },
+    {
+      "id": "ff2fa4cbaa288071",
+      "job_title": "MSR Project - Japanese Culture Expert",
+      "company_name": "Welo Global",
+      "city": "Remote",
+      "skills": [
+        "QA"
+      ],
+      "experience_level": "Mid Level",
+      "job_type": "Remote",
+      "salary_min": null,
+      "salary_max": null,
+      "posted_date": "2026-12-09",
+      "source": "Jobicy APAC",
+      "description": "Overview Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Japanese-speaking experts to join our team. What you will do: Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers. Common issues: local relevance, source quality, outdated information, language mismatches, incomplete answers, and region-specific inapplicability. Testing multiple queries before finding failures is expected. This is a practical, execution-focused role. We value hands-on performance and consistency over advanced academic training. Candidates who prefer theoretical/research work may not find this role a good fit. Project Details: - Start Date: ASAP - Duration: Ongoing Project. - Commitment: 20/hours week. - Job Type: Freelance contract. - Location: Japan, Remote - Rate: $35-57.75 per hour. Requirements: - Research skills — ability to find and verify information from multiple sources; comfort navigating different websites, databases, and documentation - Critical thinking — Can spot contradictions between sources, identify outdated information, and recognize when something doesn't apply to a specific locale/context - Attention to detail — Can catch nuances in language, local variations (prices, regulations, requirements), and edge cases - Problem-solving mindset — Comfortable iterating and testing when things don't work; doesn't get frustrated by trial-and-error - Domain knowledge — Ideally someone with background in research, quality assurance, compliance, or similar work that requires precision and source verification - Writing clarity — Can articulate instructions and rubrics clearly so others understand the logic behind their reasoning - Locale knowledge — Deep familiarity with their specific locale (local regulations, business practices, cultural nuances) is valuable for spotting region-specific failures Compensation Additional Information",
+      "job_url": "https://jobicy.com/jobs/159811-msr-project-japanese-culture-expert"
     },
     {
       "id": "46144146238775cd",
@@ -3901,21 +3985,6 @@
       "job_url": "https://jobicy.com/jobs/160705-integrations-engineer"
     },
     {
-      "id": "4e56ec4e5b69c6d6",
-      "job_title": "Engineering Manager - Linux Hardware Enablement",
-      "company_name": "Canonical",
-      "city": "Remote",
-      "skills": [],
-      "experience_level": "Lead/Manager",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-11-09",
-      "source": "Jobicy APAC",
-      "description": "Lead an engineering team that partners with the Linux engineers of a major silicon company, and works across the full Linux stack from kernel to GUI, to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware. As a Partner Engineering Manager at Canonical your role is to manage relationships with our key technology partners by ensuring timely delivery on agreed project milestones. Technical leadership experience and a background in software engineering are necessary prerequisites for this role. You will be expected to lead, challenge, and develop strong engineers, positively influence the culture, facilitate technical delivery, and work with your team on strategy and execution. What you’ll do Lead a team of distributed engineers to design and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks Engage with commercial partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms Develop your team through coaching, mentoring, leading by example, and feedback Oversee commercial engagements and support timely delivery on agreed project milestones Ensure an ongoing commitment to strict quality and reliability standards Engage with other teams at Canonical to ensure alignment on product architecture and roadmaps Work from home with global travel up to twice a year for up to two weeks Who you are You have worked with Linux distributions, debian packaging and high performance, server-class hardware You have experience working directly with customers, resolving their technical issues, interpreting their business challenges and effectively communicating how your solution will meet their needs You have demonstrated experience managing or leading a team of software engineers You have understanding of agile software development methodologies You collaborate effectively across multiple internal teams, building trust and delivering results You have effective communications skills in English, both written and oral You have a bachelor’s (or equivalent university level) degree, preferably in a technology field What Canonical offers Learning and Development opportunities Annual Compensation Review Recognition Rewards Annual Leave Priority Pass for travel We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity we will give your application fair consideration #LI-remote",
-      "job_url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement"
-    },
-    {
       "id": "494c4ede2d3f56c4",
       "job_title": "Devices & IOT Field Engineering Manager",
       "company_name": "Canonical",
@@ -3929,38 +3998,6 @@
       "source": "Jobicy APAC",
       "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable and growing. We are hiring an Embedded Linux Field Engineering Manager to lead a regionally-focused team of Field engineers in Presales and Professional Services activities, by helping customers with solution architecture, design and delivery. Our Embedded mission is to enable companies to make fleets of very secure connected devices. Canonical provides Ubuntu, Ubuntu Core and a unique Long Term Support, with secure update and management mechanisms. Our customers create mission-critical control systems, gateways and appliances that need to meet stringent quality and security requirements, and we aspire to bring this level of security to the wider consumer electronics and device market. Our Field Engineers are thought leaders helping our customers through their journey toward a more secure and durable solution.. They are accomplished technologists that take a hands-on approach to embedded Linux strategy and delivery. They have a passion to help customers achieve ambitious technical and business goals, and to show how the Canonical approach to open source and connected devices brings best-of-breed thinking to the emerging field of edge compute. They also care to develop their colleagues, helping them deepen their understanding of the technology, their ability to manage time, and their awareness of customer business thinking for continuous improvement and personal development. This career opportunity requires a unique blend of skills. Successful candidates will know Linux well, understand how a distribution works, what are the unique challenges of Internet Of Things, and will also carry team building and management skills. They also enjoy the pace of change and diversity of client engagements with driven and ambitious technology entrepreneurs. Competitive, business-focused technologists at heart, they are also team drivers that take pride in team and company wins. Location: This is a globally remote role, running a team in one of three Geos, Americas, EMEA or APAC. You will therefore need to be located in one of those three Geos to manage that specific team that spans few timezones from you The role entails Leading and developing a team of Field engineers, ranging from graduate to senior, in the areas of Presales and Professional Services Planning and driving progress on agreed goals and projects Partnering with the leadership team Developing and championing engineering excellence and organisational practices Coaching, mentoring, and offering career development feedback Solving customer problems by promoting our technologies and being a trusted advisor Working remotely in a single major time zone Identifying and measuring team health indicators Implementing disciplined engineering processes Representing your team and product to stakeholders, partners, and customers Providing market feedback to Product and Engineering teams, and being a critical part of Ubuntu’s future What we are looking for in you Exceptional academic track record from both high school and university Undergraduate degree in in Computer Science or or a compelling narrative about your alternative chosen path Extensive embedded Linux experience - Yocto or other Extensive Linux experience - Debian or Ubuntu preferred Ability to manage a small team Experience with customer engagements Professional written and spoken English Excellent interpersonal skills, curiosity, flexibility, and accountability Result-oriented, with a personal drive to meet commitments An ability to communicate the business benefits of technology An humble learner and quick study Ability to travel internationally twice a year for company events up to two weeks long Other desirable traits include RTOS experience, additional languages (both the programming and human kinds), and previous experience working in a remote-first, diverse, distributed company. What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Team Member Assistance Program & Wellness Platform Opportunity to travel to new locations to meet colleagues Priority Pass and travel upgrades for long-haul company events About Canonical Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.",
       "job_url": "https://jobicy.com/jobs/150274-devices-iot-field-engineering-manager-americas"
-    },
-    {
-      "id": "5b810fdea2ac1b3c",
-      "job_title": "Maps Personalization Relevance Rater - Japanese (Japan)",
-      "company_name": "Welo Global",
-      "city": "Remote",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-11-08",
-      "source": "Jobicy APAC",
-      "description": "Contract type: Freelance Language: Japanese (Japan) Estimated volume: 8 - 10 hours Start date: The project runs on a weekly basis. We are looking for qualified raters to support a project focused on evaluating personalized search and location recommendations. This role involves rating the relevance and usefulness of suggested places based on personalized results and defined project guidelines. 𝗜𝗳 𝘆𝗼𝘂’𝗿𝗲 𝘀𝗼𝗺𝗲𝗼𝗻𝗲 𝘄𝗵𝗼: ✅Notices when recommendations actually make sense 🧠Thinks critically about usefulness, intent, and context 🖥️Cares about accuracy in digital experiences This project is built for you. What you will do: Review search queries with results personalized based on your activity history Evaluate suggested places (e.g., restaurants or locations) related to places you’ve previously visited Rate whether the suggested places are relevant and useful Follow project guidelines and complete tasks accurately Requirements: To be located and have the right to work in Japan. An existing, actively used Gmail account with prior usage history on Google Maps. Participation is limited to maximum three project rounds. Please note that the task request will be dynamic and we will be providing you with a heads-up as soon as possible once there is a project round available for you. Please note: This project requires opt-in, consent-based access to limited elements of your activity history. A consent form will be provided for you to review and sign before participation. Please note that the consent form and its terms may be subject to change as project requirements evolve. A desktop or laptop computer is required to complete the application and onboarding process. Mobile devices are not supported. Compensation Additional Information",
-      "job_url": "https://jobicy.com/jobs/159810-maps-personalization-relevance-rater-japanese-japan"
-    },
-    {
-      "id": "ff2fa4cbaa288071",
-      "job_title": "MSR Project - Japanese Culture Expert",
-      "company_name": "Welo Global",
-      "city": "Remote",
-      "skills": [
-        "QA"
-      ],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-11-08",
-      "source": "Jobicy APAC",
-      "description": "Overview Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Japanese-speaking experts to join our team. What you will do: Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers. Common issues: local relevance, source quality, outdated information, language mismatches, incomplete answers, and region-specific inapplicability. Testing multiple queries before finding failures is expected. This is a practical, execution-focused role. We value hands-on performance and consistency over advanced academic training. Candidates who prefer theoretical/research work may not find this role a good fit. Project Details: - Start Date: ASAP - Duration: Ongoing Project. - Commitment: 20/hours week. - Job Type: Freelance contract. - Location: Japan, Remote - Rate: $35-57.75 per hour. Requirements: - Research skills — ability to find and verify information from multiple sources; comfort navigating different websites, databases, and documentation - Critical thinking — Can spot contradictions between sources, identify outdated information, and recognize when something doesn't apply to a specific locale/context - Attention to detail — Can catch nuances in language, local variations (prices, regulations, requirements), and edge cases - Problem-solving mindset — Comfortable iterating and testing when things don't work; doesn't get frustrated by trial-and-error - Domain knowledge — Ideally someone with background in research, quality assurance, compliance, or similar work that requires precision and source verification - Writing clarity — Can articulate instructions and rubrics clearly so others understand the logic behind their reasoning - Locale knowledge — Deep familiarity with their specific locale (local regulations, business practices, cultural nuances) is valuable for spotting region-specific failures Compensation Additional Information",
-      "job_url": "https://jobicy.com/jobs/159811-msr-project-japanese-culture-expert"
     },
     {
       "id": "7176dc08c2a32161",
@@ -4008,21 +4045,6 @@
       "source": "Rozee.pk",
       "description": "",
       "job_url": "https://www.rozee.pk/senior-developer-sql-visual-basic-6-lahore-jobs-1938549?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1938549&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "1f6acfa5ad2fa692",
-      "job_title": "Korean Metadata Specialist in Japan",
-      "company_name": "Welo Global",
-      "city": "Remote",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-11-07",
-      "source": "Jobicy APAC",
-      "description": "Welocalize is currently seeking a Korean Metadata Specialist for a full-time position in Japan. You will be working remotely as a vendor for a leading consumer technology company, contributing to the finished products released in target markets across the globe. You will evaluate the quality of both written and spoken text for services as it relates to your area of linguistic and geographic expertise. In addition, you may also work on content review and creation for Music and TV applications. You will work cooperatively with international teams to monitor and improve the quality of client products and partner data integrations. Do you love movies and TV shows? Are you the type of person who just can't resist looking up your favorite movie stars to see what else they've starred in? Then help us make one of the most used TV streaming services accessible to everyone! JOB INFORMATION: · Location: Remote in Japan · Full-time employment · Start date: Immediately · Duration: 12 months (potential for further contract extension) · Work Hours and Shifts: 8 hours a day, a standard 40 hours. We have a set shift schedule will be assigned to: Mon-Fri, Tues-Sat, or Sun-Thu. TEAM & CULTURE: · You will work as part of an international team. · Your colleagues are industry experts with significant experience in their fields, which means that you will have a strong support network around you. · You will work in a transparent and collaborative environment providing you with plenty of opportunities to share and discuss ideas with your colleagues and shape how we work. · We are fun, friendly, and most importantly, love what we do. Responsibilities: QA various products in by accurately following testing instructions and test cases Adhere to project-specific quality standards, trademarks, style guides and client-preferred checklists and glossaries Complete assigned tasks in a quality and timely manner Ability to stay motivated and deliver results while working on repetitive tasks Ability to under and prioritize task and issues quickly and efficiently Native level language skills and cultural awareness Drive to deliver results in a fast-paced environment with constantly changing requirements Highly organized with attention to detail and a commitment to quality Ability to navigate ambiguity and make informed judgment calls with information at hand Effective verbal and written communication skills Passion for and knowledge of the film and TV industry About you: Proficient in Korean Proven ability to maintain motivation and solid focus through repetitive tasks Highly detail-oriented with ability to multitask and meet deadlines in a high-pressure environment Sharp problem solving and analytical skills, along with ability to learn from history and prevent errors from recurring Comfortable with navigating ambiguity to make sound judgment call A wide-ranging and up-to-date knowledge of the local movies, TV shows, music, literature, social media platforms, cultural sensitivities and nuance Knowledge of advanced spreadsheet and XML a plus This position may require work outside of normal business hours, on weekends and holidays. Compensation Additional Information Your next step: Apply today for immediate consideration, click the link and send your CV. We look forward to hearing from you!",
-      "job_url": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan"
     },
     {
       "id": "fcff25a43074a97b",
@@ -9028,111 +9050,6 @@
       "source": "Jobicy APAC",
       "description": "AI at Zapier At Zapier , we build and use automation every day to make work more efficient, creative, and human. So if you’re using AI tools while applying here - that’s great! We just ask that you use them responsibly and transparently . Check out our guidance on How to Collaborate with AI During Zapier’s Hiring Process , including how to use AI tools like ChatGPT, Claude, Gemini, or others during our hiring process - and when not to. Job Posted: April 29, 2026 Updated: June 19, 2026 Location: Americas - North, Central and South America, EMEA, APAC Hi there! Zapier's mission is to make automation work for everyone. That mission is funded by revenue — and every dollar of it flows through our Commerce Zone. We build and operate the infrastructure behind billing, subscriptions, payments, pricing, entitlements, and checkout across everything Zapier ships: self-serve plans, enterprise contracts, and ecosystem offerings. When a customer upgrades, renews, changes plans, or pays an invoice, our systems make it happen — correctly, instantly, and at scale. We're hiring a Staff Engineer to own the technical vision and long-term architecture for the Commerce Zone. You'll define the pricing primitives, service boundaries, and data models that let Zapier ship pricing and packaging changes in days instead of months — while keeping every dollar accounted for accurately. That means designing the framework and abstractions product teams plug into so they can launch new SKUs without becoming billing experts, building configuration-driven infrastructure for pricing experimentation, and ensuring the platform evolves without foundational rewrites. This is production-critical, finance-grade infrastructure where correctness is non-negotiable. You'll drive alignment across teams in a space defined by high ambiguity and competing constraints, working closely with Product, Engineering, Finance, and Sales. The role is particularly exciting because decisions here ripple across Zapier — shaping how the company monetizes its next phase of growth. Our Commitment to Applicants Culture and Values at Zapier Zapier Guide to Remote Work Zapier Code of Conduct Diversity and Inclusivity at Zapier About You Proven engineering impact: You've driven outcomes in complex, production systems at scale — shipping projects that delivered measurable improvements in environments where requirements shifted under you. You separate essential from accidental complexity, make tradeoffs explicit, and use data to inform decisions without becoming paralyzed by it. Many strong candidates have 8+ years of experience, but we hire for impact and capability, not tenure. Billing/payments/monetization domain experience: You bring strong domain knowledge in billing systems, subscription management, payment processing, or financial platforms. You understand metered billing, pricing models, entitlements, revenue recognition, and the operational complexity of supporting enterprise customers. You know that billing isn't just a backend problem — it touches sales, finance, support, and product, and you've navigated that reality. API, platform, and performance expertise: You've designed and built APIs that serve multiple consumers — internal teams, external partners, and user-facing products — and you know how to evolve systems without breaking existing integrations. You have a track record of identifying and resolving performance bottlenecks through profiling, caching, database optimization, and delivering measurable improvements that impact user experience and conversion. Outcome-driven and customer-focused: You care deeply about the problems our customers are trying to solve and define success by the results they achieve — not the elegance of the technical solution. You fall in love with the problem, not your first implementation, and are willing to rethink or pivot when it better serves the customer and the business. Cross-team leadership and proactive ownership: You've led technical initiatives that span multiple teams and operate with end-to-end ownership. You gather requirements, surface risks early, align stakeholders, and drive ambiguous problems through to measurable outcomes. You're a trusted partner to Engineering, Product, and Design leadership — helping shape roadmaps, translating business strategy into technical direction, and amplifying other engineers by raising standards and building durable foundations that create leverage across teams. AI fluency: You use AI coding tools as a regular part of your workflow and have a point of view on where they accelerate delivery and where human judgment is non-negotiable. In a high-correctness domain like payments and billing, you know the difference between automating boilerplate and trusting AI with revenue logic — and you bring that judgment to the engineers you work with. Comfort with complexity: You're at home in large, mature codebases — you know how to navigate a monolith, find the right leverage points, and make meaningful progress without waiting for a clean slate. Things You’ll Do Serve as a technical leader within the Commerce Zone: You’ll operate as part of the zone’s leadership team, partnering closely with Engineering, Product, and Design to shape strategy and roadmap decisions. You’ll translate business context into technical direction—and ensure engineering tradeoffs are clearly understood at the business level. Shape the long-term platform vision: You’ll define and evolve the architectural direction of the Commerce Zone, balancing near-term delivery with long-term durability, extensibility, and operational excellence. Lead high-impact technical initiatives: You’ll drive the strategic evolution of our monetization platform—decoupling billing from account systems, clarifying system boundaries, and consolidating pricing infrastructure. You’ll build flexible, configurable foundations that enable fast Pricing and Packaging experimentation and seamless launch moments across the customer lifecycle, while supporting clean, reliable data for Finance and Pricing & Packaging. Own and strengthen revenue-critical systems: You’ll be responsible for systems across the Commerce Zone—Billing, Pricing, Payments, Checkout, and Entitlements—ensuring they are resilient, observable, and correct. You’ll raise the bar on proactive detection, safe rollback mechanisms, and revenue accuracy—catching issues before customers do. You’ll systematically reduce structural and technical debt, eliminate recurring operational pain points, and strengthen architectural foundations to prevent revenue-impacting incidents before they emerge. Guide high-impact technical decisions: You’ll influence API design, data modeling, caching strategies, and system architecture—optimizing for scalability, developer experience, and rapid pricing and packaging iteration. Partner deeply across Zapier: You’ll collaborate closely with Pricing & Packaging, Product, and Design teams to drive ARR growth and craft seamless, intuitive, and lovable monetization journeys for self-serve, enterprise, and ecosystem customers. You’ll also work with Support and Operations to ensure robust admin tooling and exceptional customer experiences across upgrades, billing changes, and subscription management. Drive measurable improvements: You’ll identify performance bottlenecks and deliver optimizations that show up in the metrics—reduced latency, improved reliability, stronger customer experiences, and improved conversion and retention. Mentor engineers and raise the technical bar: You’ll share patterns and tooling, conduct thoughtful code reviews, and grow engineering capability across the zone. You’ll be a go-to resource for engineers tackling complex monetization and platform challenges. Champion documentation and developer experience: You’ll ensure our systems are well-documented and easy to adopt, reducing friction and accelerating development across the organization. How to Apply At Zapier, we believe that diverse perspectives and experiences make us better, which is why we have a non-standard application process designed to promote inclusion and equity. We're looking for the best fit for each of our roles, regardless of the type of companies in your background, so we encourage you to apply even if your skills and experiences don’t exactly match the job description. All we ask is that you answer a few in-depth questions in our application that would typically be asked at the start of an interview process. This helps speed things up by letting us get to know you and your skillset a bit better right out of the gate. Please be sure to answer each question; the resume and CV fields are optional. Education is not a requirement for our roles; however, if you receive an offer, you will need to include your most recent educational experience as part of our background check process. After you apply, you are going to hear back from us—even if we don’t see an immediate fit with our team. In fact, throughout the process, we strive to never go more than seven days without letting you know the status of your application. We know we’ll make mistakes from time to time, so if you ever have questions about where you stand or about the process, just ask your recruiter! Zapier is an equal-opportunity employer and we're excited to work with talented and empathetic people of all identities. Zapier does not discriminate based on someone's identity in any aspect of hiring or employment as required by law and in line with our commitment to Diversity, Inclusion, Belonging and Equity. Our code of conduct provides a beacon for the kind of company we strive to be, and we celebrate our differences because those differences are what allow us to make a product that serves a global user base. Zapier will consider all qualified applicants, including those with criminal histories, consistent with applicable laws. Zapier prioritizes the security of our customers' information and is dedicated to adhering to all applicable data privacy laws. You can review our privacy policy here . Zapier is committed to inclusion. As part of this commitment, Zapier welcomes applications from individuals with disabilities and will work to provide reasonable accommodations. If reasonable accommodations are needed to participate in the job application or interview process, please contact jobs@zapier.com . Application Deadline: The anticipated application window is 30 days from the date job is posted, unless the number of applicants requires it to close sooner or later, or if the position is filled. Even though we’re an all-remote company, we still need to be thoughtful about where we have Zapiens working. Check out this resource for a list of countries where we currently cannot have Zapiens permanently working.",
       "job_url": "https://jobicy.com/jobs/153097-staff-backend-engineer-commerce"
-    },
-    {
-      "id": "d4fff4a606fd2db3",
-      "job_title": "Recruitment Operations Specialist – HR Tech / SaaS Location: Lahore, Pakistan / Remote​ Employment Type: Full-Time​ Experience: 1–3 Years​ I",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/nokhba-recruitment-operations-specialist-%e2%80%93-hr-tech-saas-location-lahore-pakistan-remote%e2%80%8b-employment-type-full-time%e2%80%8b-experience-1%e2%80%933-years%e2%80%8b-industry-hr-technolo-jobs-1873800?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873800&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "dce3d59c6da8c460",
-      "job_title": "Partnerships Executive – HR Tech / SaaS Location: Lahore, Pakistan / Remote​ Employment Type: Full-Time​ Experience: 1–3 Years​ Industry: HR",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/nokhba-partnerships-executive-%e2%80%93-hr-tech-saas-location-lahore-pakistan-remote%e2%80%8b-employment-type-full-time%e2%80%8b-experience-1%e2%80%933-years%e2%80%8b-industry-hr-technology-saas-jobs-1873805?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873805&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "9a86911406810aee",
-      "job_title": "Online Account Manager - HR Technology",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Lead/Manager",
-      "job_type": "Onsite",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/online-account-manager-hr-technology-lahore-jobs-1873825?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873825&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "b4e7bf440549859f",
-      "job_title": "Flash Fiber Officer (FFO) - Sales",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Onsite",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/flash-fiber-officer-ffo-sales-sargodha-jobs-1873908?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873908&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "282a1f7ae7a1ceee",
-      "job_title": "Fabric Sales & Marketing Manager",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Lead/Manager",
-      "job_type": "Onsite",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/wales-textile-fabric-sales-marketing-manager-sialkot-jobs-1864770?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1864770&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "fc2ad1c1523ed6cc",
-      "job_title": "Customer Success Specialist – HR Tech / SaaS Location: Lahore, Pakistan / Remote​ Employment Type: Full-Time​ Experience: 1–3 Years​ Industr",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/nokhba-customer-success-specialist-%e2%80%93-hr-tech-saas-location-lahore-pakistan-remote%e2%80%8b-employment-type-full-time%e2%80%8b-experience-1%e2%80%933-years%e2%80%8b-industry-hr-technology-s-jobs-1873806?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873806&utm_campaign=ROZEE.PK_job_search"
-    },
-    {
-      "id": "6e0f5fed07a784a8",
-      "job_title": "Content & Copywriting Specialist – HR Tech / AI SaaS Location: Lahore, Pakistan / Remote​ Employment Type: Full-Time​ Experience: 1–3 Years​",
-      "company_name": "Unknown employer",
-      "city": "Other",
-      "skills": [],
-      "experience_level": "Mid Level",
-      "job_type": "Remote",
-      "salary_min": null,
-      "salary_max": null,
-      "posted_date": "2026-09-10",
-      "source": "Rozee.pk",
-      "description": "",
-      "job_url": "https://www.rozee.pk/nokhba-content-copywriting-specialist-%e2%80%93-hr-tech-ai-saas-location-lahore-pakistan-remote%e2%80%8b-employment-type-full-time%e2%80%8b-experience-1%e2%80%933-years%e2%80%8b-industry-hr-techno-jobs-1873801?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1873801&utm_campaign=ROZEE.PK_job_search"
     }
   ]
 }
