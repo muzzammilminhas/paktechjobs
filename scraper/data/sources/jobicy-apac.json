@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-12-10T14:08:47+05:00",
+  "last_success_at": "2026-12-11T15:43:57+05:00",
   "jobs": [
     {
       "job_title": "Customer Solutions Architect",
@@ -2005,7 +2005,7 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-10",
+      "posted_date": "2026-12-11",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/161153-forward-deployed-engineer-singapore",
       "skills": [
@@ -2020,7 +2020,7 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-10",
+      "posted_date": "2026-12-11",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/161147-senior-reliability-engineer",
       "skills": [
@@ -2035,7 +2035,7 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-10",
+      "posted_date": "2026-12-11",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/161081-ai-content-specialist",
       "skills": [
@@ -2788,6 +2788,36 @@
       "posted_date": "2026-12-10",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/168276-software-engineer-18",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Forward Deployed Engineer",
+      "company_name": "Neon",
+      "location": "Remote",
+      "description": "About Neon Neon is a global payments and e-commerce platform designed to help game publishers earn more money and independence from app stores. We believe commerce should be open and transparent: clear decisions, actionable insights, and aligned incentives. Founded by payments, fintech and gaming veterans, Neon focuses on product and partnership excellence: we share the playbook, co-pilot decisions, and abstract away risk and complexity for our customers. We’re replacing old-school, black-box relics with clear, modern, and developer-centric infrastructure. As an early team member, you’ll have the opportunity to shape and scale Neon’s product and culture, making a direct impact on our growth and success. You’ll join a collaborative, diverse team from world-class companies like Apple, Affirm, Unity, and Visa, backed by renowned VC's including Thrive, a16z, Griffin Gaming, Ribbit, and Renegade. If you want to build disruptive technology, challenge the status quo, and help game creators thrive on their own terms, read on. Why Join Neon? Game-Changing Mission : Be part of a company fundamentally changing how the gaming industry operates, helping creators build, run, and scale their businesses on their own terms. Ownership & Impact : As an early member of the engineering team, you’ll have ownership of the development and scaling of our flagship webshop product, making a direct impact on the company’s success. Disruptive Technology : Help create fintech tools that challenge the status quo, empowering independent game creators in the same way Neon challenges major platforms. High-Profile Backing : Join a high-potential startup with renowned backers and investors supporting our mission to disrupt the gaming industry. Collaborative Team : Work with a diverse team of low-ego, kind, and talented individuals from varied backgrounds including Stanford, Affirm, Palantir, Supercell, Apple, and Netflix. About You You’re passionate about doing your life’s best work, collaborating with highly talented individuals, and contributing to an ambitious mission. You are a high-impact engineer who learns by doing, enjoys taking ownership of projects, and wants to grow as an engineer and leader in your next role. You’re excited by the chance to shape Neon’s product, team, and culture, and you’ve already led successful projects that uplifted those around you. About the Role Neon is seeking a Forward Deployed Engineer who will scale the partner engineering function. You’ll work alongside our sales and customer success teams to build and manage developer onboarding, own our customer-facing documentation, and build out new features for our customers. You’ll also shape the direction of the team: manage how the team grows and set the standards for your teammates at Neon. What We’re Looking For: You have 5+ years of experience in partner engineering or a similar customer-facing engineering role. You have experience writing and maintaining API documentation for complex technical products. You have experience with, and are willing to flex into, full-stack product development to manage specific customer requests. You are highly productive, able to take ownership of key initiatives and deliver results. You have experience leading teams or projects and enjoy helping others level up their skills. You’re located or willing to work from Seoul, South Korea . Must be fluent in English and Korean This is a unique opportunity to join an early-stage, high-growth company and work alongside some of the brightest minds in gaming, fintech, and tech. If you’re ready to contribute to a mission-driven team and help us accelerate change in the gaming industry, we’d love to hear from you. Join Neon. Shape the Future of Gaming. Our Process We have designed our interviews to be as efficient and effective as possible, so once you pass our initial screen, please prepare for 4-6 hours of interviews across 3 rounds over 2 weeks. Hiring Manager Screen: 30 min Gain a better understanding of the Neon business and the engineering team. Project Take-home Review: 1 hour We’ll give you a take-home to work on; once you’re done, you’ll walk through it with our engineering team. Virtual Onsite Interview: 4 hours Two 1-hour technical sessions with our engineers to walk through a coding and/or systems design exercise. One 1-hour session with our head of customer success. CEO Meet & Greet: 30 minutes Please come prepared to wow us with your skills; discuss and demonstrate how you collaborate with teammates; ask questions about how we work, and show how you’ll fit in. Throughout the process, please come prepared with any open questions you have about the role, our team or opportunity; feedback on our process; your refined “Why Neon?” ;)",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-10",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/168299-forward-deployed-engineer-19",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+      "company_name": "Supabase",
+      "location": "Remote",
+      "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Supabase needs a software engineer to help build and run our logging platform. Observability is a platform team. We build the shared systems that let customers and engineers see what's happening across Supabase. Logging covers high-volume ingestion, processing, storage, query, APIs, and the infrastructure under them. We're looking for someone who understands observability, cares how engineers and customers use it, and wants to solve hard problems at scale. You're comfortable in unfamiliar territory. You ask questions, make decisions, and ship. You'll learn the whole logging platform and share responsibility for how it runs and where it goes, rather than owning a single component. Our stack includes ClickHouse, Kubernetes, AWS, and telemetry and data-processing tools. Experience with these helps, and Elixir is a nice to have. Engineering ability and willingness to learn matter most. You will Build and run the logging platform end to end, from ingestion and processing through storage, queries, and APIs. Improve reliability, performance, scalability, and cost. Track down production problems across application code, infrastructure, and data systems. Build shared capabilities so other teams can send and use telemetry on their own. Make sure customer-facing usage numbers are accurate, and explain them when someone asks. Improve the tools engineers use to understand and run production services. Work with engineering teams across Supabase on shared problems. Carry the Logs pager as part of the on-call rotation, including some holiday coverage, and make the platform easier to operate over time. Say what you'll deliver and by when, and tell people early when that changes. You have Experience building and running production backend or distributed systems. Experience with data-heavy systems, ingestion pipelines, databases, or related infrastructure. Strong coding and debugging skills. A solid grasp of SQL, database performance, reliability, and architectural tradeoffs. A record of delivering real engineering work on your own. A working understanding of observability and care about how engineers and customers use it. Curiosity about how systems behave and how to improve them. Clear communication and the ability to work well on a distributed team. Willingness to learn new technologies, work across technical boundaries, and share operational ownership. Bonus points Elixir, Erlang, or OTP. ClickHouse or other analytical databases. Kubernetes, AWS, or infrastructure as code. Direct experience building observability, telemetry, or multi-tenant data platforms. Lowering infrastructure costs and improving performance at scale. Making complex production systems easier for other engineers to use and run. The work is high-volume and multi-tenant. Your design choices show up in customer query latency, usage numbers, and on-call pages. We want engineers who find that interesting. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-10",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/168288-software-engineer-observability-logging-japan-singapore",
       "skills": [
         "Software Engineering"
       ]
