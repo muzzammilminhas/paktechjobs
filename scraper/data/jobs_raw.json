@@ -1,255 +1,48 @@
 [
   {
-    "job_title": "Filters",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "Min. Salary 5,000 - 1,000,000+",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "job_title": "Senior QA Automation Engineer",
+    "company_name": "BTSE",
+    "location": "Remote",
+    "description": "About BTSE : BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass everything from exchange infrastructure hosting and development to custody, wallets, payments, blockchain integration, trading, and more. We are looking for talented professionals in marketing, operations, customer support, and other departments. The roles offered may be on-site, remote, or hybrid, in collaboration with our local partner. About the Opportunity: We are seeking a detail-oriented and passionate QA Automation Engineer to join our team. You will design, develop, and implement automated tests to ensure the highest quality of our software products. This role is critical in streamlining testing processes and enhancing product delivery speed and reliability. Responsibilities Design, develop, and maintain robust automation test frameworks and scripts for functional, regression, and performance testing. Collaborate with cross-functional teams, including developers, product managers, and QA team members, to identify testing needs and deliver high-quality software. Execute automated test suites and analyze results to detect software failures and defects. Identify, document, and track bugs through resolution, using appropriate tracking tools. Optimize and enhance existing automation frameworks for better coverage and reliability. Stay updated with the latest trends and tools in QA automation to implement improvements. Requirements Experienced with Application Testing/ System Testing/ Web base Testing. Able to quickly read through API spec and create automation script such as python or Robot framework. and hands-on experience on using tools such as Postman to test it and verify the result. Knowledge of testing processes and methodologies. (e.g, unit testing, integration testing, system testing). Experience in UI automation tools such as Selenium and/or knowledge in stress testing tools such as jMeter, K6, or LoadRunner Technical background with understanding and/or hands-on experience in software development lifecycle and web technologies, such as inspecting api result, etc. Experience in an agile environment. Experience with internal communication skills. Excellent written and verbal communication skills. Experienced with organizational skills including attention to detail and multi-tasking skills. Analysis skill on faults and bugs found. Compensation Additional Information #LI-MC1",
+    "experience": "Senior",
+    "job_type": "Remote",
+    "salary": "",
+    "posted_date": "2026-12-12",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/168575-senior-qa-automation-engineer",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "Jobs",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Forward Deployed Engineer",
+    "company_name": "Nash",
+    "location": "Remote",
+    "description": "Forward Deployed Engineer Sydney or Melbourne (Hybrid) About Nash Nash is building the digital logistics infrastructure that powers delivery for some of the world’s largest retailers, tech platforms, and delivery services. Our platform connects merchants, carriers, and customers through unified AI-driven logistics, helping enterprises like Walmart, Woolworths, 7-Eleven, and Coles orchestrate millions of deliveries every month. We’re now expanding our engineering presence in Australia and looking for a Forward Deployed Engineer who can ship code, solve real customer problems, and help shape how Nash scales across APAC. The Role This is hands-on engineering at the edge — not pre-sales, not implementation. You’ll build, deploy, and operate production software directly with customers while working closely with our global product and AI teams. You’ll be part of the foundational team defining how our Australia engineering office operates. Expect to move fast, own outcomes, and see your work drive real-world impact within weeks, not quarters. What You’ll Do • Build and deploy production systems used by top enterprise retailers • Work directly with customers’ engineering, ops, and leadership teams • Take new products from concept to live deployments • Design and extend core infrastructure underpinning global delivery orchestration • Partner with product and AI teams to influence direction across APAC • Debug real-world logistics workflows across fleets, APIs, and integrations Who You Are • 4 plus years building and shipping production software • Strong experience with APIs, backend systems, or platform integrations • Comfortable jumping between code, customer problems, and architecture decisions • Bias toward speed, iteration, and ownership • Clear communicator who can work directly with operators, CTOs, and execs • Motivated by building software that touches the physical world at scale Why This Role If you’ve wanted to join a high-velocity YC-backed startup redefining how logistics works worldwide — while getting to build and see your code operate inside real enterprise workflows — this is the one. Your work will touch millions of deliveries each month and help define Nash’s engineering footprint across APAC. More about Nash Nash is the platform that powers modern logistics. Commerce has inverted. For decades, customers came to where products and services were. Now products and services come to them, on their terms, in real time. That shift has turned every company into a logistics company, even though almost none of them were built to be one. Couriers, fleets, gig workers, parcel carriers, in-store labor, and increasingly autonomous systems all have to be coordinated in real time, against tighter windows and rising expectations, with hard-fought customer trust on the line. Nash unifies decisioning, execution, and capacity into a single programmable platform. Real-time, AI-native intelligence determines what should happen, operational control executes it, and the platform dynamically orchestrates capacity from any source: a company's own fleets, partners, or the Nash delivery network. Whether a job involves a courier, a gig driver, an internal fleet, a store employee, a technician, or an autonomous vehicle, Nash selects the right resource and manages execution through completion. We power delivery and logistics for some of the most recognizable brands in commerce, including Walmart, Urban Outfitters, 7-Eleven, and Woolworths, alongside platforms like Shopify and Toast. Over the next decade, logistics will become as foundational to commerce as payments, cloud, and connectivity. Nash is the platform that powers it. Nash was founded in 2021 by Mahmoud Ghulman (2x Founder, MIT) and Aziz Alghunaim (2x Founder, 2x YC, Ex-Palantir, MIT) and is backed by Y Combinator, a16z, and other top investors. We are headquartered in San Francisco. What You’ll Love About Us ✅ Early-stage, well-funded startup – directly impact the company and grow your career! ✅ Quarterly broader team on-sites to bond with teammates ✅ Competitive compensation and opportunity for equity ✅ Flexible paid time off ✅ Health, dental, and vision insurance for US employees",
+    "experience": "Any",
+    "job_type": "Remote",
     "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "posted_date": "2026-12-12",
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/155033-forward-deployed-engineer-6",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Java Backend Developer - WFH/ Remote-Work (5 Years Exp Needed At least)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Software Engineer",
+    "company_name": "Carrot",
+    "location": "Remote",
+    "description": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com . The Opportunity 🚀 We’re hiring a Software Engineer who thrives in high-autonomy environments and wants to own meaningful product and platform outcomes from end to end. This is a role for engineers who enjoy operating with urgency, navigating ambiguity, and delivering production-ready solutions without waiting for perfect conditions. You’ll work closely with product, design, and engineering peers to solve complex problems that directly impact Carrot members, customers, and business performance. You’ll also help shape how our organization leverages AI-assisted development to increase speed, quality, and leverage across the engineering function. What You’ll Own 💼 Own meaningful work as the directly responsible individual (DRI). Take well-defined and sometimes ill-defined problems in your domain, like a product 1-pager, a member pain point, or a partner integration, and own them end-to-end. Design, build, ship, monitor, fix, iterate. Design for flexibility. Carrot aims to be flexible to the needs of the market, our customers, and our members. Our engineering practices should reflect this. When you are breaking down a body of work or sequencing changes, you should aim to deliver value incrementally, so that each small change unlocks value for the business and users. Make the technical calls within your scope. Make speed-vs-durability tradeoffs and live with the consequences. On cross-cutting or contested calls, bring a recommendation and drive toward a decision rather than waiting for one. Operate what you build. You are on the hook for reliability, observability, and incident response in your domain, and you pull in your team early when something is beyond what you can handle alone. Use AI as leverage. You have developing, well-grounded opinions about AI tools and how they best accelerate work. You know when to trust the model and how to push back when you’re unsure. You share what works with your team. Be a rising tide. You raise the level of those around you through thoughtful code reviews, pairing, and sharing what you learn. You seek out feedback and learn quickly from the senior engineers around you. Drive measurable outcomes. Every initiative ties back to a member metric, a cost line, a reliability target, or a revenue lever. You can articulate why what you’re building matters, and you ask what success looks like before you start, flagging it when an initiative can’t answer that question. How Engineering works at Carrot Carrot's engineering org is oriented around a few simple ideas: AI has changed what a small team can ship. Have a bias for action. Own your outcomes. What used to take a team of engineers a quarter can now be done by a smaller group of engineers in a week or two, if those engineers know how to wield the tools and make decisions based on product context. We are organized around that reality not as an experiment, but as the operating mode. Concretely, that means: Small teams, individual ownership. We work in small, focused teams that move quickly together, and every initiative has one named DRI, either a PM or an engineer. The DRI owns the outcome, drives the decisions, and is accountable when it ships and when it breaks. As an engineer, you’ll be a DRI where appropriate, and when not, you’ll support the DRI and hold product and others accountable to their responsibilities, including bringing the right context, not blocking progress, and ensuring outcomes are achieved. Push the pace. You are expected to set the tempo, not match it. If a review is sitting, you nudge it. If a decision is stalled, you force it. If the team is moving slower than the problem demands, you name it and figure out why. Protect focus. Disciplined focus is an asset. When something interrupts you or your team, be it a flaky alert, a recurring question from another team, a manual step that lives in someone’s head, a Slack ping that should have been a doc, you fix it at the source so it stops happening. AI is in the critical path. We are not “exploring” AI tooling. Agentic workflows are the default. You are building leverage with these tools week over week. Accountable to outcomes. “Done” is measured in production behavior, member impact, and ultimately business results. We trust engineers to make local decisions, and we hold them accountable for the results. About You ✨ This is the disposition we're hiring for, and this is the part that determines whether you'll enjoy yourself and thrive. High agency. You are undeterred by imperfect conditions. Missing context, ambiguous ownership, and half-built tooling. Here, you get real autonomy to go fast and make progress, and the rest of the org is held accountable for not being a blocker. Optimize for delivery. Perfect isn't the target. Good enough, shipped, and ready to iterate is the stance. We hold quality in line with speed, because without both, we will not go far. We don't wait for certainty, and we don't mistake polish for progress. You decide quickly. We are not optimizing for consensus. We often operate in a low information environment. As such, you will be empowered to decide. We expect you to work closely with the people aligned to your target outcome, and to pull in others when their input genuinely changes the answer. But excessive collaboration is not a virtue here. You hold a high bar, including for yourself. You give and receive direct, specific feedback. You name problems early, and you don't let things drift because the conversation is uncomfortable. You likely have: 2+ years of software engineering experience , with a track record of leading initiatives end-to-end. You've been the DRI on your own work and shipped things that mattered. Comfortable in ambiguity. You can take a loosely defined problem, ask the right questions, and turn it into a working thing. You know when to make the call and when to pull in someone with more context. Fluent with AI-assisted development. You use Codex, Claude Code, or equivalent daily. But more importantly, you are developing your own patterns and workflows, and have experienced where current tools and workflows break down. You have concrete examples from your own work. Strong fundamentals in our stack or adjacent technologies. C#/.NET, TypeScript, React, SQL, distributed systems, cloud infrastructure (Azure and/or AWS). You've operated production systems, not just built them. Collaborate across boundaries. You work effectively with product, design, and other teams, and you earn trust through reliable delivery and clear communication. You share what you learn. You give clear, constructive feedback in reviews and welcome it in return. Healthcare or regulated-industry experience is a plus but not required. Why This Role Matters 🧡 Fertility and family-building care is one of the most personal, consequential journeys a person can take. The technology Carrot builds directly shapes whether millions of members worldwide can access that care, navigate it confidently, and feel supported throughout. At this level, you will not just write code — you will set the technical direction for your team's domain and influence how the broader engineering organization operates. The decisions you make will have real consequences for the members we serve and the employers and health systems that trust us. If you are energized by ownership, technical challenges that matter, and the opportunity to build things that last, this role is for you. Why Candidates Join Carrot 🌍 Carrot offers the opportunity to do meaningful work in the service of a deeply human mission. Highlights include: A mission-driven company focused on expanding access to fertility and family-forming care globally. A high-growth environment where leaders are empowered to shape strategy and drive impact. Competitive compensation, equity, and comprehensive benefits. Flexible Time Off and a culture that actively encourages employees to recharge. Comprehensive parental leave and family-forming benefits. A collaborative, inclusive, and values-driven culture. The opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide. Compensation💰 Carrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package. This role is a Base + equity role: Compensation for this role is structured as base salary plus equity, giving you ownership in Carrot's long-term growth. This role does not include an annual bonus or variable compensation. Base Salary Range: $98,000-$120,000 Geo-Tier Adjustment: for highly experienced candidates within 50 miles of San Francisco, NYC, or Seattle. Actual compensation may vary from the posted base salary depending on your confirmed job-related skills and experience. Fraud and Security Notice: Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and report the incident to: securityreporting@get-carrot.com A Note on AI At Carrot, we believe AI can help us work smarter, move faster, and create more meaningful experiences for our members, customers, and each other. While not every role requires deep technical AI expertise, we value people who are curious, eager to learn, and excited to thoughtfully incorporate AI into their day-to-day work. For some roles, AI fluency is a core requirement—and we'll call that out clearly in the qualifications. For everyone else, we're looking for people who embrace new ways of working, use AI responsibly to improve quality and efficiency, and continue to learn as the technology evolves. Why Carrot? Carrot has received national and international recognition for its pioneering work, including Fast Company's Most Innovative Companies and World Changing Ideas, Inc. Power Partners, and Modern Healthcare’s Innovators. Carrot’s global workforce has been acknowledged with several accolades, including Fortune’s Best Workplaces in Healthcare, Great Place to Work, and Age-Friendly Employer certifications. Carrot is regularly featured in media reporting on issues related to the future of work, women in leadership, and healthcare innovation, including MSNBC, The Economist, Bloomberg, The Wall Street Journal, CNBC, National Public Radio, Harvard Business Review, and more. Learn more at carrotfertility.com.",
+    "experience": "Senior",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "ASO Expert",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/funprime-technology-aso-expert-jobs-1964547?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1964547&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Experienced Lift Cabin Fabricator Required – 5 to 10 Years Experience",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/fabrication-industry-experienced-lift-cabin-fabricator-required-%e2%80%93-5-to-10-years-experience-jobs-1973887?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1973887&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "IT Person (Laptop Technician)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/it-person-laptop-technician-lahore-jobs-1996472?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996472&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Science Computer & Quran Female Teacher",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/science-computer-quran-female-teacher-karachi-jobs-1998776?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998776&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Chief Technology Officer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/chief-technology-officer-islamabad-jobs-2000774?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2000774&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Manager / Assistant Manager – Consulting (3–5 Years' Experience)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/manager-assistant-manager-%e2%80%93-consulting-3%e2%80%935-years-experience-peshawar-jobs-1996084?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996084&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Administrator",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/almashhuri-recruitment-office-information-technology-administrator-jobs-2006190?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006190&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Whatsapp Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/barcosoft-computer-technology-trading-whatsapp-manager-jobs-2006386?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006386&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Sales & Service Engineer for Peshawar Office (Minimum 5 Year's Experience in Sales & Service of Medi",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/sales-service-engineer-for-peshawar-office-minimum-5-years-experience-in-sales-service-of-medi-peshawar-jobs-2005792?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2005792&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "System Analyst",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/system-analyst-karachi-jobs-2007314?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2007314&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Specialist",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-specialist-lahore-jobs-2005724?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2005724&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Community Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/optima-technology-zone-pvt-ltd-community-manager-female-jobs-1999042?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1999042&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "DevOps Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/devops-engineer-lahore-jobs-2010238?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2010238&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "DAE Civil Site Supervisor – High-Rise Building Construction",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/optima-technology-zone-pvt-ltd-be-civil-engineer-%e2%80%93-multiple-building-construction-projects-jobs-1996752?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996752&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Technology Research Participant (Remote)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technology-research-participant-remote-jobs-2000816?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2000816&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Recruiter",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-recruiter-jobs-1998320?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998320&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Technical Director – Laser Shows & Entertainment Technology",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technical-director-%e2%80%93-laser-shows-entertainment-technology-karachi-jobs-1995612?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1995612&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Technical Account Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-11",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technical-account-engineer-lahore-jobs-2010220?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2010220&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/168504-software-engineer-19",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
     "job_title": "Forward Deployed Engineer - Singapore",
@@ -774,126 +567,6 @@
     "job_url": "https://jobicy.com/jobs/152401-qa-tester-future-roles",
     "skills": [
       "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "Senior Software Engineer (Java)",
-    "company_name": "Binance",
-    "location": "Remote",
-    "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You’ll Do: Design, develop, and maintain high-performance Java backend services for fiat payment flows Build and maintain foreign exchange related services and supporting infrastructure Develop and integrate middle-office configuration components and services across the fiat platform Design and implement scalable, high-throughput backend services that handle large-volume payment processing Collaborate cross-functionally with product, engineering, and compliance teams across the wider Binance platform Integrate fiat services with internal and external payment providers, banking partners, and FX systems Ensure system reliability, performance, and observability across distributed services Participate in technical design, code review, and documentation for globally distributed development teams Leverage AI-assisted development tools to improve engineering productivity and code quality What We’re Looking For: Bachelor's degree in Computer Science, Software Engineering, or a related discipline 8+ years of professional Java backend development experience Strong experience with Spring Boot, RESTful service design, and Tomcat Experience building distributed, high-performance backend services at scale Solid understanding of payment systems, FX, or financial infrastructure Experience with CI/CD pipelines, Docker, and monitoring tools (Prometheus, Grafana) Familiarity with Apache HTTP Server, ZooKeeper, and service-oriented architecture Strong code quality practices, including code review, testing, and documentation Excellent problem-solving skills and ability to work in a fast-paced, global environment Experience with AI-assisted development tools (e.g., Claude Code, Copilot) is a plus Why Binance Shape the future of finance Collaborate with world-class talent in a user-centric global organization with a flat structure Tackle challenging projects in a fast-paced and innovative enviornment with autonomy Thrive in a results-driven workplace with opportunities for career growth and continuous learning Competitive salary and company benefits Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team) Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success. By submitting a job application, you acknowledge that you have read our Candidate Privacy Notice . We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "English to Maltese Review Lead for UI, Marketing & Product Content",
-    "company_name": "Welo Global",
-    "location": "Remote",
-    "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Maltese Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Maltese What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions, and deliver training built from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style guide and expectation analysis: Ability to analyse style guide changes, identify implicit client expectations, and map tolerance by content type (for example, Marketing vs. Legal vs. UI) - Meeting facilitation: Hands-on experience with one-to-one coaching, shadowing sessions, alignment roundtables, and structured monthly quality reporting - Analytical approach: Skill in tracking error concentrations, severity drift, and alignment scores, and in converting justification patterns into style guide improvements - Language: Native-level Maltese and professional-level English - Preferred: Prior experience supporting major technology localization programs and working with calibration or alignment tools Additional Key Information - Successful candidates will be provided with a dedicated device for project work. - A background check is required as part of onboarding. - Candidates must be physically located in one of the approved countries. Approved countries: Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, Chile, China, Colombia, Costa Rica, Croatia, Czech Republic, Denmark, Egypt, El Salvador, Finland, France, Germany, Ghana, Greece, Guatemala, Hong Kong, Hungary, India, Indonesia, Ireland, Israel, Italy, Japan, Kenya, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Nigeria, Norway, Peru, Philippines, Poland, Portugal, Qatar, Romania, Saudi Arabia, Singapore, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, United Arab Emirates, United Kingdom, United States and Vietnam. Why Join Us This role offers a long-term partnership with global teams on high-visibility products. You will benefit from steady project volume, comprehensive onboarding and ongoing upskilling, and access to established linguistic resources. If this sounds like the right opportunity, we would love to hear from you. Compensation Additional Information Job Reference: #LI-JC1",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
-    "skills": [
-      "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "English to Lao Review Lead for UI, Marketing & Product Content",
-    "company_name": "Welo Global",
-    "location": "Remote",
-    "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Lao Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Lao What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions, and deliver training built from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style guide and expectation analysis: Ability to analyse style guide changes, identify implicit client expectations, and map tolerance by content type (for example, Marketing vs. Legal vs. UI) - Meeting facilitation: Hands-on experience with one-to-one coaching, shadowing sessions, alignment roundtables, and structured monthly quality reporting - Analytical approach: Skill in tracking error concentrations, severity drift, and alignment scores, and in converting justification patterns into style guide improvements - Language: Native-level Lao and professional-level English - Preferred: Prior experience supporting major technology localization programs and working with calibration or alignment tools Additional Key Information - Successful candidates will be provided with a dedicated device for project work. - A background check is required as part of onboarding. - Candidates must be physically located in one of the approved countries. Approved countries: Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, Chile, China, Colombia, Costa Rica, Croatia, Czech Republic, Denmark, Egypt, El Salvador, Finland, France, Germany, Ghana, Greece, Guatemala, Hong Kong, Hungary, India, Indonesia, Ireland, Israel, Italy, Japan, Kenya, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Nigeria, Norway, Peru, Philippines, Poland, Portugal, Qatar, Romania, Saudi Arabia, Singapore, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, United Arab Emirates, United Kingdom, United States and Vietnam. Why Join Us This role offers a long-term partnership with global teams on high-visibility products. You will benefit from steady project volume, comprehensive onboarding and ongoing upskilling, and access to established linguistic resources. If this sounds like the right opportunity, we would love to hear from you. Compensation Additional Information Job Reference: #LI-JC1",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
-    "skills": [
-      "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "Solutions Architect for Automotive",
-    "company_name": "Canonical",
-    "location": "Remote",
-    "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1000+ colleagues in 70+ countries and very few roles based in offices. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and growing. We are hiring a Solutions Architect for Automotive to help our partners (companies like Mercedes, Ford, GM, Elektrobit, Intel, Nvidia, Google, Dell, HP, Accenture, Tata and the like) and prospects understand and embrace our open source platform for themselves and their customers. Our worldwide field engineering team apply expert insights to real-world customer problems, enabling the enterprise adoption of Ubuntu, OpenStack, Kubernetes, AI/MLOps and a wide range of associated technologies. We are experts in the whole open source stack, from kernel to desktop, from cloud to embedded. And we continue to expand our range of offerings to bring our security, management and developer experience to the smallest Linux environments and devices. Our team is also interested in business problems - building things reliably, efficiently and cost-effectively, and we have to learn to speak the language of our customers and their industries. Beyond an expected Automotive expertise, this career opportunity requires a unique blend of skills. Successful candidates will know Linux well and be proficient coders and scripters. They will have experience of low-level Linux boot, BIOS, firmware and embedded software development methodologies. They also enjoy the pace of change and diversity of client engagements with driven and ambitious technology entrepreneurs. Competitive, business-focused technologists at heart, they are also dedicated team players that take pride in team and company wins. We often say that our field engineers have 'the hardest job at Canonical' because customers can ask about any aspect of our solutions and products and expect a thoughtful, well-informed answer. We always want to do the best thing for our partners and customers, regardless of our company interests, and field engineers are the people we trust to ensure that is true. Location : This is a home-based role, we are hiring worldwide. What your day will look like Engage customers during presales to gather requirements and explain our technology Liaise with other Canonical's experts (mastering the Cloud, Kubernetes, Security or Safety, etc) to aggregate our collective knowledge into comprehensive solutions for our prospective clients Participate to the delivery of select projects related to Embedded Linux, including demos and PoCs Convey market requirements to key stakeholders in our organization, and sometimes participate to the development or refining of generic solutions to unlock market potential Be both a customer advocate and a trusted advisor to Canonical If you have a passion for the latest open source technologies applied to Automotive, if you want to play an active role in building Software Defined Vehicles, if you are curious with a will to learn how to leverage and adapt Cloud technologies to the embedded world, you will love working at Canonical. What we are looking for in you Bachelor’s degree in Computer Science or related technical field Extensive Linux experience - Debian or Ubuntu preferred Solid embedded Linux experience - Yocto or RTOS Fluency in Golang, Python, C, C++, or Rust Professional written and spoken English in addition to the local language Excellent communication and presentation skills Interest in customer-facing engagement, including pitching, demonstrating and understanding customer environment and needs Result-oriented, ability to multi-task A personal drive to meet commitments An humble learner and quick study Relevant experience in the Automotive industry Albeit many projects can be done remotely, the successful candidate will be willing to travel up to 30% of the time for customer meetings, company events, and conferences Additional skills that you might also bring (but not mandatory) Experience with ISO26262 and/or ISO21434 Experience with customer engagements What we offer you We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person - we’ve been working remotely since 2004! Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Employee Assistance Programme Opportunity to travel to new locations to meet colleagues from your team and others Priority Pass for travel and travel upgrades for long haul company events About Canonical Canonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration. #LI-Remote",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/154514-solutions-architect-for-automotive",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "1775 RPG/AS400 & JD Edwards EnterpriseOne Developer",
-    "company_name": "Softgic",
-    "location": "Remote",
-    "description": "This is a remote position. We are looking for a professional with hands-on experience developing in RPG/RPGLE on IBM AS400/iSeries, as well as proven experience with JD Edwards EnterpriseOne development tools. We are not looking for an infrastructure administrator, a JD Edwards functional consultant, or an AS400 developer without JD Edwards experience. The ideal candidate must be able to work technically across both platforms, troubleshoot production issues, modify existing customizations, and participate in system integrations. Responsibilities Develop, modify, debug, and maintain RPG, RPGLE, and CL programs on IBM AS400/iSeries. Analyze and resolve technical issues, performance problems, and production incidents. Develop, customize, and support JD Edwards EnterpriseOne solutions. Work with JD Edwards modules such as Financials, Inventory, Distribution, Procurement, and Manufacturing. Develop and modify JD Edwards components, including: Business Functions UBEs (Batch Reports) Named Event Rules (NERs) Table Conversions Business Views Use Object Management Workbench (OMW) to manage development objects and lifecycle processes. Design and maintain SQL queries, stored procedures, and data processes using DB2. Implement integrations between JD Edwards and external applications through APIs, EDI, flat files, and other data exchange mechanisms. Provide technical and functional support to internal users. Participate in JD Edwards upgrades, ESU installations, patch deployments, and system enhancements. Prepare technical documentation, development specifications, and support procedures. Maintain source code and technical objects following development best practices and coding standards. Collaborate with functional teams, infrastructure teams, and business users to identify, analyze, and resolve operational needs. Requisitos Required Qualifications Minimum of 3 years of professional experience developing on IBM AS400/iSeries. Proven hands-on experience with: RPG RPGLE CL IBM AS400/iSeries Practical experience developing, supporting, or customizing JD Edwards EnterpriseOne. Strong knowledge of JD Edwards development tools, including: Object Management Workbench (OMW) Business View Design UBE Design Business Functions Named Event Rules (NERs) Table Conversions Experience working with SQL and DB2. Experience troubleshooting production issues and supporting live enterprise systems. Ability to analyze technical requirements and translate them into effective business solutions. English proficiency at a minimum B2 level, with the ability to participate in meetings, understand technical documentation, and communicate effectively with international teams.",
-    "experience": "Midweight",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware",
-    "company_name": "Canonical",
-    "location": "Remote",
-    "description": "With a proven track record now spanning decades, Ubuntu is now the go-to Linux distribution for x86/amd64 environments. To stay at the forefront of consumer choice, Canonical - the company behind Ubuntu Linux - is expanding its investment into PC platform stability, reliability, and performance. The Canonical Kernel Team - those responsible for the build, maintenance, and distribution of the Linux kernel for Ubuntu - is looking for an individual to take ownership of aspects pertaining to the boot process, BIOS, UEFI, ACPI, and other platform firmware components as they pertain to the Ubuntu Linux kernel. The successful candidate will be able to demonstrate a strong understanding of ACPI, ideally from the Linux kernel perspective, as well as enough familiarity with BIOS/UEFI to resolve issues as they are reported from PC platform vendors or the community at large. Prior work experience with a major PC platform firmware vendor or active participation in the Coreboot project would be a significant advantage. The role entails Collaborate regularly and proactively with a globally distributed team Work closely with our PC platform enablement team and vendors to resolve issues involving BIOS, UEFI, ACPI, or other problems involving boot and configuration of the Linux kernel Become a primary contributor and maintainer to the Firmware Test Suite (FWTS) Improve tooling and automation for comprehensive verification of Ubuntu Linux on x86 platforms Submit, review, and apply kernel patches, working with both internal and external upstream maintainers What we are looking for in you Well-organised and motivated self-starter able to thrive in a remote work environment Professional manner with colleagues, business partners, and the open-source community Ability to communicate effectively in English, both written and verbal Significant programming ability in C Demonstrated software development background involving UEFI and/or ACPI, with in-depth understanding of AML. Solid background with git Familiarity with the x86 bootstrap process Understanding of operating system kernel fundamentals, with a focus on ACPI and UEFI interaction Ability to travel internationally twice a year for company events of up to two weeks length Additional skills that you might also bring Python and Bash scripting ability Prior background with the coreboot project Ubuntu/Debian/Snap packaging Experience with Linux kernel patching and debugging Familiarity with Devicetree, SystemReady, u-boot, or other non-x86 platform bootstrap or configuration mechanisms What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Team Member Assistance Program & Wellness Platform Opportunity to travel to new locations to meet colleagues Priority Pass and travel upgrades for long-haul company events About Canonical Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration. #LI-remote",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/149940-ubuntu-linux-kernel-engineer-bios-firmware",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Data/ Java Engineer (AI/LLM Chatbot, Customer Service)",
-    "company_name": "Binance",
-    "location": "Remote",
-    "description": "Binance is the leading global blockchain ecosystem and cryptocurrency infrastructure provider whose suite of financial products includes the world’s largest digital-asset exchange. Our mission is to accelerate cryptocurrency adoption and increase the freedom of money. If you’re looking for a fast-paced, mission-driven organization where opportunities to learn and excel are endless, then Binance is the place for you. Responsibilities Development and implementation Backend service for the AI Chatbot products. Build large scale software system, which can impact daily life of millions of customers. Explore and integrate the LLM applications to improve chatbot performance and user experience. Underlying infra/arch upgrade performance tuning, online incidents troubleshooting, and system refactoring. Write high-quality, clean, and maintainable code using engineering best practices guide junior engineers’ daily work and do knowledge share, etc. Requirements Bachelor's/Master's degree in computer science, engineering, or equivalent industry experience. Over 8 years of professional experience in a related field. Core Java programming skills and willingness to do hands on coding are a must. Knowledge and experience with Python and familiar with collaborating with algorithm engineers. Capable to cope with stress, and quickly learn new knowledge. Good cross-team communication skills. Familiarity with design patterns and system design required to solve common software programming challenges. Knowledge and experience with Chatbot & Custom service Bot is considered as a plus. Knowledge and experience with LLM usage is considered as a plus. Knowledge and experience with data job like Flink/Spark are considered as a plus. Working at Binance • Be a part of the world’s leading blockchain ecosystem that continues to grow and offers excellent career development opportunities • Work alongside diverse, world-class talent in an environment where learning and growth opportunities are endless • Tackle fast-paced, challenging and unique projects • Work in a truly global organization, with international teams and a flat organizational structure • Competitive salary and benefits • Flexible working hours, remote-first, and casual work attire Learn more about how Binancians embody the organization’s core values , creating a unified culture that enables collaboration, excellence, and growth. Apply today to be a part of the Web3 revolution! Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success. By submitting a job application, you confirm that you have read and agree to our Candidate Privacy Notice .",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/150065-data-java-engineer-ai-llm-chatbot-customer-service",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Developer Relations Engineer",
-    "company_name": "Canonical",
-    "location": "Remote",
-    "description": "As the publisher of Ubuntu we serve millions of developers, building for the cloud, IoT and data science. We aim to make open source easier and more reliable for innovators and enterprises. We have created a new Developer Relations team to engage directly with open source communities and developer-centric organisations. We hope both to communicate our vision and products for better open source development experiences, and also to have a better feedback loop from those audiences to shape our offerings and priorities. A Developer Relations Engineer is a technical expert, strategist and communicator with deep empathy for developers. This discipline combines practical engineering skills with firm diplomacy across organisational boundaries, in both directions. Like our audience, a Developer Relations Engineer is never satisfied with the status quo, and is driven by an insatiable curiosity to find better ways to get things done. They are problem-solvers and inventors, who understand people's needs and love the way that tools can be adapted to meet them. They stay current with tech trends and provide insights and guidance while fostering innovation. To improve your chances of success in this application, read our advice on how to get a job at Canonical . Location : we are building our initial DevRel team in Europe, Middle East, African and American time zones What your day will look like In a typical day, a developer relations engineer might: take part in team product meetings, at levels from strategy to day-by-day development progress, contributing insight and expertise maintain conversations with developer community members wherever they may be found - IRC, social media, product forums, meet-ups and more work with colleagues in other teams in the company, as part of efforts to help establish commonality and consistent approaches help solve specific technical problems that users or colleagues have identified contribute to technical documentation to ensure that developer users' needs are met there work on technical articles, presentations or workshops identify new opportunities and directions for improvement in the developer experience we provide present at conferences, meetups or technical events What we are looking for in you A strong candidate is a programmer or developer with a demonstrable passion for and engagement in open-source software has worked with real-world challenges developing and deploying software using Linux has practical hands-on experience of Linux software packaging (including Snaps, debs, charms, rocks, PIP, containers) understands current software packing issues and trends in the Linux ecosystem has been a contributor to open-source communities, software and documentation is an engaging, vivacious speaker and presenter can work effectively, tactfully, empathetically and confidently in contexts where different parties have different perspectives, needs and understanding builds trust, relationships and confidence is willing to travel globally twice a year for company events, as well as to upstream and partner events Additional skills that you might also bring previous experience in a developer advocacy or community role in-depth familiarity with Ubuntu and the Canonical ecosystem of products What we offer you We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person - we’ve been working remotely since 2004! Personal learning and development budget of USD 2,000 per year Annual compensation review Recognition rewards Annual holiday leave Maternity and paternity leave Employee Assistance Programme Opportunity to travel to new locations to meet colleagues from your team and others Priority Pass for travel and travel upgrades for long haul company events About Canonical Canonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration. #LI-remote",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-05",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/149993-developer-relations-engineer",
-    "skills": [
-      "Software Engineering"
     ]
   }
 ]

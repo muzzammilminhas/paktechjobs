@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-09-08",
-    "total": 153,
-    "skills": {
-      "AI/ML": 15,
-      "AWS": 16,
-      "Android": 11,
-      "C++": 35,
-      "Cypress": 2,
-      "Dart": 2,
-      "Docker": 25,
-      "FastAPI": 1,
-      "Flutter": 16,
-      "Java": 9,
-      "JavaScript": 10,
-      "Kotlin": 2,
-      "Kubernetes": 38,
-      "MongoDB": 2,
-      "Next.js": 4,
-      "Node.js": 3,
-      "PHP": 2,
-      "PostgreSQL": 13,
-      "PyTorch": 2,
-      "Python": 64,
-      "QA": 4,
-      "React": 21,
-      "SQL": 8,
-      "Supabase": 1,
-      "Swift": 2,
-      "TensorFlow": 1,
-      "TypeScript": 11,
-      "Vue": 3,
-      "iOS": 11
-    },
-    "cities": {
-      "Other": 41,
-      "Remote": 112
-    },
-    "experience": {
-      "Entry Level": 11,
-      "Lead/Manager": 51,
-      "Mid Level": 47,
-      "Senior": 44
-    },
-    "job_types": {
-      "Hybrid": 1,
-      "Onsite": 41,
-      "Remote": 111
-    }
-  },
-  {
     "date": "2026-09-09",
     "total": 163,
     "skills": {
@@ -4826,6 +4776,63 @@
     },
     "job_types": {
       "Hybrid": 8,
+      "Onsite": 371,
+      "Remote": 187
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "total": 567,
+    "skills": {
+      "AI/ML": 22,
+      "AWS": 35,
+      "Android": 8,
+      "Angular": 1,
+      "C#": 5,
+      "C++": 25,
+      "Cypress": 3,
+      "Dart": 1,
+      "Django": 1,
+      "Docker": 26,
+      "FastAPI": 1,
+      "Flutter": 10,
+      "Java": 20,
+      "JavaScript": 14,
+      "Kotlin": 4,
+      "Kubernetes": 41,
+      "Laravel": 3,
+      "MongoDB": 1,
+      "Next.js": 8,
+      "Node.js": 8,
+      "PHP": 6,
+      "PostgreSQL": 30,
+      "PyTorch": 1,
+      "Python": 61,
+      "QA": 32,
+      "React": 28,
+      "SQL": 18,
+      "Selenium": 2,
+      "Spring": 5,
+      "Supabase": 16,
+      "Swift": 1,
+      "TensorFlow": 1,
+      "TypeScript": 26,
+      "Unity": 1,
+      "Vue": 2,
+      "iOS": 7
+    },
+    "cities": {
+      "Other": 378,
+      "Remote": 189
+    },
+    "experience": {
+      "Entry Level": 42,
+      "Lead/Manager": 170,
+      "Mid Level": 279,
+      "Senior": 76
+    },
+    "job_types": {
+      "Hybrid": 9,
       "Onsite": 371,
       "Remote": 187
     }
