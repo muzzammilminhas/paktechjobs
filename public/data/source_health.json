@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T14:17:11+05:00",
+  "generated_at": "2026-12-15T20:10:55+05:00",
   "publish_status": "published",
   "publish_message": "Fresh and cache-backed source results passed validation.",
   "guard_streak": 0,
-  "previous_count": 567,
+  "previous_count": 568,
   "published_count": 568,
   "fresh_sources": 1,
   "cached_sources": 1,
@@ -15,8 +15,8 @@
       "source": "Rozee.pk",
       "status": "cached",
       "live_count": 0,
-      "cached_count": 378,
-      "effective_count": 378,
+      "cached_count": 377,
+      "effective_count": 377,
       "last_success_at": "2026-12-11T15:43:57+05:00",
       "message": "Live scrape returned no jobs; serving the last good cache (up to 14 days)."
     },
@@ -41,11 +41,11 @@
     {
       "source": "Jobicy APAC",
       "status": "degraded",
-      "live_count": 34,
-      "cached_count": 156,
-      "effective_count": 190,
-      "last_success_at": "2026-12-14T14:17:11+05:00",
-      "message": "Live scrape was unusually small; 156 cached listings were retained."
+      "live_count": 27,
+      "cached_count": 164,
+      "effective_count": 191,
+      "last_success_at": "2026-12-15T20:10:55+05:00",
+      "message": "Live scrape was unusually small; 164 cached listings were retained."
     },
     {
       "source": "Remote OK",
