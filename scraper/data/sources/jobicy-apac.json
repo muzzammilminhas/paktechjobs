@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-12-17T06:40:06+05:00",
+  "last_success_at": "2026-12-18T05:03:44+05:00",
   "jobs": [
     {
       "job_title": "Software Engineer (Multiple Levels)",
@@ -475,7 +475,7 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-16",
+      "posted_date": "2026-12-17",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
       "skills": [
@@ -790,7 +790,7 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-16",
+      "posted_date": "2026-12-17",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
       "skills": [
@@ -2818,6 +2818,21 @@
       "posted_date": "2026-12-14",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Automation Engineer",
+      "company_name": "Kasada",
+      "location": "Remote",
+      "description": "About Kasada Join us in stopping bad bots, for good! Kasada protects millions of online users everyday. Founded to stop automated bot attacks, we believe the internet should be a safe place for everyone. Bad bots are highly destructive. They take over accounts, steal content, overload systems and infrastructure and cause billions of dollars in damages every year. Seeking to restore trust in the internet, Kasada stops bots at the very first request including those that have never been seen before. We’ve grown from a few friends working out of a shipping container under the Sydney Harbour Bridge to now operating globally, we’re spread across the world protecting some of the most well-known brands on the face of the earth. We’re an innately curious team that’s not afraid to bring bold ideas to create better ways of solving problems. We’re looking for people who are passionate about solving some of the most difficult and pressing cybersecurity issues, while having fun doing it! What you will be doing; Building and running our internal AI and automation platform on AWS: workflow execution, scheduling and event triggers, data access, observability and deployment pipelines. Building, testing and running AI agents and workflows for our Threat Intelligence, Security Operations and Customer Experience teams, including our threat intelligence collection pipeline and its customer-facing agents. Creating the tools, templates and guardrails that let analysts and operations staff build their own tooling safely. Applying data science where the work calls for it: data preparation, analysis, model evaluation and taking analysts' work into production. Pairing with people across the teams, documenting patterns and moving workflows off individual laptops onto shared infrastructure. Helping shape our standards for security, data handling, permissions and cost. What you will be working with; AWS: compute, storage, messaging, IAM and event-driven services, managed with infrastructure as code. Large language models and agent frameworks. Python and its data tooling. Front-end development for internal tools. Threat and bot-detection data from Kasada's platform. Threat intelligence analysts, security operations engineers, customer-facing engineers and data scientists. What you’ll bring; Professional software engineering experience with production systems on AWS (compute, storage, messaging, IAM, infrastructure as code). Practical experience building with large language models and agent frameworks, including tool use, evaluation, and prompt and workflow design. Working knowledge of data science: Python data tooling, statistics fundamentals and experience taking analytical work into production. Comfort with full-stack work, including front-end development for internal tools. An interest in security and the discipline to handle sensitive data and credentials carefully. Security experience is valuable but not required. Compensation Additional Information The Benefits of Being a Kasadian We’re committed to making Kasada a place where you can do the best work of your career — and feel supported while doing it. We foster an inclusive, highly collaborative environment grounded in our core values, and we’ve built our benefits to help you thrive both inside and outside of work. • A stake in Kasada’s global success through equity/stock options • Support for growing families, including generous parental leave and resources before, during, and after leave • Wellbeing support to help you grow and recharge, including access to our EAP with confidential counselling for you and your loved ones • Birthday leave • Wellness leave • Annual company offsites to connect, collaborate, and celebrate together • A dog-friendly HQ in Sydney What’s Next? If this sounds interesting, hit the Apply button and one of our team will be in touch for an exploratory, confidential conversation. Our hiring process is designed to be thoughtful, efficient, and transparent — so everyone can make an informed decision about whether Kasada is the right next step. When applying, you’re welcome to share the pronouns you use and any adjustments you may need during the interview process — we want you to feel set up for success in every conversation. One Last Thing… Research shows that women and individuals from underrepresented backgrounds are less likely to apply unless they meet every requirement. If this role excites you and you think you could add value, we’d love to hear from you — even if you don’t tick every box. We value diverse perspectives and welcome different paths and experiences. Please note: Kasada is an E-Verify employer (US-based applicants only). We'll use the information you provide to assess your application. See our Workforce Privacy Notice for how we handle your information, including our use of AI note-taking tools in interviews.",
+      "experience": "Senior",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-17",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/169562-automation-engineer-2",
       "skills": [
         "Software Engineering"
       ]

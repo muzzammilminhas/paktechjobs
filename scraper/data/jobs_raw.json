@@ -1,255 +1,48 @@
 [
   {
-    "job_title": "Filters",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "Min. Salary 5,000 - 1,000,000+",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Jobs",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Automation Engineer",
+    "company_name": "Kasada",
+    "location": "Remote",
+    "description": "About Kasada Join us in stopping bad bots, for good! Kasada protects millions of online users everyday. Founded to stop automated bot attacks, we believe the internet should be a safe place for everyone. Bad bots are highly destructive. They take over accounts, steal content, overload systems and infrastructure and cause billions of dollars in damages every year. Seeking to restore trust in the internet, Kasada stops bots at the very first request including those that have never been seen before. We’ve grown from a few friends working out of a shipping container under the Sydney Harbour Bridge to now operating globally, we’re spread across the world protecting some of the most well-known brands on the face of the earth. We’re an innately curious team that’s not afraid to bring bold ideas to create better ways of solving problems. We’re looking for people who are passionate about solving some of the most difficult and pressing cybersecurity issues, while having fun doing it! What you will be doing; Building and running our internal AI and automation platform on AWS: workflow execution, scheduling and event triggers, data access, observability and deployment pipelines. Building, testing and running AI agents and workflows for our Threat Intelligence, Security Operations and Customer Experience teams, including our threat intelligence collection pipeline and its customer-facing agents. Creating the tools, templates and guardrails that let analysts and operations staff build their own tooling safely. Applying data science where the work calls for it: data preparation, analysis, model evaluation and taking analysts' work into production. Pairing with people across the teams, documenting patterns and moving workflows off individual laptops onto shared infrastructure. Helping shape our standards for security, data handling, permissions and cost. What you will be working with; AWS: compute, storage, messaging, IAM and event-driven services, managed with infrastructure as code. Large language models and agent frameworks. Python and its data tooling. Front-end development for internal tools. Threat and bot-detection data from Kasada's platform. Threat intelligence analysts, security operations engineers, customer-facing engineers and data scientists. What you’ll bring; Professional software engineering experience with production systems on AWS (compute, storage, messaging, IAM, infrastructure as code). Practical experience building with large language models and agent frameworks, including tool use, evaluation, and prompt and workflow design. Working knowledge of data science: Python data tooling, statistics fundamentals and experience taking analytical work into production. Comfort with full-stack work, including front-end development for internal tools. An interest in security and the discipline to handle sensitive data and credentials carefully. Security experience is valuable but not required. Compensation Additional Information The Benefits of Being a Kasadian We’re committed to making Kasada a place where you can do the best work of your career — and feel supported while doing it. We foster an inclusive, highly collaborative environment grounded in our core values, and we’ve built our benefits to help you thrive both inside and outside of work. • A stake in Kasada’s global success through equity/stock options • Support for growing families, including generous parental leave and resources before, during, and after leave • Wellbeing support to help you grow and recharge, including access to our EAP with confidential counselling for you and your loved ones • Birthday leave • Wellness leave • Annual company offsites to connect, collaborate, and celebrate together • A dog-friendly HQ in Sydney What’s Next? If this sounds interesting, hit the Apply button and one of our team will be in touch for an exploratory, confidential conversation. Our hiring process is designed to be thoughtful, efficient, and transparent — so everyone can make an informed decision about whether Kasada is the right next step. When applying, you’re welcome to share the pronouns you use and any adjustments you may need during the interview process — we want you to feel set up for success in every conversation. One Last Thing… Research shows that women and individuals from underrepresented backgrounds are less likely to apply unless they meet every requirement. If this role excites you and you think you could add value, we’d love to hear from you — even if you don’t tick every box. We value diverse perspectives and welcome different paths and experiences. Please note: Kasada is an E-Verify employer (US-based applicants only). We'll use the information you provide to assess your application. See our Workforce Privacy Notice for how we handle your information, including our use of AI note-taking tools in interviews.",
+    "experience": "Senior",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/169562-automation-engineer-2",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
-    "job_title": "Java Backend Developer - WFH/ Remote-Work (5 Years Exp Needed At least)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Ubuntu Linux Kernel Test Engineer",
+    "company_name": "Canonical",
+    "location": "Remote",
+    "description": "Ubuntu is the most widely used Linux distribution in the world, delivering kernels across a vast matrix of versions, architectures, and configurations – with up to 15 years of security and maintenance commitments for Long Term Support (LTS) releases. Ensuring the quality and reliability of these kernels demands a dedicated, systematic approach to testing at scale. The Canonical Kernel Team is looking for a Test Engineer to take ownership of our kernel testing strategy and infrastructure. You will design and maintain test plans covering functional correctness, stability, performance, and security. You will build and evolve automated test frameworks – including stress testing, fuzzing, code coverage analysis, and regression detection – that not only must remain effective across many concurrently supported kernel versions spanning years of maintenance, but must be able to scale with the high demand for Ubuntu kernels (currently more than 160 under active support). The successful candidate will bring strong Python skills, familiarity with Linux kernel internals, and experience building test infrastructure that scales. You will work closely with kernel engineers to catch regressions early, validate fixes, and ensure every kernel we ship meets the highest standards of reliability. Location: This role will be based remotely in the APAC region, except for Taipei, Taiwan, and Beijing, China, which are office-based locations. What your day will look like Design, develop, and maintain comprehensive test plans covering functional correctness, stability, performance, and security for Ubuntu Linux kernels Build and improve automated test infrastructure for continuous kernel quality validation across multiple kernel versions and architectures Maintain long-lived test suites that evolve alongside Ubuntu’s many concurrently supported kernel versions spanning years of maintenance Develop and maintain CI/CD pipelines for continuous kernel quality validation Conduct performance benchmarking and regression detection across kernel releases Measure and improve kernel code coverage, identifying gaps in test coverage and creating tests to address them Execute and analyze stress tests covering CPU scheduling, memory management, I/O subsystems, networking, and filesystem workloads Develop and maintain fuzzing harnesses to discover kernel vulnerabilities and reliability issues using tools such as syzkaller, Trinity, or custom fuzzers Collaborate regularly and proactively with a globally distributed team Contribute to upstream test suites and testing frameworks Document test methodologies, results, and coverage gaps What we are looking for in you Significant programming experience in Python Experience with test frameworks such as LTP, kselftest, xfstests, stress-ng, fio, or similar Experience designing and executing system-level tests: functional, stress, performance, or regression testing Familiarity with CI/CD systems (Jenkins, GitHub CI, or similar) Experience maintaining test suites over long periods, adapting to evolving software across multiple supported versions Familiarity with Linux (Ubuntu or Debian preferred but not required), Linux kernel internals and subsystems Experience with Linux systems administration and automation Solid background with git Well-organized, self-starting and able to deliver to fixed schedules Professional written and spoken English with excellent communication skills Ability to travel twice a year, for company events up to two weeks each Additional skills that you might also bring Familiarity with kernel fuzzing tools and techniques (e.g. syzkaller, Trinity, AFL, or custom harnesses) Experience with code coverage instrumentation (e.g. gcov, kcov, LLVM source-based coverage) Knowledge of kernel tracing and observability tools (e.g. ftrace, perf, bpftrace, eBPF) Familiarity with static analysis tools (e.g. sparse, smatch, Coccinelle) as part of a testing workflow Experience with fault injection frameworks (e.g. failslab, fail_make_request) for reliability testing Prior experience with test infrastructure at scale (provisioning, orchestration, result aggregation) Experience with Ubuntu/Debian packaging or Snap Knowledge of virtualization technologies (KVM, QEMU) and container runtimes Cloud infrastructure experience (AWS, GCP, Azure, or OpenStack) Prior involvement with open source testing communities or projects What we offer you Your base pay will depend on various factors including your geographical location, level of experience, knowledge and skills. In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation. Our compensation philosophy is to ensure equity right across our global workforce. In addition to a competitive base pay, we provide all team members with additional benefits, which reflect our values and ideals. Please note that additional benefits may apply depending on the work location and, for more information on these, you can ask in the later stages of the recruitment process. Fully remote working environment - we’ve been working remotely since 2004! Personal learning and development budget of 2,000USD per annum Annual compensation review Recognition rewards Annual holiday leave Parental Leave Employee Assistance Programme Opportunity to travel to new locations to meet colleagues at ‘sprints’ Priority Pass for travel and travel upgrades for long haul company events About Canonical Canonical is a pioneering tech firm that is at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Work at Canonical is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game. Canonical provides a unique window into the world of 21st-century digital business. Canonical is an equal opportunity employer We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration. #LI-remote",
+    "experience": "Senior",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2003396&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+    "skills": [
+      "QA & Testing"
+    ]
   },
   {
-    "job_title": "ASO Expert",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
+    "job_title": "Senior+ Backend Software Engineer - Asia",
+    "company_name": "Palmstreet",
+    "location": "Remote",
+    "description": "About Palmstreet: Palmstreet is the #1 live shopping platform for rare plants, handmade crafts, & unique goods. Founded in 2020 by Instagram and Apple veterans, Palmstreet began as a plant identification app and quickly evolved into a trailblazer in live shopping, beginning with plant sellers. Fueled by a passionate, plant-loving community, we rapidly expanded into new categories to better serve our fast-growing audience. Our vision is to become the “World’s Online Main Street,” bringing the charm of in-person shopping to engaging, social online experiences. Backed by top Silicon Valley VCs and powered by a nimble, empathetic team, we’ve grown our GMV by 500x in the last 18 months. As we continue shaping the future of social commerce, we’re looking for talented individuals who are excited to grow with us and join our mission. The Opportunity: Palmstreet is looking for a Senior Software Engineer to join the team. As a Senior Software Engineer, you will lead the team on key architectural decisions, work on core user experiences like instant bidding and live interactions, develop scalable architecture to handle millions of users, innovate core features like live streaming and checkout processes, and maintain a reliable deployment pipeline. Responsibilities: Build and maintain robust backend services and APIs that power both web and mobile applications using Node.js Work closely with PM and design to build scalable products and services Establish self as an owner of a particular component, feature, or system with expert end-to-end understanding Successfully complete projects at large scope while maintaining a consistently high level of productivity Take active ownership of DevOps responsibilities including CI/CD pipelines, infrastructure management, deployment automation, and system reliability Leverage AI coding tools (Cursor, Codex, Claude Code) to accelerate development velocity and improve code quality Qualifications: BS (or higher) in Computer Science Bilingual proficiency in English and Mandarin 5+ years experience building highly scalable and reliable infrastructure Payment system experience preferred Hands-on DevOps experience: CI/CD, infrastructure as code, containerization (Kubernetes, Docker), and cloud platforms (GCP/AWS) Proficiency with AI-assisted development tools (Cursor, Codex, Claude Code) preferred Experience building high-concurrency systems preferred Preferred Qualifications: Experience creating web interfaces using React, HTML, CSS, and JavaScript to integrate with backend services Your Location: Remote - Anywhere in the China Compensation: Salary range: 600k - 1M RMB / year. 5 insurances + 1 housing fund(五险一金) included Equity grants will also be provided as part of the total compensation package. Why Join Us? Shape the future of live shopping : Be part of a dynamic team revolutionizing the online shopping experience, combining creativity and technology to create immersive, interactive platforms for sellers and buyers alike. Collaborate with industry pioneers : Work alongside a nimble, innovative team, backed by some of the most prestigious VCs in Silicon Valley, with opportunities to influence the product direction. Solving complex challenges: You'll take on complex problems that others haven't yet been able to solve, driving innovation and pushing boundaries in your work. Thrive in a flat, startup environment: Take full ownership of your projects while working alongside a supportive team that values collaboration and mutual respect. Our Commitment to Diversity and Inclusion: Palmstreet is proud to be an equal opportunity employer. We celebrate diversity and encourage applications from everyone—especially those whose identities are traditionally underrepresented in tech. We do not discriminate on race, religion, color, gender expression or identity, sexual orientation, ancestry, national origin, citizenship, age, marital status, veteran status, disability status, political belief, or any other characteristic protected by law. For roles in Canada, we also comply with the Employment Equity Act. Application Process: We’re excited to review your application! If your experience aligns with what we’re looking for, our hiring team will reach out to schedule an initial screening call and walk you through the next steps of our interview process. While we try our best to respond to everyone, the high volume of applications may mean we’re unable to provide individual updates if we decide not to move forward. To stay connected and explore future opportunities, follow us on LinkedIn or visit us at https://palmstreet.app/careers .",
+    "experience": "Senior",
+    "job_type": "Remote",
     "salary": "",
     "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/funprime-technology-aso-expert-jobs-1964547?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1964547&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Senior Engineer I, Multi-technology Product Test",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/senior-engineer-i-multi-technology-product-test-hyderabad-jobs-2016672?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2016672&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "IT Person (Laptop Technician)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/it-person-laptop-technician-lahore-jobs-1996472?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996472&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Engineer II / Senior Technician II, Multi-technology Product Test",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/engineer-ii-senior-technician-ii-multi-technology-product-test-hyderabad-jobs-2016626?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2016626&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Experienced Lift Cabin Fabricator Required – 5 to 10 Years Experience",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/fabrication-industry-experienced-lift-cabin-fabricator-required-%e2%80%93-5-to-10-years-experience-jobs-1973887?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1973887&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Science Computer & Quran Female Teacher",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/science-computer-quran-female-teacher-karachi-jobs-1998776?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998776&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Chief Technology Officer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/chief-technology-officer-islamabad-jobs-2000774?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2000774&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Whatsapp Manager",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/barcosoft-computer-technology-trading-whatsapp-manager-jobs-2006386?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006386&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Administrator",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/almashhuri-recruitment-office-information-technology-administrator-jobs-2006190?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2006190&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "System Analyst",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/system-analyst-karachi-jobs-2007314?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2007314&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Specialist",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-specialist-lahore-jobs-2005724?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2005724&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Receptionist / Front Desk Officer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/receptionist-front-desk-officer-lahore-jobs-2019704?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2019704&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Manager / Assistant Manager – Consulting (3–5 Years' Experience)",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/manager-assistant-manager-%e2%80%93-consulting-3%e2%80%935-years-experience-peshawar-jobs-1996084?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1996084&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "QA Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/qa-engineer-lahore-jobs-2014656?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2014656&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "TECHNOLOGY ARCHITECT L1",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/technology-architect-l1-hyderabad-jobs-2016432?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2016432&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "DevOps Engineer",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/devops-engineer-lahore-jobs-2010238?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2010238&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Information Technology Recruiter",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/information-technology-recruiter-jobs-1998320?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_1998320&utm_campaign=ROZEE.PK_job_search"
-  },
-  {
-    "job_title": "Chief Technology Officer (C",
-    "company_name": "",
-    "location": "",
-    "description": "",
-    "experience": "",
-    "job_type": "",
-    "salary": "",
-    "posted_date": "2026-12-17",
-    "source": "Rozee.pk",
-    "job_url": "https://www.rozee.pk/chief-technology-officer-c-jobs-2015956?utm_source=jobSearch&utm_medium=website&utm_content=jobSearch_2015956&utm_campaign=ROZEE.PK_job_search"
+    "source": "Jobicy APAC",
+    "job_url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+    "skills": [
+      "Software Engineering"
+    ]
   },
   {
     "job_title": "AI Platform Engineer",
@@ -549,81 +342,6 @@
     "job_url": "https://jobicy.com/jobs/161081-ai-content-specialist",
     "skills": [
       "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "Forward Deployed Engineer",
-    "company_name": "Neon",
-    "location": "Remote",
-    "description": "About Neon Neon is a global payments and e-commerce platform designed to help game publishers earn more money and independence from app stores. We believe commerce should be open and transparent: clear decisions, actionable insights, and aligned incentives. Founded by payments, fintech and gaming veterans, Neon focuses on product and partnership excellence: we share the playbook, co-pilot decisions, and abstract away risk and complexity for our customers. We’re replacing old-school, black-box relics with clear, modern, and developer-centric infrastructure. As an early team member, you’ll have the opportunity to shape and scale Neon’s product and culture, making a direct impact on our growth and success. You’ll join a collaborative, diverse team from world-class companies like Apple, Affirm, Unity, and Visa, backed by renowned VC's including Thrive, a16z, Griffin Gaming, Ribbit, and Renegade. If you want to build disruptive technology, challenge the status quo, and help game creators thrive on their own terms, read on. Why Join Neon? Game-Changing Mission : Be part of a company fundamentally changing how the gaming industry operates, helping creators build, run, and scale their businesses on their own terms. Ownership & Impact : As an early member of the engineering team, you’ll have ownership of the development and scaling of our flagship webshop product, making a direct impact on the company’s success. Disruptive Technology : Help create fintech tools that challenge the status quo, empowering independent game creators in the same way Neon challenges major platforms. High-Profile Backing : Join a high-potential startup with renowned backers and investors supporting our mission to disrupt the gaming industry. Collaborative Team : Work with a diverse team of low-ego, kind, and talented individuals from varied backgrounds including Stanford, Affirm, Palantir, Supercell, Apple, and Netflix. About You You’re passionate about doing your life’s best work, collaborating with highly talented individuals, and contributing to an ambitious mission. You are a high-impact engineer who learns by doing, enjoys taking ownership of projects, and wants to grow as an engineer and leader in your next role. You’re excited by the chance to shape Neon’s product, team, and culture, and you’ve already led successful projects that uplifted those around you. About the Role Neon is seeking a Forward Deployed Engineer who will scale the partner engineering function. You’ll work alongside our sales and customer success teams to build and manage developer onboarding, own our customer-facing documentation, and build out new features for our customers. You’ll also shape the direction of the team: manage how the team grows and set the standards for your teammates at Neon. What We’re Looking For: You have 5+ years of experience in partner engineering or a similar customer-facing engineering role. You have experience writing and maintaining API documentation for complex technical products. You have experience with, and are willing to flex into, full-stack product development to manage specific customer requests. You are highly productive, able to take ownership of key initiatives and deliver results. You have experience leading teams or projects and enjoy helping others level up their skills. You’re located or willing to work from Seoul, South Korea . Must be fluent in English and Korean This is a unique opportunity to join an early-stage, high-growth company and work alongside some of the brightest minds in gaming, fintech, and tech. If you’re ready to contribute to a mission-driven team and help us accelerate change in the gaming industry, we’d love to hear from you. Join Neon. Shape the Future of Gaming. Our Process We have designed our interviews to be as efficient and effective as possible, so once you pass our initial screen, please prepare for 4-6 hours of interviews across 3 rounds over 2 weeks. Hiring Manager Screen: 30 min Gain a better understanding of the Neon business and the engineering team. Project Take-home Review: 1 hour We’ll give you a take-home to work on; once you’re done, you’ll walk through it with our engineering team. Virtual Onsite Interview: 4 hours Two 1-hour technical sessions with our engineers to walk through a coding and/or systems design exercise. One 1-hour session with our head of customer success. CEO Meet & Greet: 30 minutes Please come prepared to wow us with your skills; discuss and demonstrate how you collaborate with teammates; ask questions about how we work, and show how you’ll fit in. Throughout the process, please come prepared with any open questions you have about the role, our team or opportunity; feedback on our process; your refined “Why Neon?” ;)",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-10",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/168299-forward-deployed-engineer-19",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Software Engineer, Observability - Logging (Japan, Singapore)",
-    "company_name": "Supabase",
-    "location": "Remote",
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Supabase needs a software engineer to help build and run our logging platform. Observability is a platform team. We build the shared systems that let customers and engineers see what's happening across Supabase. Logging covers high-volume ingestion, processing, storage, query, APIs, and the infrastructure under them. We're looking for someone who understands observability, cares how engineers and customers use it, and wants to solve hard problems at scale. You're comfortable in unfamiliar territory. You ask questions, make decisions, and ship. You'll learn the whole logging platform and share responsibility for how it runs and where it goes, rather than owning a single component. Our stack includes ClickHouse, Kubernetes, AWS, and telemetry and data-processing tools. Experience with these helps, and Elixir is a nice to have. Engineering ability and willingness to learn matter most. You will Build and run the logging platform end to end, from ingestion and processing through storage, queries, and APIs. Improve reliability, performance, scalability, and cost. Track down production problems across application code, infrastructure, and data systems. Build shared capabilities so other teams can send and use telemetry on their own. Make sure customer-facing usage numbers are accurate, and explain them when someone asks. Improve the tools engineers use to understand and run production services. Work with engineering teams across Supabase on shared problems. Carry the Logs pager as part of the on-call rotation, including some holiday coverage, and make the platform easier to operate over time. Say what you'll deliver and by when, and tell people early when that changes. You have Experience building and running production backend or distributed systems. Experience with data-heavy systems, ingestion pipelines, databases, or related infrastructure. Strong coding and debugging skills. A solid grasp of SQL, database performance, reliability, and architectural tradeoffs. A record of delivering real engineering work on your own. A working understanding of observability and care about how engineers and customers use it. Curiosity about how systems behave and how to improve them. Clear communication and the ability to work well on a distributed team. Willingness to learn new technologies, work across technical boundaries, and share operational ownership. Bonus points Elixir, Erlang, or OTP. ClickHouse or other analytical databases. Kubernetes, AWS, or infrastructure as code. Direct experience building observability, telemetry, or multi-tenant data platforms. Lowering infrastructure costs and improving performance at scale. Making complex production systems easier for other engineers to use and run. The work is high-volume and multi-tenant. Your design choices show up in customer query latency, usage numbers, and on-call pages. We want engineers who find that interesting. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-10",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/168288-software-engineer-observability-logging-japan-singapore",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Software Engineer",
-    "company_name": "Cloudbeds",
-    "location": "Remote",
-    "description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. How You'll Make an Impact: Thailand is one of Cloudbeds’ largest and most important markets, and Thai hoteliers run on an integration stack most of the world never sees. Hundreds of our largest Thai properties depend on these connections every day, and when one breaks, a front desk agent stops being a host and servicing guests. As our Software Engineer - Integrations in Thailand, you’ll be the engineer who makes that stack reliable. You’ll work hand in hand with our long-standing local integration partner, MecX Tech, and with Cloudbeds’ Integrations Product and Engineering teams, to diagnose and fix integration issues at the code level, harden the integrations our customers rely on most, and design and build new integrations for the Thai market. This is a hands-on build role with a customer-facing edge. You’ll own the hardest technical escalations, ship the fixes, and then build the tooling, monitoring and documentation that stop the same problem from coming back. You’ll champion our AI Smarts + Hospitality Hearts mission by using AI-assisted development and automation to move fast, so more of your time goes to the problems that genuinely need an engineer. Our Integrations Team Cloudbeds connects to hundreds of partners across payments, accounting, distribution, access control, guest experience and government reporting. Our Integrations Product and Engineering teams design those connections, our partners build on our Open API, and our Customer Success team makes sure hoteliers get the outcome they were promised. You’ll sit at the center of all three for the Thai market, with a direct line into how integrations are prioritized, built and supported across APAC. What You Bring to the Team Become the engineering subject matter expert on our Thailand integrations, starting with the MecX Tech portfolio: accounting (Carmen, FlowAccount), government guest reporting (TM30 / RR4), local payment gateways, door locks, ID and passport readers, and POS. Investigate integration failures end to end, across Cloudbeds APIs and webhooks, partner services, logs and data, and ship code-level fixes rather than workarounds. Serve as the primary technical escalation point for Support and Onboarding on these integrations. Work day-to-day with MecX Tech and other Thai development partners as a technical peer: joint debugging, code and design reviews, shared issue logs, release coordination, and clear technical specs for partner-built work. Help bring the most business-critical integrations onto Cloudbeds-managed infrastructure and source control, with proper deployment, logging, monitoring, and alerting, so issues are caught before a hotelier has to report them. Use your knowledge of C# to debug and diagnose issues within existing integrations, validate fixes with real customers, and build monitoring and tooling to keep things working smoothly. Create the diagnostic tools, runbooks, and dashboards that let Support and Onboarding resolve common integration issues without escalating to you. Turn recurring field issues into well-evidenced bug reports, API improvement requests and product feedback. Advocate for the Thai market inside Cloudbeds. Keep technical documentation, architecture notes, and knowledge base content current in both English and Thai. What Sets You Up for Success 4+ years building and supporting production integrations between third-party systems: REST APIs, webhooks, OAuth, JSON/XML payloads, data mapping, retries and error handling. Professional experience with C# and MySQL is a must. Python, JAVA, PHP, JS are a big plus. You must be comfortable reading and debugging code you didn’t write. Experience with cloud hosting (AWS preferred), Git-based workflows, CI/CD, logging and monitoring. You’ve been on the hook for something that had to keep running. You use AI coding and debugging tools as part of how you work, pick up unfamiliar systems quickly, and look for ways to automate the repetitive. Experience with hotel technology, such as PMS, channel managers, payment gateways, POS, door locks or hotel accounting systems. Understanding night audit, revenue posting and how a hotel closes its day is a major plus. Native or business-fluent Thai plus strong professional English. You can debug with a Thai partner’s developers in the morning and write a clear technical design for a global engineering team in the afternoon. You are comfortable as the senior technical person in your time zone, set your own priorities, and know when and how to escalate. Able to explain technical root causes and trade-offs to engineers, product managers, support agents, and non-technical hotel staff alike. Comfortable working alongside people from diverse cultures and backgrounds across many time zones. Bonus Skills to Stand Out Direct experience with Carmen Software, FlowAccount, or another hotel back-office or accounting platform. Hands-on experience with TM30 / RR4 or other government guest reporting integrations. Experience integrating Thai or APAC payment gateways (for example, 2C2P, KBank, SCB, KTB, PromptPay). Experience with Windows-hosted services, desktop agents, or on-premises hardware integrations (door locks, ID readers, POS). Prior experience at or with a Thai hospitality technology partner, reseller, or system integrator. Experience with the Cloudbeds Open API or another PMS API. Work Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorship for work visas. What to Expect - Your Journey with Us Behind Cloudbeds' revolutionary technology is a team redefining what's possible in hospitality. We're 650+ team members across 40+ countries, bringing together elite engineers, AI architects, world-class designers, hoteliers, and hospitality veterans to solve challenges others haven't dared to tackle. Our diverse team speaks 30+ languages, but we all share one language: a passion for innovation and travel. From pioneering breakthroughs in machine learning to revolutionizing how hotels operate, we're not just watching the future of hospitality unfold – we're coding it, designing it, writing it, and shipping it. If you're ready to work alongside some of the brightest minds in tech who are obsessed with using AI to transform a trillion-dollar industry, this is your chance to be part of something extraordinary. Learn more online at cloudbeds.com Cloudbeds Awards : Winner – Hotel Management Software | HotelTechAwards (2026) Overall 10 Best Places to Work | HotelTechAwards (2026) Overall Top 10 Hotelier's Choice | HotelTechAwards (2026) Finalist – Property Management Systems (PMS) & Channel Managers | HotelTechAwards (2026) Most Loved Workplace® Certified (2024) Deloitte Technology Fast 500 (2024) Discover our Benefits: Remote First, Remote Always PTO in accordance with local labor requirements Fully Paid Parental Leave Home office stipend based on country of residency Professional development courses in Cloudbeds University Access to professional development, including manager training, upskilling, and knowledge transfer Everyone is Welcome - A Culture of Inclusion Cloudbeds is proud to be an Equal Opportunity Employer that celebrates the diversity in our global team! We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Cloudbeds is committed to the full inclusion of all qualified individuals. As part of this commitment, Cloudbeds will ensure that persons with disabilities are provided reasonable accommodations in the hiring process. We encourage deaf, hard-of-hearing, deaf-blind, and deaf-disabled individuals to apply. If reasonable accommodation is needed to participate in the job application or interview process or to perform essential job functions, please contact our HR team by phone at (858) 201-7832 or via email at accommodations@cloudbeds.com. Cloudbeds will provide an American Sign Language (ASL) interpreter where needed as a reasonable accommodation for the hiring process. To all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Cloudbeds. Staffing, recruiting agencies, and individuals being represented by an agency are not authorized to use this site or to submit applications, and any such submissions will be considered unsolicited. Cloudbeds does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Cloudbeds employees, or any other company location. Cloudbeds is not responsible for any fees related to unsolicited resumes/applications.",
-    "experience": "Senior",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-10",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/168276-software-engineer-18",
-    "skills": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "job_title": "Korean Metadata Specialist in Japan",
-    "company_name": "Welo Global",
-    "location": "Remote",
-    "description": "Welocalize is currently seeking a Korean Metadata Specialist for a full-time position in Japan. You will be working remotely as a vendor for a leading consumer technology company, contributing to the finished products released in target markets across the globe. You will evaluate the quality of both written and spoken text for services as it relates to your area of linguistic and geographic expertise. In addition, you may also work on content review and creation for Music and TV applications. You will work cooperatively with international teams to monitor and improve the quality of client products and partner data integrations. Do you love movies and TV shows? Are you the type of person who just can't resist looking up your favorite movie stars to see what else they've starred in? Then help us make one of the most used TV streaming services accessible to everyone! JOB INFORMATION: · Location: Remote in Japan · Full-time employment · Start date: Immediately · Duration: 12 months (potential for further contract extension) · Work Hours and Shifts: 8 hours a day, a standard 40 hours. We have a set shift schedule will be assigned to: Mon-Fri, Tues-Sat, or Sun-Thu. TEAM & CULTURE: · You will work as part of an international team. · Your colleagues are industry experts with significant experience in their fields, which means that you will have a strong support network around you. · You will work in a transparent and collaborative environment providing you with plenty of opportunities to share and discuss ideas with your colleagues and shape how we work. · We are fun, friendly, and most importantly, love what we do. Responsibilities: QA various products in by accurately following testing instructions and test cases Adhere to project-specific quality standards, trademarks, style guides and client-preferred checklists and glossaries Complete assigned tasks in a quality and timely manner Ability to stay motivated and deliver results while working on repetitive tasks Ability to under and prioritize task and issues quickly and efficiently Native level language skills and cultural awareness Drive to deliver results in a fast-paced environment with constantly changing requirements Highly organized with attention to detail and a commitment to quality Ability to navigate ambiguity and make informed judgment calls with information at hand Effective verbal and written communication skills Passion for and knowledge of the film and TV industry About you: Proficient in Korean Proven ability to maintain motivation and solid focus through repetitive tasks Highly detail-oriented with ability to multitask and meet deadlines in a high-pressure environment Sharp problem solving and analytical skills, along with ability to learn from history and prevent errors from recurring Comfortable with navigating ambiguity to make sound judgment call A wide-ranging and up-to-date knowledge of the local movies, TV shows, music, literature, social media platforms, cultural sensitivities and nuance Knowledge of advanced spreadsheet and XML a plus This position may require work outside of normal business hours, on weekends and holidays. Compensation Additional Information Your next step: Apply today for immediate consideration, click the link and send your CV. We look forward to hearing from you!",
-    "experience": "Any",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-10",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan",
-    "skills": [
-      "QA & Testing"
-    ]
-  },
-  {
-    "job_title": "Engineering Manager - Linux Hardware Enablement",
-    "company_name": "Canonical",
-    "location": "Remote",
-    "description": "Lead an engineering team that partners with the Linux engineers of a major silicon company, and works across the full Linux stack from kernel to GUI, to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon. The role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware. As a Partner Engineering Manager at Canonical your role is to manage relationships with our key technology partners by ensuring timely delivery on agreed project milestones. Technical leadership experience and a background in software engineering are necessary prerequisites for this role. You will be expected to lead, challenge, and develop strong engineers, positively influence the culture, facilitate technical delivery, and work with your team on strategy and execution. What you’ll do Lead a team of distributed engineers to design and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks Engage with commercial partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms Develop your team through coaching, mentoring, leading by example, and feedback Oversee commercial engagements and support timely delivery on agreed project milestones Ensure an ongoing commitment to strict quality and reliability standards Engage with other teams at Canonical to ensure alignment on product architecture and roadmaps Work from home with global travel up to twice a year for up to two weeks Who you are You have worked with Linux distributions, debian packaging and high performance, server-class hardware You have experience working directly with customers, resolving their technical issues, interpreting their business challenges and effectively communicating how your solution will meet their needs You have demonstrated experience managing or leading a team of software engineers You have understanding of agile software development methodologies You collaborate effectively across multiple internal teams, building trust and delivering results You have effective communications skills in English, both written and oral You have a bachelor’s (or equivalent university level) degree, preferably in a technology field What Canonical offers Learning and Development opportunities Annual Compensation Review Recognition Rewards Annual Leave Priority Pass for travel We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity we will give your application fair consideration #LI-remote",
-    "experience": "Midweight",
-    "job_type": "Remote",
-    "salary": "",
-    "posted_date": "2026-12-10",
-    "source": "Jobicy APAC",
-    "job_url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement",
-    "skills": [
-      "Software Engineering"
     ]
   }
 ]
