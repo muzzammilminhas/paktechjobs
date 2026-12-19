@@ -4833,7 +4833,7 @@
     "date": "2026-12-19",
     "total": 570,
     "skills": {
-      "AI/ML": 23,
+      "AI/ML": 22,
       "AWS": 37,
       "Android": 8,
       "Angular": 1,
@@ -4856,8 +4856,8 @@
       "PHP": 5,
       "PostgreSQL": 31,
       "PyTorch": 1,
-      "Python": 64,
-      "QA": 32,
+      "Python": 63,
+      "QA": 33,
       "React": 26,
       "SQL": 18,
       "Selenium": 2,
@@ -4876,8 +4876,8 @@
     },
     "experience": {
       "Entry Level": 44,
-      "Lead/Manager": 167,
-      "Mid Level": 283,
+      "Lead/Manager": 168,
+      "Mid Level": 282,
       "Senior": 76
     },
     "job_types": {
