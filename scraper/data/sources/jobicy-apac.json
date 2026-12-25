@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-12-24T06:01:52+05:00",
+  "last_success_at": "2026-12-25T05:58:59+05:00",
   "jobs": [
     {
       "job_title": "Software Engineer (Multiple Levels)",
@@ -445,9 +445,9 @@
       "experience": "Any",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-23",
+      "posted_date": "2026-12-24",
       "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/151197-c-rust-graphics-and-windowing-system-software-engineer-mir",
+      "job_url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
       "skills": [
         "Software Engineering"
       ]
@@ -2863,6 +2863,21 @@
       "posted_date": "2026-12-20",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Software Engineer",
+      "company_name": "HighlightTA",
+      "location": "Remote",
+      "description": "About the Role We're partnering with a growing software company to hire a Software Engineer to join one of their cross-functional product teams: a small group of a Product Manager, a Designer and Engineers who own an area of the product from idea to release. This is a remote role on the Product Engineering team, reporting to the Engineering Manager. AI agents write nearly all of the code here, so about 99% of it won't be written by you. Your job is the engineering around it: understanding the problem, thinking through the design, giving agents clear specs and tests, understanding what they build, and reviewing the code that matters most before it ships. You'll start on well-defined changes with regular reviews from an experienced engineer, then grow into designing and delivering moderately complex features. Above all, the company hires for two traits: curiosity and perseverance. If you're excited about how AI is changing software and you stick with hard problems until they're solved, this role is for you. Key Responsibilities Plan Your Change Review upcoming work with your team and flag missing details or edge cases in writing. Help break larger features into smaller, testable changes. Draft acceptance criteria with help from an experienced engineer, then review them with the Product Manager and Designer. Design Before You Build Draft the technical spec for your change, following the team's architecture decisions and engineering standards. Think through data, security and what happens when things fail. Use agents to challenge your design, and talk through trade-offs with more experienced engineers. Direct the Agents Use AI agents to build, test and document your changes, including with in-house tooling you'll be taught to use. Give agents a clear spec and a way to check the result, such as acceptance criteria or a failing test. Follow the rules for handling customer data and flag anything that looks unsafe. If a tool gets in the way, agree on a safe way to finish with your team and report what failed. Own Your Reviews Run and test your change, including every screen it affects, before opening a pull request. Read the highest-risk parts of the code closely, and work with a teammate to check what a change could break in older applications. Catch output that is almost right, then fix it or throw it away. Steer agents back when they make unnecessary or out-of-context changes. Explain any change in your own words: why it works, where it could fail and how you'd debug it. Join code reviews and learn to review your teammates' changes. Test and Investigate Check that agent-written tests would catch the bug or behavior you care about. For bug fixes, show that the test fails before the fix and passes after it. Design test cases and automate checks as you gain experience, join bug bashes and flag quality risks early. Help reproduce bugs and trace data and integration issues, starting with routine fixes and growing into more complex problems. Bring in a more experienced engineer when the cause is unclear or a fix could affect customer data. Ship Safely Follow the team's release process, use feature flags as agreed, and watch how your change behaves in production. Help with deployments and rollbacks, then run them yourself as you gain experience. Build Your Craft Pair with experienced engineers on design, debugging and delivery. Use agents to learn as well as ship: ask them to explain code, compare options and point out what you missed. Ask teammates about business rules and history. Keep documentation current, and share useful prompts and review techniques. Key Requirements Experience building, testing and explaining working software, from a job, internship, apprenticeship, course or personal project Experience using AI coding agents (such as Claude Code, Cursor or Codex) on a real project, with an example of how you caught and fixed a mistake in their output Solid programming fundamentals in JavaScript or TypeScript (preferred) or another modern language, enough to read, debug and reason about code you didn't write A working understanding of relational databases and SQL Experience with Git, pull requests and automated tests Clear written communication, since much of the work is specs, reviews and notes The ability to organize your own tasks, keep teammates updated and ask for help early in a small, remote team Curiosity: you want to know how things work and why, and you treat a surprising result as something to understand Perseverance: you change your approach and dig deeper when you're stuck, and you know when asking for help is faster Ownership: you raise or fix problems nobody asked you to, and check that your work holds up after it ships Candor: you speak up when something looks risky, when you disagree or when you need a second set of eyes Experience with AWS or other cloud services, modern component-based front-end frameworks, building AI-powered features, MCP or RAG, or something you built out of curiosity or frustration preferred About HighlightTA This confidential opportunity is presented by HighlightTA, your on-demand talent team. We make hiring easy with flexible, on-demand talent solutions. We partner with startups and scale-ups to embed talent partners, lead recruitment projects, and manage full talent functions. Our data-driven approach ensures fast hiring and access to top-tier talent, while flexible terms help you save time and reduce costs. Connect with us and learn more: HighlightTA on LinkedIn",
+      "experience": "Senior",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-24",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/171274-software-engineer-21",
       "skills": [
         "Software Engineering"
       ]
