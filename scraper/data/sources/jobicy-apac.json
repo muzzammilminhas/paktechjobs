@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-12-25T05:58:59+05:00",
+  "last_success_at": "2026-12-26T05:45:44+05:00",
   "jobs": [
     {
       "job_title": "Software Engineer (Multiple Levels)",
@@ -2005,9 +2005,9 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-22",
+      "posted_date": "2026-12-25",
       "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/163798-english-to-belarusian-review-lead-for-ui-marketing-product-content",
+      "job_url": "https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2",
       "skills": [
         "QA & Testing"
       ]
@@ -2880,6 +2880,66 @@
       "job_url": "https://jobicy.com/jobs/171274-software-engineer-21",
       "skills": [
         "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Mobile Engineer - AI Finance Agent",
+      "company_name": "BJAK",
+      "location": "Remote",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for mobile developers to build BJAK's AI Neobank App across Android and iOS. This role is for strong mobile builders who can ship clean, reliable and intuitive mobile experiences, whether their main strength is Android, iOS or both. What You'll Own Build and ship mobile features for Android and/or iOS. Create simple mobile flows for insurance, payments, claims, renewals and financial services. Work with product, design and backend teams to turn complex journeys into usable mobile products. Integrate APIs and handle edge cases, loading states, errors and production issues. Improve app performance, reliability, crash rate and user experience. Support fast product launches, experiments and iterations across mobile journeys. Help set high standards for mobile product quality across the app. What We're Looking For 3+ years of mobile development experience in Android, iOS or both. Strong experience with Kotlin and/or Swift. Experience shipping production apps used by real users. Strong product sense and attention to mobile UX. Able to work with APIs, analytics, crash logs and production feedback. Fast, practical and comfortable owning work with limited handholding. App links, GitHub, screenshots or examples of shipped work are a strong advantage. The Kind of Builder We Want Thinks like a product builder, not just a mobile coder. Cares about smooth flows, small details and real user behaviour. Can work across ambiguity and ship without waiting for perfect specs. Takes production quality personally. Honest about what they built directly versus what the wider team delivered. This Role Is Not For Developers who only want to build isolated screens. People who do not care about UX, performance or reliability. Candidates who cannot explain their own contribution clearly. People who need heavy guidance for every task. Engineers who move slowly in a high-growth environment. Location This role is remote, but candidates must be based in the Philippines . We are hiring specifically for this market, so applicants should already be based in the Philippines. Language English is our main working language across global teams. Strong English communication is required. Interview Process Our process is designed to move fast: Online assessment or practical task Role-specific interview CEO / final round For strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-25",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/171605-mobile-engineer-ai-finance-agent-2",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Mobile Developer",
+      "company_name": "BJAK",
+      "location": "Remote",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for mobile developers to build BJAK's AI Neobank app across Android and iOS. This role is for strong mobile builders who can ship clean, reliable and intuitive mobile experiences, whether their main strength is Android, iOS or both. What Will You Build Build mobile features across Android, iOS or cross-platform flows depending on your strength. Create clean journeys for onboarding, accounts, payments, cards, transfers, rewards, travel, FX and AI-assisted features. Work from product problem to shipped mobile experience, not just assigned screens. Collaborate with backend, design, product and AI teams to launch reliable customer-facing features. Improve app quality through production feedback, analytics, crash reports and user behaviour. Help raise the standard for mobile UX, reliability and speed across the product. What We're Looking For Strong mobile development experience in Android, iOS or both. Experience shipping production mobile apps used by real users. Good product sense, UX judgement and attention to edge cases. Able to work across APIs, releases, debugging and production issues. Hands-on builder who can take ownership without heavy guidance. Clear evidence of shipped work: app links, GitHub, screenshots or project explanations. The Bar We are looking for engineers with real technology career highlights. A strong highlight is not just working at a famous company. A strong highlight means you personally helped build, ship or scale a serious product, platform or system. This Role Is Not For Engineers who only want fully defined tickets. Developers who build screens without caring about user experience. People who ignore crashes, edge cases, loading states or performance. Engineers who move slowly in a startup environment. People who exaggerate impact without explaining their actual contribution. Location This role is remote, but candidates must be based in China . We are hiring specifically for this market, so applicants should already be based in China . Language English is our main working language across global teams. Strong English communication is required. Interview Process Our process is designed to move fast: 1. Online assessment or practical task 2. Role-specific interview 3. CEO / final round For strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-25",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/171604-mobile-developer-2",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "Staff Software Engineer",
+      "company_name": "BJAK",
+      "location": "Remote",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them. The Staff Software Engineer owns technical direction and execution for major products and systems . This is a hands-on role - you will design systems, write code, and drive critical engineering work from idea to production. What You'll Own Owning technical design and execution for major products, systems and engineering initiatives. Designing scalable, reliable systems across backend, frontend, APIs, databases and infrastructure. Building alongside the team through coding, prototyping, code reviews, debugging and production problem-solving. Driving architecture decisions and trade-offs across speed, scalability, reliability, cost and maintainability. Turning ambiguous product problems into clear technical solutions and execution plans. Raising engineering quality through stronger system design, testing, security, observability and development practices. Leading technically critical initiatives and mentoring engineers across teams. What We're Looking For 7+ years of software engineering experience building and shipping production systems. Deep expertise in backend, frontend, distributed systems, APIs, databases or cloud infrastructure. Strong system design and architecture skills for complex or high-scale systems. Strong coding ability and willingness to remain hands-on. Track record of technically leading major engineering projects from design through production. Ability to make sound technical trade-offs, influence engineers and solve complex production problems. Nice to have Experience scaling engineering teams, systems or development practices through significant growth. Experience operating across multiple products, markets or countries. Location This is a remote role . We hire globally and work across multiple countries and time zones. Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations. Language English is our main working language across global teams. Strong English communication is required. Interview Process Our process is designed to move fast: Online assessment or practical task Technical interview CEO / final round For strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.",
+      "experience": "Senior",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-25",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/171602-staff-software-engineer-26",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "MSR Project - Chinese Quality Control",
+      "company_name": "Welo Global",
+      "location": "Remote",
+      "description": "Note: If you have already completed and still active in following Project/Role Project Lyra Mandarin Culture Expert, Mandarin Quality Control Specialist Project Lyra, please do not apply for this role, concurrent participation in this and the above projects is not allowed. Overview Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Chinese-speaking experts to join our team. What you will do: Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers. Common issues: local relevance, source quality, outdated information, language mismatches, incomplete answers, and region-specific inapplicability. Testing multiple queries before finding failures is expected. Project Details: Start Date: ASAP Duration: Ongoing Project. Commitment: 20 hours per week. Job Type: Freelance contract. Location: Remote, Australia Requirements: Research skills — ability to find and verify information from multiple sources; comfort navigating different websites, databases, and documentation Critical thinking — Can spot contradictions between sources, identify outdated information, and recognize when something doesn't apply to a specific locale/context Attention to detail — Can catch nuances in language, local variations (prices, regulations, requirements), and edge cases Problem-solving mindset — Comfortable iterating and testing when things don't work; doesn't get frustrated by trial-and-error Domain knowledge — Ideally someone with background in research, quality assurance, compliance, or similar work that requires precision and source verification Writing clarity — Can articulate instructions and rubrics clearly so others understand the logic behind their reasoning Locale knowledge — Deep familiarity with their specific locale (local regulations, business practices, cultural nuances) is valuable for spotting region-specific failures Relevant academic background at Bachelor's or Master's level is preferred. Compensation Additional Information",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-25",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/171481-msr-project-chinese-quality-control",
+      "skills": [
+        "QA & Testing"
       ]
     }
   ]
