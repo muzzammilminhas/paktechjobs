@@ -1,6 +1,6 @@
 {
   "source": "Jobicy APAC",
-  "last_success_at": "2026-12-30T06:44:28+05:00",
+  "last_success_at": "2026-12-31T06:27:14+05:00",
   "jobs": [
     {
       "job_title": "Software Engineer (Multiple Levels)",
@@ -903,36 +903,6 @@
       ]
     },
     {
-      "job_title": "Android Engineer (C++)",
-      "company_name": "Binance",
-      "location": "Remote",
-      "description": "Responsibilities Design and implement cross-platform mobile features for both Android and iOS using modern C++. Design and implement new features for our in-house mobile browser kernel based on Chromium, with a focus on Android and iOS. Design and implement new features for our in-house mobile game engine based on OpenGL ES and native graphics technologies. Explore and integrate AI capabilities into mobile applications, including on-device AI inference, LLMs, intelligent agents, and AI-powered user experiences. Design and optimize AI-related components for mobile and edge devices, with a focus on inference latency, memory usage, CPU/GPU utilization, power efficiency, and overall user experience. Collaborate with cross-functional teams to define, design, and deliver new features across Android, iOS, and shared C++ infrastructure. Effectively integrate and utilize third-party data sources, AI services, SDKs, and APIs. Write and execute unit tests to ensure code robustness, including edge cases, usability, and overall reliability. Troubleshoot issues, fix bugs, and continuously improve application performance, stability, and responsiveness. Balance high responsiveness, stability, efficiency, maintainability, and user experience when designing and implementing mobile systems. Requirements 8+ years of solid software development experience, with significant experience in mobile or cross-platform development. Strong C++ development experience, with solid knowledge of C++14 and above. Solid understanding of cross-platform mobile development and the ability to work effectively across both Android and iOS. Familiarity with Android internals, including SurfaceFlinger and the Android graphics/rendering pipeline, with the ability to read and understand relevant source code. Familiarity with iOS system architecture and native development concepts. Strong understanding of Linux memory management and experience with POSIX APIs. Good knowledge of computer networks and experience developing cross-platform applications using C++. Good understanding of OpenGL/OpenGL ES principles and mobile graphics rendering. Basic knowledge of ARM architecture and assembly is preferred. Solid understanding of modern AI architectures, especially the Transformer architecture and core concepts such as attention mechanisms. Familiarity with LLMs, AI agents, agentic workflows, and common AI application architectures. Familiarity with on-device AI / edge AI, including model deployment, inference, quantization, and performance optimization on mobile devices. Understanding of the trade-offs between model size, inference latency, memory consumption, power consumption, and accuracy on resource-constrained devices. Bachelor's/Master's degree in Computer Science, Engineering, or a related field, or equivalent industry experience. Good understanding of the mobile technology landscape, architectures, trends, and emerging technologies. Preferred Qualifications Experience developing shared C++ infrastructure or libraries used across Android and iOS. Experience with AI model deployment or inference optimization on Android, iOS, or other edge devices. Experience with model quantization, pruning, KV cache optimization, or other techniques for improving on-device AI performance. Familiarity with AI inference frameworks or runtimes such as llama.cpp, ONNX Runtime, TensorFlow Lite, Core ML, or similar technologies. Experience integrating LLMs or AI agents into mobile applications. Familiarity with multimodal AI, speech AI, or other on-device AI technologies is a plus. Experience contributing to popular mobile libraries or maintaining a widely used open-source project. Knowledge of Android and iOS performance analysis and optimization techniques. Strong problem-solving skills and the ability to work effectively across C++, Android, iOS, graphics, browser engines, JavaScript engines, and AI technologies. Compensation Additional Information",
-      "experience": "Any",
-      "job_type": "Remote",
-      "salary": "",
-      "posted_date": "2026-10-01",
-      "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/154324-android-engineer-c",
-      "skills": [
-        "Software Engineering"
-      ]
-    },
-    {
-      "job_title": "Android Engineer",
-      "company_name": "Binance",
-      "location": "Remote",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, Web3 features, and more. We leverage the power of digital assets and blockchain to build an inclusive financial ecosystem to advance the freedom of money and improve financial access for people around the world. Responsibilities • Design and implement new user-facing features for Android applications • Build stable, efficient, and high-performance code with strong attention to user experience • Collaborate with cross-functional teams to define, design, and ship new features at scale • Integrate third-party APIs and data sources, including real-time and low-latency services • Write unit tests and improve robustness, reliability, and edge-case handling • Troubleshoot issues, fix critical bugs, and continuously improve app performance • Participate in technical and architectural discussions and contribute to long-term product direction • Work on performance optimization across memory, layout, battery, rendering, networking, and cold start • Support modularization, codebase maintainability, and large-scale refactoring efforts • Contribute to code reviews, best practices, and engineering quality standards Requirements • 5+ years of Android development experience • Strong proficiency in Kotlin and Java • Solid understanding of object-oriented programming and Android fundamentals • Deep knowledge of Android system architecture, lifecycle, and UI rendering • Experience with Jetpack components such as ViewModel and Room • Experience with Retrofit, OkHttp, and modern Android networking patterns • Hands-on experience with MVVM/MVI and modular app architecture • Proven track record of performance optimization and issue diagnosis • Familiarity with debugging and profiling tools such as Profiler, Systrace, Perfetto, and LeakCanary • Strong communication, problem-solving, and teamwork skills Compensation Additional Information Why Binance • Shape the future with the world’s leading blockchain ecosystem • Collaborate with world-class talent in a user-centric global organization with a flat structure • Tackle unique, fast-paced projects with autonomy in an innovative environment • Thrive in a results-driven workplace with opportunities for career growth and continuous learning • Competitive salary and company benefits • Work-from-home arrangement (the arrangement may vary depending on the work nature of the business team) Binance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success. By submitting a job application, you confirm that you have read and agree to our Candidate Privacy Notice .",
-      "experience": "Any",
-      "job_type": "Remote",
-      "salary": "",
-      "posted_date": "2026-10-01",
-      "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/154321-android-engineer",
-      "skills": [
-        "Software Engineering"
-      ]
-    },
-    {
       "job_title": "Solutions Architect for Automotive",
       "company_name": "Canonical",
       "location": "Remote",
@@ -1690,9 +1660,9 @@
       "experience": "Senior",
       "job_type": "Remote",
       "salary": "",
-      "posted_date": "2026-11-29",
+      "posted_date": "2026-12-30",
       "source": "Jobicy APAC",
-      "job_url": "https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2",
+      "job_url": "https://jobicy.com/jobs/173413-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content",
       "skills": [
         "QA & Testing"
       ]
@@ -3043,6 +3013,36 @@
       "posted_date": "2026-12-29",
       "source": "Jobicy APAC",
       "job_url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
+      "skills": [
+        "QA & Testing"
+      ]
+    },
+    {
+      "job_title": "Software Engineer II, Risk Engineering",
+      "company_name": "Flex",
+      "location": "Remote",
+      "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow. That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve. About the role Flex is looking for a Senior Software Engineer to join our Risk Engineering team. This role involves spearheading the implementation of platforms and APIs crucial for supporting business features within the risk management domain. The Risk Engineering team is dedicated to mitigating credit risk, fraud risk, and risk for launching new products. Our mission is to enhance Flex app accessibility for customers while safeguarding against improper use and unauthorized access by identifying and preventing misuse across all core product areas. The following are some projects/systems in the Risk Platform you will have opportunities to work with: Core decision platform, which is an end-to-end solution for the enterprise decision management lifecycle, including business rule management, analytics, process management, and ML/AI. Event data stream ingestion, which supports near real-time fraud rules setup. Advanced a/b testing and experimentation capabilities for our customers so they can leverage greedy algorithms and fight fraud. What you’ll do Build decision platform / machine learning solutions to respond to/mitigate business risks in Flex. Design and develop 24/7 high-scale APIs and distributed systems. The tech stack will be on AWS. Java would be the language for the existing codebase. Java Spring Boot will be the framework. Work closely with product, design, and engineering peers to launch new features across our web and mobile platforms. Qualifications Minimum Qualifications Must-have : Experience working in a risk engineering team, specializing in rules engine architecture or risk/credit/fraud systems. 4+ years of professional software development experience. 3+ years of hands-on experience with Java. 1+ years of experience with React.js or React Native. 1+ years of experience with TypeScript. Having experience building high-quality mobile and web UIs to specifications is a must to have . Proficient in Java frameworks and tools used at Flex, including Spring (core/web/boot), Gradle, JUnit, and JVM (memory/performance tuning, GC). Experience with Service-Oriented Architecture, REST APIs, Message Queues, and scalable architectures. Experience with architectures and tools in React Native and React ecosystems (Hooks, Components, Context, Redux). Experience with AWS (EKS, Aurora RDS, Elasticache, DynamoDB) and containerization tools. Preferred Qualifications Proficient in CI/CD systems (preferably GitHub Actions), git, and automation. Skilled in observability and monitoring tools, such as Datadog, to ensure high availability. Experienced with big data platforms and tooling, including Snowflake. Proficient in Infrastructure as Code, using tools like CDK and Terraform. Skilled at elevating team standards through best practices and mentoring junior engineers. Excellent written and verbal communicator, with experience in cross-functional collaboration. Compensation Flex takes a market-based approach to pay, ensuring compensation is commensurate with a candidate's experience and our internal leveling guidelines. For candidates located in our Tier 1 (NYC/Bay Area) and Tier 3 (Salt Lake City) markets, the base salary pay range for this role is below. Flex utilizes a geographic pay differential based on a cost of labor index. If you are located outside of the cities listed below, your starting pay will be adjusted to align with the market conditions of your specific geographic zone. Please speak with your recruiter for additional information regarding the specific range for your location. Other Compensation includes, but is not limited to, equity in the form of RSUs. Tier 1 (NYC/Bay Area, Los Angeles, Seattle) $140,000—$175,000 USD Tier 2 (Austin, Washington D.C. Philadelphia, San Diego, Chicago, Atlanta) $126,000—$158,000 USD Tier 3 (Salt Lake City, all other USA cities) $120,000—$145,000 USD Life at Flex Building a successful company takes a diverse team of intelligent, curious, determined, empathetic, and self-aware people. Our headquarters is in New York City, with employees across the US, Australia, Canada, and South America. We’re growing quickly and deliberately, with a focus on building an inclusive culture. We value the perspectives our people bring and take pride in being an equal opportunity workplace. Offices Roles posted in New York, San Francisco, and Salt Lake City are hybrid positions with on-site expectations of 2-3 days per week in our local offices. For candidates outside of these areas, you may be eligible for our relocation assistance program. Benefits Medical, dental, and vision coverage for you and your dependents One Medical annual membership 401(k), including employer match on contributions made while employed by Flex Parental leave, including up to 16 weeks (birthing parent) or 12 weeks (non-birthing parent) In-office perks, including lunch, snacks, drinks, and more Pet insurance More Info For more information, visit our career page and our LinkedIn .",
+      "experience": "Senior",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-30",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "skills": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "job_title": "MSR Project - Chinese Culture Expert (V2)",
+      "company_name": "Welo Global",
+      "location": "Remote",
+      "description": "Overview Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Chinese-speaking experts to join our team. What you will do: Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers. Common issues: local relevance, source quality, outdated information, language mismatches, incomplete answers, and region-specific inapplicability. Testing multiple queries before finding failures is expected. Project Details: - Start Date: ASAP - Duration: Ongoing Project. - Commitment: 20 hours per week. - Job Type: Freelance contract. - Location: Remote, Australia. Requirements: - Research skills — ability to find and verify information from multiple sources; comfort navigating different websites, databases, and documentation - Critical thinking — Can spot contradictions between sources, identify outdated information, and recognize when something doesn't apply to a specific locale/context - Attention to detail — Can catch nuances in language, local variations (prices, regulations, requirements), and edge cases - Problem-solving mindset — Comfortable iterating and testing when things don't work; doesn't get frustrated by trial- and-error - Domain knowledge — Ideally someone with background in research, quality assurance, compliance, or similar work that requires precision and source verification - Writing clarity — Can articulate instructions and rubrics clearly so others understand the logic behind their reasoning Locale knowledge — Deep familiarity with their specific locale (local regulations, business practices, cultural nuances) is valuable for spotting region-specific failures - Relevant academic background at Bachelor's or Master's level is preferred. Compensation Additional Information",
+      "experience": "Any",
+      "job_type": "Remote",
+      "salary": "",
+      "posted_date": "2026-12-30",
+      "source": "Jobicy APAC",
+      "job_url": "https://jobicy.com/jobs/173414-msr-project-chinese-culture-expert-v2",
       "skills": [
         "QA & Testing"
       ]
